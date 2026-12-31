@@ -1,0 +1,84 @@
+# Live B200 QMD + Finalized VRAM SASS Probe Output
+# Source: src/qmd_vrc_probe.cu
+# Hardware: NVIDIA B200 (sm_100a)
+# Driver: 620.70.10 (cuDriverGetVersion = 13050), nvcc 13.1.115
+# Run: (2026-12-27 16:26 UTC)
+
+=== Direct QMDV04_01 + Live GPU-Resident SASS Verification (B200) ===
+Device: NVIDIA B200, CUDA driver version: 13050
+
+--- [1] Load 5 in-memory 1-byte-patched vec_add cubins (.nv.merc.nv.info @ 0x111e) ---
+  VRC_0x00   VRC=0x00 (  0) | occ_api=32 | regs=18 smem=0
+  VRC_0x10   VRC=0x10 ( 16) | occ_api= 8 | regs=18 smem=0
+  VRC_0x30   VRC=0x30 ( 48) | occ_api= 2 | regs=18 smem=0
+  VRC_0x31   VRC=0x31 ( 49) | occ_api= 2 | regs=18 smem=0
+  VRC_0x80   VRC=0x80 (128) | occ_api= 1 | regs=18 smem=0
+
+--- [2] Direct cuLaunchKernel live QMDs (captured immediately per launch, /dev/nvidiactl DMA copy #0) ---
+  VRC_0x00#0       QMDv4.1 type=2 sass=0xa0 | grid=(31,13,7) blk=(32,1,1) | regs=18 bars=1 smem=1024B free_slots=32 | VRC=0x00 (exp 0x00) OK | prog_va=0x002b4a0d5fda00 | 0x200c00afc [/dev/nvidiactl, 66560 KiB]
+  VRC_0x10#0       QMDv4.1 type=2 sass=0xa0 | grid=(37,13,7) blk=(32,1,1) | regs=18 bars=1 smem=1024B free_slots= 8 | VRC=0x10 (exp 0x10) OK | prog_va=0x002b4a0d5fe600 | 0x200c0147c [/dev/nvidiactl, 66560 KiB]
+  VRC_0x30#0       QMDv4.1 type=2 sass=0xa0 | grid=(41,13,7) blk=(32,1,1) | regs=18 bars=1 smem=1024B free_slots= 2 | VRC=0x30 (exp 0x30) OK | prog_va=0x002b4a0d5ff200 | 0x200c01dfc [/dev/nvidiactl, 66560 KiB]
+  VRC_0x31#0       QMDv4.1 type=2 sass=0xa0 | grid=(43,13,7) blk=(32,1,1) | regs=18 bars=1 smem=1024B free_slots= 2 | VRC=0x31 (exp 0x31) OK | prog_va=0x002b4a33200000 | 0x200c0277c [/dev/nvidiactl, 66560 KiB]
+  VRC_0x80#0       QMDv4.1 type=2 sass=0xa0 | grid=(53,13,7) blk=(32,1,1) | regs=18 bars=1 smem=1024B free_slots= 1 | VRC=0x80 (exp 0x80) OK | prog_va=0x002b4a33200c00 | 0x200c030fc [/dev/nvidiactl, 66560 KiB]
+
+--- [3] CUDA Graph live QMDs (all 5 measured nodes are interior nodes, /dev/nvidiactl DMA copy #0) ---
+  VRC_0x00#0       QMDv4.1 type=2 sass=0xa0 | grid=(17,13,7) blk=(32,1,1) | regs=18 bars=1 smem=1024B free_slots=32 | VRC=0x00 (exp 0x00) OK | prog_va=0x002b4a0d5fda00 | 0x200c05348 [/dev/nvidiactl, 66560 KiB]
+  VRC_0x10#0       QMDv4.1 type=2 sass=0xa0 | grid=(19,13,7) blk=(32,1,1) | regs=18 bars=1 smem=1024B free_slots= 8 | VRC=0x10 (exp 0x10) OK | prog_va=0x002b4a0d5fe600 | 0x200c04da4 [/dev/nvidiactl, 66560 KiB]
+  VRC_0x30#0       QMDv4.1 type=2 sass=0xa0 | grid=(23,13,7) blk=(32,1,1) | regs=18 bars=1 smem=1024B free_slots= 2 | VRC=0x30 (exp 0x30) OK | prog_va=0x002b4a0d5ff200 | 0x200c04800 [/dev/nvidiactl, 66560 KiB]
+  VRC_0x31#0       QMDv4.1 type=2 sass=0xa0 | grid=(29,13,7) blk=(32,1,1) | regs=18 bars=1 smem=1024B free_slots= 2 | VRC=0x31 (exp 0x31) OK | prog_va=0x002b4a33200000 | 0x200c0425c [/dev/nvidiactl, 66560 KiB]
+  VRC_0x80#0       QMDv4.1 type=2 sass=0xa0 | grid=(47,13,7) blk=(32,1,1) | regs=18 bars=1 smem=1024B free_slots= 1 | VRC=0x80 (exp 0x80) OK | prog_va=0x002b4a33200c00 | 0x200c03cb8 [/dev/nvidiactl, 66560 KiB]
+
+--- [4] Dword diff: GRAPH VRC_0x00 vs VRC_0x80 (both interior nodes) ---
+  dw[14] (+0x38): 0x0209a104 -> 0x0209a10c  DEPENDENT_QMD0_POINTER (next graph node QMD ptr)
+  dw[32] (+0x80): 0x00000011 -> 0x0000002f  GRID_WIDTH (our tag)
+  dw[35] (+0x8c): 0x02030000 -> 0x00130000  FREE_CTA_SLOTS_EMPTY_SM[27:20] / CWD_MEMBAR_TYPE[17:16]
+  dw[37] (+0x94): 0x08120001 -> 0x08128001  VIRTUAL_RESOURCE_COUNT[15:8] | REGISTER_COUNT[24:16] | BARRIER_COUNT[31:27] | CTA_DIM2[7:0]
+  dw[38] (+0x98): 0x0d5fda00 -> 0x33200c00  PROGRAM_ADDRESS_LOWER
+  dw[42] (+0xa8): 0x4a0d5fe6 -> 0x4a0d5fda  PROGRAM_PREFETCH_ADDR_LOWER_SHIFTED
+  dw[48] (+0xc0): 0x28300424 -> 0x283004a4  CONSTANT_BUFFER_ADDR_LOWER_SHIFTED6(0)
+  dw[58] (+0xe8): 0x28300444 -> 0x283004c4  CONSTANT_BUFFER_ADDR_LOWER_SHIFTED6(5)
+  Total differing dwords: 8 / 96
+
+--- [4] Dword diff: GRAPH VRC_0x30 (48, occ=2) vs VRC_0x31 (49, occ=2) -- knife-edge pair! ---
+  dw[14] (+0x38): 0x0209a108 -> 0x0209a10a  DEPENDENT_QMD0_POINTER (next graph node QMD ptr)
+  dw[32] (+0x80): 0x00000017 -> 0x0000001d  GRID_WIDTH (our tag)
+  dw[37] (+0x94): 0x08123001 -> 0x08123101  VIRTUAL_RESOURCE_COUNT[15:8] | REGISTER_COUNT[24:16] | BARRIER_COUNT[31:27] | CTA_DIM2[7:0]
+  dw[38] (+0x98): 0x0d5ff200 -> 0x33200000  PROGRAM_ADDRESS_LOWER
+  dw[42] (+0xa8): 0x4a332000 -> 0x4a33200c  PROGRAM_PREFETCH_ADDR_LOWER_SHIFTED
+  dw[48] (+0xc0): 0x28300464 -> 0x28300484  CONSTANT_BUFFER_ADDR_LOWER_SHIFTED6(0)
+  dw[58] (+0xe8): 0x28300484 -> 0x283004a4  CONSTANT_BUFFER_ADDR_LOWER_SHIFTED6(5)
+  Total differing dwords: 7 / 96
+
+--- [4] Dword diff: DIRECT cuLaunchKernel VRC_0x30 (48) vs VRC_0x31 (49) ---
+  dw[14] (+0x38): 0x0209a0e8 -> 0x0209a0ec  DEPENDENT_QMD0_POINTER
+  dw[15] (+0x3c): 0x0209a0ea -> 0x0209a0ee  DEPENDENT_QMD1_POINTER
+  dw[20] (+0x50): 0x05237c6c -> 0x05237c64  RELEASE_SEMAPHORE0_ADDR_LOWER
+  dw[32] (+0x80): 0x00000029 -> 0x0000002b  GRID_WIDTH (our tag)
+  dw[37] (+0x94): 0x08123001 -> 0x08123101  VIRTUAL_RESOURCE_COUNT[15:8] | REGISTER_COUNT[24:16] | BARRIER_COUNT[31:27] | CTA_DIM2[7:0]
+  dw[38] (+0x98): 0x0d5ff200 -> 0x33200000  PROGRAM_ADDRESS_LOWER
+  dw[42] (+0xa8): 0x4a0d5ff2 -> 0x4a332000  PROGRAM_PREFETCH_ADDR_LOWER_SHIFTED
+  dw[46] (+0xb8): 0x0000003a -> 0x0000003b  ARRIVE_AT_LATCH_ID
+  dw[48] (+0xc0): 0x28316800 -> 0x28316c00  CONSTANT_BUFFER_ADDR_LOWER_SHIFTED6(0)
+  dw[58] (+0xe8): 0x2831680c -> 0x28316c0c  CONSTANT_BUFFER_ADDR_LOWER_SHIFTED6(5)
+  Total differing dwords: 10 / 96
+
+--- [5] Live GPU-resident finalized SASS at QMD PROGRAM_ADDRESS (via device LDG) ---
+  LDG(VRC_0x00 @ 0x002b4a0d5fda00, 896 B) -> OK
+  LDG(VRC_0x10 @ 0x002b4a0d5fe600, 896 B) -> OK
+  LDG(VRC_0x30 @ 0x002b4a0d5ff200, 896 B) -> OK
+  LDG(VRC_0x31 @ 0x002b4a33200000, 896 B) -> OK
+  LDG(VRC_0x80 @ 0x002b4a33200c00, 896 B) -> OK
+
+  Live VRC_0x00 vs offline cubin .text.vec_add (896 B = 56 insns): 0 differing bytes
+  Live VRC_0x00 vs Live VRC_0x10 (896 B = 56 insns): 0 differing bytes
+  Live VRC_0x00 vs Live VRC_0x30 (896 B = 56 insns): 0 differing bytes
+  Live VRC_0x00 vs Live VRC_0x31 (896 B = 56 insns): 0 differing bytes
+  Live VRC_0x00 vs Live VRC_0x80 (896 B = 56 insns): 0 differing bytes
+
+  First 6 live 128-bit SASS instructions in VRAM (VRC_0x00 vs VRC_0x80 vs offline):
+    /*0000*/ live_0x00=000fe20000000800_0000df00ff017b82 | live_0x80=000fe20000000800_0000df00ff017b82 | cubin=000fe20000000800_0000df00ff017b82
+    /*0010*/ live_0x00=000e220000002500_00000000000d7919 | live_0x80=000e220000002500_00000000000d7919 | cubin=000e220000002500_00000000000d7919
+    /*0020*/ live_0x00=000e620008000a00_00006b00ff0477ac | live_0x80=000e620008000a00_00006b00ff0477ac | cubin=000e620008000a00_00006b00ff0477ac
+    /*0030*/ live_0x00=000ea20000002100_00000000000f7919 | live_0x80=000ea20000002100_00000000000f7919 | cubin=000ea20000002100_00000000000f7919
+    /*0040*/ live_0x00=001fca00078e00ff_000000200d007824 | live_0x80=001fca00078e00ff_000000200d007824 | cubin=001fca00078e00ff_000000200d007824
+    /*0050*/ live_0x00=004fe400078efcff_0000000f000b7212 | live_0x80=004fe400078efcff_0000000f000b7212 | cubin=004fe400078efcff_0000000f000b7212

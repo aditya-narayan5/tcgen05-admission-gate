@@ -1,0 +1,9 @@
+{
+  "date_utc": "2026-12-30",
+  "gpu": "NVIDIA B200",
+  "driver": "620.70.10",
+  "nvcc": "13.1.115",
+  "ncu": "Version 2025.4.1.0 (build 37053803) (public-release)",
+  "program": "src/sdepth_lab.cu",
+  "args": "sdepth"
+}

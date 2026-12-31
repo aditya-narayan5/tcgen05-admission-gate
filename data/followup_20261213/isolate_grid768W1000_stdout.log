@@ -1,0 +1,37 @@
+# device: NVIDIA B200 (sm_100), 148 SMs
+# run dir: $OUT_DIR
+# isolate: grid=768 (5.19 CTAs/SM over 148 SMs), hold=1000 us, reps=3
+# run dir: $OUT_DIR
+#   per-block: $OUT_DIR/isolate_grid768W1000.csv
+#   summary:   $OUT_DIR/isolate_summary_grid768W1000.csv
+#   log:       $OUT_DIR/isolate_grid768W1000.txt
+[isolate] RELINQUISH_ONLY  ncols=  0 rep=0  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  exp_live= 6  span=1000.2 us  ok
+[isolate] RELINQUISH_ONLY  ncols=  0 rep=1  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  exp_live= 6  span=1000.5 us  ok
+[isolate] RELINQUISH_ONLY  ncols=  0 rep=2  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  exp_live= 6  span=1000.1 us  ok
+[isolate] DORMANT          ncols= 32 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  exp_live= 1  span=6005.1 us  ok
+[isolate] DORMANT          ncols= 32 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  exp_live= 1  span=6005.1 us  ok
+[isolate] DORMANT          ncols= 32 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  exp_live= 1  span=6005.2 us  ok
+[isolate] D_BARRIER        ncols= 32 rep=0  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  exp_live= 6  span=1000.5 us  ok
+[isolate] D_BARRIER        ncols= 32 rep=1  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  exp_live= 6  span=1000.3 us  ok
+[isolate] D_BARRIER        ncols= 32 rep=2  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  exp_live= 6  span=1000.4 us  ok
+[isolate] D_CALL           ncols= 32 rep=0  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  exp_live= 6  span=1000.7 us  ok
+[isolate] D_CALL           ncols= 32 rep=1  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  exp_live= 6  span=1000.7 us  ok
+[isolate] D_CALL           ncols= 32 rep=2  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  exp_live= 6  span=1000.4 us  ok
+[isolate] D_ALLOC_ONLY     ncols= 32 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  exp_live= 1  span=6004.9 us  ok
+[isolate] D_ALLOC_ONLY     ncols= 32 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  exp_live= 1  span=6005.2 us  ok
+[isolate] D_ALLOC_ONLY     ncols= 32 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  exp_live= 1  span=6005.1 us  ok
+[isolate] D_DEALLOC_ONLY   ncols= 32 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  exp_live= 1  span=6005.3 us  ok
+[isolate] D_DEALLOC_ONLY   ncols= 32 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  exp_live= 1  span=6005.0 us  ok
+[isolate] D_DEALLOC_ONLY   ncols= 32 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  exp_live= 1  span=6005.2 us  ok
+
+# summary vs RELINQUISH_ONLY  (grid=768, hold=1000 us, 148 SMs, 3 reps)
+variant           occ  max_live exp_live  mean_span_us  check          attr_diffs
+RELINQUISH_ONLY    32         6        6        1000.3  ok             -
+DORMANT             1         1        1        6005.1  ok             numRegs:+6 sharedSizeBytes:+4
+D_BARRIER          32         6        6        1000.4  ok             numRegs:-2
+D_CALL             32         6        6        1000.6  ok             numRegs:-2
+D_ALLOC_ONLY        1         1        1        6005.0  ok             numRegs:-2 sharedSizeBytes:+4
+D_DEALLOC_ONLY      1         1        1        6005.2  ok             numRegs:-2
+# wrote $OUT_DIR/isolate_grid768W1000.csv
+# wrote $OUT_DIR/isolate_summary_grid768W1000.csv
+# wrote $OUT_DIR/isolate_grid768W1000.txt

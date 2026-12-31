@@ -1,0 +1,28 @@
+# out dir: $OUT_DIR  mode=gsctl
+# NVIDIA B200, 148 SMs
+[GSCTL] rep=0 gs_256x8  grid=   1184 gate=0 occ=8    0.5083 ms  6336.9 GB/s bad=0
+[GSCTL] rep=0 gs_256x8  grid=   1184 gate=1 occ=1    1.1541 ms  2791.1 GB/s bad=0
+[GSCTL] rep=0 gs_256x8  grid=   1184 gate=2 occ=1    0.5107 ms  6308.0 GB/s bad=0
+[GSCTL] rep=0 gs_256x8  grid=   1184 gate=3 occ=1    0.5093 ms  6324.4 GB/s bad=0
+[GSCTL] rep=0 flat_256  grid= 262144 gate=0 occ=8    0.4513 ms  7137.6 GB/s bad=0
+[GSCTL] rep=0 flat_256  grid= 262144 gate=1 occ=1    2.5814 ms  1247.9 GB/s bad=0
+[GSCTL] rep=0 flat_256  grid= 262144 gate=2 occ=1    1.3686 ms  2353.7 GB/s bad=0
+[GSCTL] rep=0 flat_256  grid= 262144 gate=3 occ=1    0.8488 ms  3795.2 GB/s bad=0
+[GSCTL] rep=1 gs_256x8  grid=   1184 gate=0 occ=8    0.5086 ms  6333.1 GB/s bad=0
+[GSCTL] rep=1 gs_256x8  grid=   1184 gate=1 occ=1    1.1541 ms  2791.1 GB/s bad=0
+[GSCTL] rep=1 gs_256x8  grid=   1184 gate=2 occ=1    0.5108 ms  6306.4 GB/s bad=0
+[GSCTL] rep=1 gs_256x8  grid=   1184 gate=3 occ=1    0.5090 ms  6328.4 GB/s bad=0
+[GSCTL] rep=1 flat_256  grid= 262144 gate=0 occ=8    0.4513 ms  7137.9 GB/s bad=0
+[GSCTL] rep=1 flat_256  grid= 262144 gate=1 occ=1    2.5813 ms  1247.9 GB/s bad=0
+[GSCTL] rep=1 flat_256  grid= 262144 gate=2 occ=1    1.2182 ms  2644.3 GB/s bad=0
+[GSCTL] rep=1 flat_256  grid= 262144 gate=3 occ=1    0.8488 ms  3795.1 GB/s bad=0
+[GSCTL] rep=2 gs_256x8  grid=   1184 gate=0 occ=8    0.5092 ms  6326.5 GB/s bad=0
+[GSCTL] rep=2 gs_256x8  grid=   1184 gate=1 occ=1    1.1544 ms  2790.3 GB/s bad=0
+[GSCTL] rep=2 gs_256x8  grid=   1184 gate=2 occ=1    0.5111 ms  6302.6 GB/s bad=0
+[GSCTL] rep=2 gs_256x8  grid=   1184 gate=3 occ=1    0.5081 ms  6339.1 GB/s bad=0
+[GSCTL] rep=2 flat_256  grid= 262144 gate=0 occ=8    0.4513 ms  7137.1 GB/s bad=0
+[GSCTL] rep=2 flat_256  grid= 262144 gate=1 occ=1    2.5842 ms  1246.5 GB/s bad=0
+[GSCTL] rep=2 flat_256  grid= 262144 gate=2 occ=1    1.2280 ms  2623.2 GB/s bad=0
+[GSCTL] rep=2 flat_256  grid= 262144 gate=3 occ=1    0.8494 ms  3792.2 GB/s bad=0
+# gsctl rc=0
+# DONE

@@ -1,0 +1,26 @@
+# out dir: <run-dir>
+[DIE] anchorA smid=0 slot=0  anchorB smid=2 slot=1  ->  die0 74 SMs, die1 74 SMs, ambiguous 0
+# die ok=1
+[CLIFF] NO_TCGEN05          bps=12 W=50 span=    50.2 us  ctas/SM max=12 min=12  die0=12.00 die1=12.00  live=12
+[CLIFF] NO_TCGEN05          bps=14 W=50 span=    50.2 us  ctas/SM max=14 min=14  die0=14.00 die1=14.00  live=14
+[CLIFF] NO_TCGEN05          bps=16 W=50 span=    50.2 us  ctas/SM max=16 min=16  die0=16.00 die1=16.00  live=16
+[CLIFF] NO_TCGEN05          bps=20 W=50 span=    50.3 us  ctas/SM max=20 min=20  die0=20.00 die1=20.00  live=20
+[CLIFF] NO_TCGEN05          bps=24 W=50 span=    50.3 us  ctas/SM max=24 min=24  die0=24.00 die1=24.00  live=24
+[CLIFF] NO_TCGEN05          bps=28 W=50 span=    50.4 us  ctas/SM max=28 min=28  die0=28.00 die1=28.00  live=28
+[CLIFF] NO_TCGEN05          bps=32 W=50 span=    50.5 us  ctas/SM max=32 min=32  die0=32.00 die1=32.00  live=32
+[CLIFF] DORMANT_RELINQUISH  bps=12 W=50 span=    55.4 us  ctas/SM max=15 min= 9  die0=9.57 die1=14.43  live=15
+[CLIFF] DORMANT_RELINQUISH  bps=14 W=50 span=    56.4 us  ctas/SM max=18 min=11  die0=11.00 die1=17.00  live=18
+[CLIFF] DORMANT_RELINQUISH  bps=16 W=50 span=    57.3 us  ctas/SM max=20 min=12  die0=12.86 die1=19.14  live=20
+[CLIFF] DORMANT_RELINQUISH  bps=20 W=50 span=    59.3 us  ctas/SM max=25 min=16  die0=16.00 die1=24.00  live=25
+[CLIFF] DORMANT_RELINQUISH  bps=24 W=50 span=    76.9 us  ctas/SM max=30 min=20  die0=20.00 die1=28.00  live=30
+[CLIFF] DORMANT_RELINQUISH  bps=28 W=50 span=    82.3 us  ctas/SM max=32 min=25  die0=26.08 die1=29.92  live=32
+[CLIFF] DORMANT_RELINQUISH  bps=32 W=50 span=   101.7 us  ctas/SM max=33 min=27  die0=31.93 die1=32.07  live=32
+[CLIFF] EARLY_32            bps=12 W=50 span=    57.2 us  ctas/SM max=14 min=10  die0=10.00 die1=14.00  live=14
+[CLIFF] EARLY_32            bps=14 W=50 span=   100.5 us  ctas/SM max=17 min=11  die0=11.97 die1=16.03  live=17
+[CLIFF] EARLY_32            bps=16 W=50 span=   100.6 us  ctas/SM max=17 min=15  die0=15.00 die1=17.00  live=17
+[CLIFF] EARLY_32            bps=20 W=50 span=   102.8 us  ctas/SM max=21 min=19  die0=19.01 die1=20.99  live=17
+[CLIFF] EARLY_32            bps=24 W=50 span=   105.2 us  ctas/SM max=25 min=23  die0=23.00 die1=25.00  live=17
+[CLIFF] EARLY_32            bps=28 W=50 span=   107.8 us  ctas/SM max=30 min=26  die0=26.00 die1=30.00  live=17
+[CLIFF] EARLY_32            bps=32 W=50 span=   150.9 us  ctas/SM max=33 min=31  die0=31.00 die1=33.00  live=17
+# die_cliff rc=0
+# DONE

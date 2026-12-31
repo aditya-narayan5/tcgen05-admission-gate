@@ -1,0 +1,147 @@
+{
+  "experiment": {
+    "gpu": "B200",
+    "sms": 148,
+    "grid": 1480,
+    "threads": 32,
+    "holdUs": 1000,
+    "drivers": [
+      "580.95.05",
+      "620.70.06",
+      "620.70.10"
+    ],
+    "driverMeasured": "620.70.10",
+    "nvcc": "13.1.115",
+    "kernel": "vec_add",
+    "source": "src/vec_add.cu",
+    "patchSection": ".nv.merc.nv.info.vec_add",
+    "patchFileOffset": "0x111e",
+    "cubinBytes": 6344,
+    "sassDiffBytes": 0,
+    "case0x00": "VEC_ADD_0x00",
+    "case0x80": "VEC_ADD_0x80",
+    "rep": 0
+  },
+  "states": {
+    "0x00": {
+      "occApi": 32,
+      "maxLive": 10,
+      "overlapPairs": 6660,
+      "spanUs": 1000.9,
+      "spanUsExact": 1000.864,
+      "sm": 19,
+      "ctas": [
+        {
+          "id": 19,
+          "startUs": 0.032,
+          "endUs": 1000.32
+        },
+        {
+          "id": 167,
+          "startUs": 0.032,
+          "endUs": 1000.32
+        },
+        {
+          "id": 315,
+          "startUs": 0.064,
+          "endUs": 1000.32
+        },
+        {
+          "id": 463,
+          "startUs": 0.064,
+          "endUs": 1000.32
+        },
+        {
+          "id": 611,
+          "startUs": 0.096,
+          "endUs": 1000.352
+        },
+        {
+          "id": 765,
+          "startUs": 0.096,
+          "endUs": 1000.352
+        },
+        {
+          "id": 913,
+          "startUs": 0.096,
+          "endUs": 1000.352
+        },
+        {
+          "id": 1061,
+          "startUs": 0.096,
+          "endUs": 1000.352
+        },
+        {
+          "id": 1209,
+          "startUs": 0.128,
+          "endUs": 1000.352
+        },
+        {
+          "id": 1351,
+          "startUs": 0.288,
+          "endUs": 1000.352
+        }
+      ]
+    },
+    "0x80": {
+      "occApi": 1,
+      "maxLive": 1,
+      "overlapPairs": 0,
+      "spanUs": 10004.3,
+      "spanUsExact": 10004.32,
+      "sm": 19,
+      "ctas": [
+        {
+          "id": 19,
+          "startUs": 0.032,
+          "endUs": 1000.32
+        },
+        {
+          "id": 206,
+          "startUs": 1000.544,
+          "endUs": 2000.768
+        },
+        {
+          "id": 335,
+          "startUs": 2000.96,
+          "endUs": 3001.184
+        },
+        {
+          "id": 502,
+          "startUs": 3001.408,
+          "endUs": 4001.664
+        },
+        {
+          "id": 650,
+          "startUs": 4001.888,
+          "endUs": 5002.08
+        },
+        {
+          "id": 798,
+          "startUs": 5002.304,
+          "endUs": 6002.56
+        },
+        {
+          "id": 946,
+          "startUs": 6002.784,
+          "endUs": 7003.008
+        },
+        {
+          "id": 1095,
+          "startUs": 7003.2,
+          "endUs": 8003.424
+        },
+        {
+          "id": 1242,
+          "startUs": 8003.648,
+          "endUs": 9003.904
+        },
+        {
+          "id": 1390,
+          "startUs": 9004.128,
+          "endUs": 10004.32
+        }
+      ]
+    }
+  }
+}

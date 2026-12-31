@@ -1,0 +1,6 @@
+# Keep data and logs byte-for-byte as recorded.
+data/** -text
+*.gz binary
+*.cubin binary
+*.sh text eol=lf
+Makefile text eol=lf

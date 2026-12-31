@@ -1,0 +1,7 @@
+id,kernel,old_vrc,new_vrc,status,occ_api,max_live_per_sm,overlap_pairs,span_us,verified
+VEC_ADD_0x00,vec_add,0x00,0x00,OK,32,10,6660,1000.864,1
+VEC_ADD_0x00,vec_add,0x00,0x00,OK,32,10,6660,1000.512,1
+VEC_ADD_0x00,vec_add,0x00,0x00,OK,32,10,6660,1000.832,1
+VEC_ADD_0x80,vec_add,0x00,0x80,OK,1,1,0,10004.320,1
+VEC_ADD_0x80,vec_add,0x00,0x80,OK,1,1,0,10004.960,1
+VEC_ADD_0x80,vec_add,0x00,0x80,OK,1,1,0,10004.192,1

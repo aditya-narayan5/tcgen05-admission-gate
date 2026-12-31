@@ -1,0 +1,11 @@
+SEMANTIC EIATTR_AT_ENTRY_FRAGMENTS              plain=—                      dormant=At Entry Fragments : AT_ENTRY_FRAGMENT_TMEM_CTA1_V2
+layout   EIATTR_COOP_GROUP_INSTR_OFFSETS        plain=0x130                  dormant=0xc0 0x2b0 0x3b0 0x5d0 0x6f0
+layout   EIATTR_COOP_GROUP_MASK_REGIDS          plain=0xffffffff             dormant=0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff
+layout   EIATTR_CRS_STACK_SIZE                  plain=—                      dormant=0x0
+layout   EIATTR_EXIT_INSTR_OFFSETS              plain=0x1a0 0x260            dormant=0x760 0x810
+layout   EIATTR_INT_WARP_WIDE_INSTR_OFFSETS     plain=—                      dormant=0x4b0 0x4d0 0x500
+layout   EIATTR_NUM_BARRIERS                    plain=—                      dormant=0x1
+layout   EIATTR_PARAM_CBANK                     plain=0x9 0x140380           dormant=0x10 0x140380
+SEMANTIC EIATTR_RESERVED_SMEM_USED              plain=—                      dormant=(present)
+SEMANTIC EIATTR_TCGEN05_1CTA_USED               plain=—                      dormant=(present)
+SEMANTIC EIATTR_VRC_CTA_INIT_COUNT              plain=0x0                    dormant=0x80

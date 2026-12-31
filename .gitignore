@@ -1,0 +1,11 @@
+# Build output (make clean)
+/build/
+# Experiment output (make reproduce, scripts/reproduce_all.sh)
+/out/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Editors and OS
+.~lock.*
+*.swp
+.DS_Store

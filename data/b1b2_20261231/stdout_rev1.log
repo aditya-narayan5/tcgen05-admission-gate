@@ -1,0 +1,117 @@
+# device: NVIDIA B200  SMs=148  driverAPI=13050 runtime=13010
+# reservedSharedMemoryPerBlock=1024 B  maxSharedMemoryPerSM=233472 B
+# occupancy: arm, occ_A(as launched), occ_B(as launched)
+# occ B1B2_c0_pad1K_cap4_Bdef      A= 4 B=16
+# occ B1B2_c0_pad1K_cap4_Bc0       A= 4 B= 8
+# occ B1B2_c0_pad3K_cap2_Bdef      A= 2 B=16
+# occ B1B2_c0_pad3K_cap2_Bc0       A= 2 B= 8
+# occ B1B2_c4_pad3K_cap4_Bdef      A= 4 B=16
+# occ B1B2_c4_pad3K_cap4_Bc4       A= 4 B=16
+# occ B1B2_c8_pad3K_cap8_Bc8       A= 8 B=16
+# occ B1B2_c29_pad15K_cap6_Bc29    A= 6 B=16
+# occ B1B2_c29_pad15K_cap6_Bdef    A= 6 B=16
+# occ VRC_v16_cap8_pad0_B00        A= 8 B=16
+# occ VRC_v21_cap6_pad0_B00        A= 6 B=16
+# occ VRC_v48_cap2_pad0_B00        A= 2 B=16
+# occ M_SMEM_c8_pad3K_cap8         A= 8 B=16
+# occ M_VRC_v16_c8_pad0_cap8       A= 8 B=16
+# occ M_SMEM_c0_pad3K_cap2         A= 2 B= 8
+# occ M_VRC_v48_c0_pad0_cap2       A= 2 B= 8
+CSV,group,arm,rep,carveout_A,s_pad_A,carveout_B,ga,gb,a_max_live,a_min_per_sm,a_sms,a_span_ns,a_last_trig_ns,b_first_start_ns,b_coresident,b_total,b_max_live_during_A,b_sms_with_overlap,med_Bpre_minus_Aend_ns,med_Bwait_minus_Aend_ns,bad
+CSV,L,B1B2_c0_pad1K_cap4_Bdef,0,0,1024,-1,592,592,4,4,148,200352,288,200576,0,592,0,0,544,1600,0
+[L] B1B2_c0_pad1K_cap4_Bdef      rep=0 A_live= 4 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.544 us bad=0
+CSV,L,B1B2_c0_pad1K_cap4_Bc0,0,0,1024,0,592,592,4,4,148,200384,288,200736,0,592,0,0,480,1344,0
+[L] B1B2_c0_pad1K_cap4_Bc0       rep=0 A_live= 4 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,L,B1B2_c0_pad3K_cap2_Bdef,0,0,3072,-1,296,592,2,2,148,200384,288,200544,0,592,0,0,480,1504,0
+[L] B1B2_c0_pad3K_cap2_Bdef      rep=0 A_live= 2 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,L,B1B2_c0_pad3K_cap2_Bc0,0,0,3072,0,296,592,2,2,148,200384,320,200704,0,592,0,0,480,1216,0
+[L] B1B2_c0_pad3K_cap2_Bc0       rep=0 A_live= 2 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,L,B1B2_c4_pad3K_cap4_Bdef,0,4,3072,-1,592,592,4,4,148,200384,288,200544,0,592,0,0,448,1568,0
+[L] B1B2_c4_pad3K_cap4_Bdef      rep=0 A_live= 4 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.448 us bad=0
+CSV,L,B1B2_c4_pad3K_cap4_Bc4,0,4,3072,4,592,592,4,4,148,200416,320,200736,0,592,0,0,480,1344,0
+[L] B1B2_c4_pad3K_cap4_Bc4       rep=0 A_live= 4 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,L,B1B2_c8_pad3K_cap8_Bc8,0,8,3072,8,1184,592,8,8,148,200384,288,200672,0,592,0,0,480,1728,0
+[L] B1B2_c8_pad3K_cap8_Bc8       rep=0 A_live= 8 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,L,B1B2_c29_pad15K_cap6_Bc29,0,29,15360,29,888,592,6,6,148,200416,320,2144,592,592,4,148,-198080,1632,0
+[L] B1B2_c29_pad15K_cap6_Bc29    rep=0 A_live= 6 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.080 us bad=0
+CSV,L,B1B2_c29_pad15K_cap6_Bdef,0,29,15360,-1,888,592,6,6,148,200384,288,1632,592,592,4,148,-198656,1504,0
+[L] B1B2_c29_pad15K_cap6_Bdef    rep=0 A_live= 6 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.656 us bad=0
+CSV,V,VRC_v16_cap8_pad0_B00,0,-1,0,-1,1184,592,8,8,148,200448,352,1760,592,592,4,148,-198496,1728,0
+[V] VRC_v16_cap8_pad0_B00        rep=0 A_live= 8 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.496 us bad=0
+CSV,V,VRC_v21_cap6_pad0_B00,0,-1,0,-1,888,592,6,6,148,200384,288,1792,592,592,4,148,-198496,1472,0
+[V] VRC_v21_cap6_pad0_B00        rep=0 A_live= 6 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.496 us bad=0
+CSV,V,VRC_v48_cap2_pad0_B00,0,-1,0,-1,296,592,2,2,148,200416,320,1888,592,592,4,148,-198304,1344,0
+[V] VRC_v48_cap2_pad0_B00        rep=0 A_live= 2 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.304 us bad=0
+CSV,M,M_SMEM_c8_pad3K_cap8,0,8,3072,8,1184,592,8,8,148,200416,320,200704,0,592,0,0,480,1696,0
+[M] M_SMEM_c8_pad3K_cap8         rep=0 A_live= 8 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,M,M_VRC_v16_c8_pad0_cap8,0,8,0,8,1184,592,8,8,148,200448,352,1536,592,592,4,148,-198752,1728,0
+[M] M_VRC_v16_c8_pad0_cap8       rep=0 A_live= 8 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.752 us bad=0
+CSV,M,M_SMEM_c0_pad3K_cap2,0,0,3072,0,296,592,2,2,148,200352,256,200544,0,592,0,0,448,1472,0
+[M] M_SMEM_c0_pad3K_cap2         rep=0 A_live= 2 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.448 us bad=0
+CSV,M,M_VRC_v48_c0_pad0_cap2,0,0,0,0,296,592,2,2,148,200416,320,1696,592,592,4,148,-198496,1312,0
+[M] M_VRC_v48_c0_pad0_cap2       rep=0 A_live= 2 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.496 us bad=0
+CSV,L,B1B2_c0_pad1K_cap4_Bdef,1,0,1024,-1,592,592,4,4,148,200352,256,200576,0,592,0,0,544,1600,0
+[L] B1B2_c0_pad1K_cap4_Bdef      rep=1 A_live= 4 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.544 us bad=0
+CSV,L,B1B2_c0_pad1K_cap4_Bc0,1,0,1024,0,592,592,4,4,148,200384,320,200736,0,592,0,0,480,1376,0
+[L] B1B2_c0_pad1K_cap4_Bc0       rep=1 A_live= 4 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,L,B1B2_c0_pad3K_cap2_Bdef,1,0,3072,-1,296,592,2,2,148,200352,256,200544,0,592,0,0,480,1504,0
+[L] B1B2_c0_pad3K_cap2_Bdef      rep=1 A_live= 2 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,L,B1B2_c0_pad3K_cap2_Bc0,1,0,3072,0,296,592,2,2,148,200416,320,200704,0,592,0,0,448,1184,0
+[L] B1B2_c0_pad3K_cap2_Bc0       rep=1 A_live= 2 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.448 us bad=0
+CSV,L,B1B2_c4_pad3K_cap4_Bdef,1,4,3072,-1,592,592,4,4,148,200352,288,200544,0,592,0,0,448,1568,0
+[L] B1B2_c4_pad3K_cap4_Bdef      rep=1 A_live= 4 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.448 us bad=0
+CSV,L,B1B2_c4_pad3K_cap4_Bc4,1,4,3072,4,592,592,4,4,148,200384,320,200736,0,592,0,0,480,1376,0
+[L] B1B2_c4_pad3K_cap4_Bc4       rep=1 A_live= 4 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,L,B1B2_c8_pad3K_cap8_Bc8,1,8,3072,8,1184,592,8,8,148,200384,320,200672,0,592,0,0,512,1696,0
+[L] B1B2_c8_pad3K_cap8_Bc8       rep=1 A_live= 8 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.512 us bad=0
+CSV,L,B1B2_c29_pad15K_cap6_Bc29,1,29,15360,29,888,592,6,6,148,200384,288,2144,592,592,4,148,-198048,1632,0
+[L] B1B2_c29_pad15K_cap6_Bc29    rep=1 A_live= 6 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.048 us bad=0
+CSV,L,B1B2_c29_pad15K_cap6_Bdef,1,29,15360,-1,888,592,6,6,148,200384,320,1760,592,592,4,148,-198528,1536,0
+[L] B1B2_c29_pad15K_cap6_Bdef    rep=1 A_live= 6 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.528 us bad=0
+CSV,V,VRC_v16_cap8_pad0_B00,1,-1,0,-1,1184,592,8,8,148,200416,352,1504,592,592,4,148,-198752,1728,0
+[V] VRC_v16_cap8_pad0_B00        rep=1 A_live= 8 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.752 us bad=0
+CSV,V,VRC_v21_cap6_pad0_B00,1,-1,0,-1,888,592,6,6,148,200384,320,2368,592,592,4,148,-197952,1504,0
+[V] VRC_v21_cap6_pad0_B00        rep=1 A_live= 6 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -197.952 us bad=0
+CSV,V,VRC_v48_cap2_pad0_B00,1,-1,0,-1,296,592,2,2,148,200416,320,1760,592,592,4,148,-198464,1312,0
+[V] VRC_v48_cap2_pad0_B00        rep=1 A_live= 2 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.464 us bad=0
+CSV,M,M_SMEM_c8_pad3K_cap8,1,8,3072,8,1184,592,8,8,148,200416,320,200704,0,592,0,0,480,1696,0
+[M] M_SMEM_c8_pad3K_cap8         rep=1 A_live= 8 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,M,M_VRC_v16_c8_pad0_cap8,1,8,0,8,1184,592,8,8,148,200448,352,1536,592,592,4,148,-198752,1728,0
+[M] M_VRC_v16_c8_pad0_cap8       rep=1 A_live= 8 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.752 us bad=0
+CSV,M,M_SMEM_c0_pad3K_cap2,1,0,3072,0,296,592,2,2,148,200384,288,200544,0,592,0,0,448,1472,0
+[M] M_SMEM_c0_pad3K_cap2         rep=1 A_live= 2 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.448 us bad=0
+CSV,M,M_VRC_v48_c0_pad0_cap2,1,0,0,0,296,592,2,2,148,200416,320,2080,592,592,4,148,-198112,1312,0
+[M] M_VRC_v48_c0_pad0_cap2       rep=1 A_live= 2 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.112 us bad=0
+CSV,L,B1B2_c0_pad1K_cap4_Bdef,2,0,1024,-1,592,592,4,4,148,200352,288,200576,0,592,0,0,544,1568,0
+[L] B1B2_c0_pad1K_cap4_Bdef      rep=2 A_live= 4 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.544 us bad=0
+CSV,L,B1B2_c0_pad1K_cap4_Bc0,2,0,1024,0,592,592,4,4,148,200416,320,200704,0,592,0,0,480,1344,0
+[L] B1B2_c0_pad1K_cap4_Bc0       rep=2 A_live= 4 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,L,B1B2_c0_pad3K_cap2_Bdef,2,0,3072,-1,296,592,2,2,148,200352,256,200544,0,592,0,0,480,1504,0
+[L] B1B2_c0_pad3K_cap2_Bdef      rep=2 A_live= 2 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,L,B1B2_c0_pad3K_cap2_Bc0,2,0,3072,0,296,592,2,2,148,200384,288,200704,0,592,0,0,480,1216,0
+[L] B1B2_c0_pad3K_cap2_Bc0       rep=2 A_live= 2 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,L,B1B2_c4_pad3K_cap4_Bdef,2,4,3072,-1,592,592,4,4,148,200352,288,200544,0,592,0,0,448,1568,0
+[L] B1B2_c4_pad3K_cap4_Bdef      rep=2 A_live= 4 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.448 us bad=0
+CSV,L,B1B2_c4_pad3K_cap4_Bc4,2,4,3072,4,592,592,4,4,148,200416,320,200704,0,592,0,0,480,1344,0
+[L] B1B2_c4_pad3K_cap4_Bc4       rep=2 A_live= 4 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,L,B1B2_c8_pad3K_cap8_Bc8,2,8,3072,8,1184,592,8,8,148,200352,288,200672,0,592,0,0,512,1728,0
+[L] B1B2_c8_pad3K_cap8_Bc8       rep=2 A_live= 8 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.512 us bad=0
+CSV,L,B1B2_c29_pad15K_cap6_Bc29,2,29,15360,29,888,592,6,6,148,200384,288,2400,592,592,4,148,-197792,1632,0
+[L] B1B2_c29_pad15K_cap6_Bc29    rep=2 A_live= 6 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -197.792 us bad=0
+CSV,L,B1B2_c29_pad15K_cap6_Bdef,2,29,15360,-1,888,592,6,6,148,200384,288,2240,592,592,4,148,-198048,1504,0
+[L] B1B2_c29_pad15K_cap6_Bdef    rep=2 A_live= 6 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.048 us bad=0
+CSV,V,VRC_v16_cap8_pad0_B00,2,-1,0,-1,1184,592,8,8,148,200448,352,1792,592,592,4,148,-198464,1760,0
+[V] VRC_v16_cap8_pad0_B00        rep=2 A_live= 8 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.464 us bad=0
+CSV,V,VRC_v21_cap6_pad0_B00,2,-1,0,-1,888,592,6,6,148,200416,320,1952,592,592,4,148,-198400,1472,0
+[V] VRC_v21_cap6_pad0_B00        rep=2 A_live= 6 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.400 us bad=0
+CSV,V,VRC_v48_cap2_pad0_B00,2,-1,0,-1,296,592,2,2,148,200416,320,1984,592,592,4,148,-198208,1344,0
+[V] VRC_v48_cap2_pad0_B00        rep=2 A_live= 2 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.208 us bad=0
+CSV,M,M_SMEM_c8_pad3K_cap8,2,8,3072,8,1184,592,8,8,148,200416,320,200704,0,592,0,0,480,1696,0
+[M] M_SMEM_c8_pad3K_cap8         rep=2 A_live= 8 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.480 us bad=0
+CSV,M,M_VRC_v16_c8_pad0_cap8,2,8,0,8,1184,592,8,8,148,200448,352,1536,592,592,4,148,-198752,1760,0
+[M] M_VRC_v16_c8_pad0_cap8       rep=2 A_live= 8 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.752 us bad=0
+CSV,M,M_SMEM_c0_pad3K_cap2,2,0,3072,0,296,592,2,2,148,200384,288,200544,0,592,0,0,448,1472,0
+[M] M_SMEM_c0_pad3K_cap2         rep=2 A_live= 2 B_cores=  0/592 (max/SM=0, SMs=  0) med(Bpre-Aend)=   +0.448 us bad=0
+CSV,M,M_VRC_v48_c0_pad0_cap2,2,0,0,0,296,592,2,2,148,200416,320,1568,592,592,4,148,-198656,1312,0
+[M] M_VRC_v48_c0_pad0_cap2       rep=2 A_live= 2 B_cores=592/592 (max/SM=4, SMs=148) med(Bpre-Aend)= -198.656 us bad=0
+# done

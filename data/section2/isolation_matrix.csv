@@ -1,0 +1,8 @@
+variant,kernel_symbol,source,VRC_CTA_INIT_COUNT,TCGEN05_1CTA_USED,RESERVED_SMEM_USED,AT_ENTRY_FRAGMENTS,NUM_BARRIERS,CRS_STACK_SIZE,COOP_GROUP_INSTR_OFFSETS_count,numRegs_vs_RELINQUISH_ONLY,sharedSizeBytes_vs_RELINQUISH_ONLY,occ_api,max_live_per_sm_grid768,span_us_grid768
+NO_TCGEN05_PLAIN,_Z10tmem_probeIL4Mode2ELi0EEvP3Recyi,local rebuild (attrs) + run B log (occ),0x0,-,-,-,-,-,1,,,32,6,1000.5
+RELINQUISH_ONLY,_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,isolate_eiattr.csv (baseline) + October isolate run,0x0,yes,yes,TMEM_CTA1_V2,-,-,1,0,0,32,6,1000.4
+DORMANT,_Z18tmem_probe_dormantP3Recyi,isolate_eiattr.csv + October isolate run,0x80,yes,yes,TMEM_CTA1_V2,0x1,0x0,5,+6,+4,1,1,6005.2
+D_BARRIER,_Z20tmem_isolate_barrierP3Recyi,isolate_eiattr.csv + October isolate run,0x0,-,-,-,0x1,-,1,-2,0,32,6,1000.6
+D_CALL,_Z17tmem_isolate_callP3Recyi,isolate_eiattr.csv + October isolate run,0x0,-,-,-,-,0x0,1,-2,0,32,6,1000.4
+D_ALLOC_ONLY,_Z23tmem_isolate_alloc_onlyP3Recyi,isolate_eiattr.csv + October isolate run,0x80,yes,yes,TMEM_CTA1_V2,-,0x0,3,-2,+4,1,1,6005.2
+D_DEALLOC_ONLY,_Z25tmem_isolate_dealloc_onlyP3Recyi,isolate_eiattr.csv + October isolate run,0x80,yes,yes,TMEM_CTA1_V2,-,0x0,3,-2,0,1,1,6005.2

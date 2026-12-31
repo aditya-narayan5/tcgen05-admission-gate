@@ -1,0 +1,112 @@
+{
+ "provenance": {
+  "toolchain": "nvcc/cuobjdump 13.1.115 (same as the B200 runs)",
+  "arch": "sm_100a",
+  "flags": "-O3",
+  "sources": "src/tcgen05_probe.cu: tmem_probe<NO_TCGEN05,0> (plain), tmem_probe_dormant, tmem_probe_dormant_rel; rebuilt as one cubin per kernel from src/isolation (scripts/isolation_check.sh)",
+  "cross_check": "An October 2026 dump of the same kernels gives the same offsets (dormant_rel 0x0360, dormant 0x0370)",
+  "occupancy_source": "B200 runs, data/probe_grid*.csv + run logs (occ_limit field)"
+ },
+ "grep_uvirtcount": {
+  "command": "cuobjdump -sass tmem_probe_dormant_rel.cubin | grep UVIRTCOUNT",
+  "output": "        /*0360*/                   UVIRTCOUNT.DEALLOC.SMPOOL 0x80 ;",
+  "note": "single-kernel cubin. The full tcgen05_probe binary has 11 UVIRTCOUNT lines across its kernels; for that file use -fun _Z22tmem_probe_dormant_relP3Recyi"
+ },
+ "ptx_to_sass": [
+  {
+   "ptx": "tcgen05.alloc.cta_group::1.sync.aligned.shared::cta.b32 [slot], 32;",
+   "sass_core": "UTCATOMSWS.FIND_AND_SET.ALIGN UP0, UR6, UR6",
+   "offsets": [
+    "0x0160",
+    "0x01c0 (retry loop after NANOSLEEP 0x64)"
+   ],
+   "operand": "UR6 = ncols/32 granules: 32->0x1, 128->0x4 (mask 0xf), 512->0x10 (mask 0xffff)",
+   "reads_as": "atomically find and SET a free aligned run of bits in a 16-bit map of 32-column granules",
+   "names_permit": false
+  },
+  {
+   "ptx": "tcgen05.dealloc.cta_group::1.sync.aligned.b32 taddr, 32;",
+   "sass_core": "UTCATOMSWS.AND URZ, UR5",
+   "offsets": [
+    "0x0650"
+   ],
+   "operand": "UR5 = ~mask (LOP3 ... 0x33 = bitwise NOT)",
+   "reads_as": "atomically CLEAR those bits again",
+   "names_permit": false
+  },
+  {
+   "ptx": "tcgen05.relinquish_alloc_permit.cta_group::1.sync.aligned;",
+   "sass_core": "UVIRTCOUNT.DEALLOC.SMPOOL 0x80",
+   "offsets": [
+    "0x0360"
+   ],
+   "operand": "immediate 0x80, the same for ncols 32/128/512",
+   "reads_as": "give 128 units back to an SM-wide pool",
+   "names_permit": true
+  }
+ ],
+ "sass_census_dormant_rel": {
+  "UTCATOMSWS.FIND_AND_SET.ALIGN": 2,
+  "UTCATOMSWS.AND": 1,
+  "UVIRTCOUNT.DEALLOC.SMPOOL": 1,
+  "UVIRTCOUNT.ALLOC.*": 0
+ },
+ "occupancy_api": {
+  "call": "cudaOccupancyMaxActiveBlocksPerMultiprocessor(&n, k, 32, 0)",
+  "plain": 32,
+  "dormant": 1,
+  "dormant_rel": 1
+ },
+ "measured_b200_grid1480_hold1000us": {
+  "plain": {
+   "span_us": 1000.5,
+   "max_live_per_sm": 10
+  },
+  "dormant": {
+   "span_us": 10009.1,
+   "max_live_per_sm": 1
+  },
+  "dormant_rel": {
+   "span_us": 1004.7,
+   "max_live_per_sm": 12,
+   "note": "occupancy API says 1"
+  }
+ },
+ "elf_diff_plain_vs_dormant": {
+  "semantic": [
+   {
+    "attr": "EIATTR_TCGEN05_1CTA_USED",
+    "plain": null,
+    "dormant": "present (no value)"
+   },
+   {
+    "attr": "EIATTR_VRC_CTA_INIT_COUNT",
+    "plain": "0x0",
+    "dormant": "0x80"
+   },
+   {
+    "attr": "EIATTR_AT_ENTRY_FRAGMENTS",
+    "plain": null,
+    "dormant": "AT_ENTRY_FRAGMENT_TMEM_CTA1_V2"
+   },
+   {
+    "attr": "EIATTR_RESERVED_SMEM_USED",
+    "plain": null,
+    "dormant": "present (no value)"
+   }
+  ],
+  "layout_only": [
+   "EIATTR_COOP_GROUP_INSTR_OFFSETS",
+   "EIATTR_COOP_GROUP_MASK_REGIDS",
+   "EIATTR_EXIT_INSTR_OFFSETS",
+   "EIATTR_INT_WARP_WIDE_INSTR_OFFSETS",
+   "EIATTR_PARAM_CBANK",
+   "EIATTR_CRS_STACK_SIZE",
+   "EIATTR_NUM_BARRIERS"
+  ]
+ },
+ "side_findings": {
+  "relinquish_only_kernel": "tmem_probe<RELINQUISH_ONLY,0>: VRC_CTA_INIT_COUNT = 0x0 yet SASS still has UVIRTCOUNT.DEALLOC.SMPOOL 0x80 at 0x0070 (charged 0, returns 128)",
+  "software_guard_inferred": "relinquish also does @P0 STS.U8 [reserved+0x1c], 1; alloc first does LDS.U8 [reserved+0x1c] and branches to a BPT.TRAP stub if set. Inferred from SASS only, never executed."
+ }
+}

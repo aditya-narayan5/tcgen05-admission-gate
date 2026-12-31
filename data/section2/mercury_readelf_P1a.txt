@@ -1,0 +1,22 @@
+$ readelf -SW P1a_plain_sass0x80.cubin   (filtered; 3 readelf "Unexpected value in info field" warnings on stderr omitted)
+  [Nr] Name              Type            Address          Off    Size   ES Flg Lk Inf Al
+  [ 7] .nv.info          LOPROC+0        0000000000000000 000d28 000090 00      3   0  4
+  [ 9] .nv.info.k_relinquish_only LOPROC+0        0000000000000000 000dd8 00009c 00   I  3  16  4
+  [10] .nv.info.k_dormant LOPROC+0        0000000000000000 000e74 0000d8 00   I  3  17  4
+  [11] .nv.info.k_plain  LOPROC+0        0000000000000000 000f4c 00008c 00   I  3  18  4
+  [28] .nv.merc.nv.info  LOPROC+0x83     0000000000000000 003664 000090 00   p 36   0  4
+  [29] .nv.merc.nv.info.k_relinquish_only LOPROC+0x83     0000000000000000 0036f4 0000a8 00  Ip 36  24  4
+  [30] .nv.merc.nv.info.k_dormant LOPROC+0x83     0000000000000000 00379c 0000e4 00  Ip 36  25  4
+  [31] .nv.merc.nv.info.k_plain LOPROC+0x83     0000000000000000 003880 000098 00  Ip 36  26  4
+
+Patched bytes: P1a 0xfa2 (in [11] .nv.info.k_plain 0xf4c-0xfd8); P1b 0x38fa (in [31] .nv.merc.nv.info.k_plain 0x3880-0x3918)
+
+id,kernel,old_vrc,new_vrc,status,occ_api,max_live_per_sm,overlap_pairs,span_us
+P0_orig_plain,k_plain,0x00,0x00,OK,32,10,6660,1000.256
+P0_orig_plain,k_plain,0x00,0x00,OK,32,10,6660,1000.544
+P1a_plain_sass0x80,k_plain,0x00,0x80,OK,32,10,6660,1000.416
+P1a_plain_sass0x80,k_plain,0x00,0x80,OK,32,10,6660,1000.384
+P1b_plain_merc0x80,k_plain,0x00,0x80,OK,1,1,0,10004.960
+P1b_plain_merc0x80,k_plain,0x00,0x80,OK,1,1,0,10005.216
+
+cuobjdump -elf, k_plain VRC: P1a reports 0x80 (GPU ignores); P1b reports 0x0 (GPU enforces 0x80). cuobjdump -elf prints no .nv.merc.* sections.

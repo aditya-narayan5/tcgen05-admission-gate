@@ -1,0 +1,146 @@
+{
+  "experiment": {
+    "gpu": "B200",
+    "sms": 148,
+    "grid": 1480,
+    "threads": 32,
+    "holdUs": 1000,
+    "drivers": [
+      "580.95.05",
+      "620.70.06",
+      "620.70.10"
+    ],
+    "driverMeasured": "620.70.10",
+    "nvcc": "13.1.115",
+    "kernel": "k_dormant",
+    "source": "src/patch_kernels.cu",
+    "sassFile": "build/k_dormant.sass",
+    "patchSection": ".nv.info.k_dormant + .nv.merc.nv.info.k_dormant (2 bytes; merc-only 1-byte reverse patch: data/followup_20261213/followup_caps.csv F_dormant_merc0x00)",
+    "sassDiffBytes": 0,
+    "case0x00": "P2_dormant_0x00",
+    "case0x80": "P0_orig_dormant",
+    "rep": 0
+  },
+  "states": {
+    "0x00": {
+      "occApi": 32,
+      "maxLive": 10,
+      "overlapPairs": 6660,
+      "spanUs": 1000.4,
+      "spanUsExact": 1000.384,
+      "sm": 19,
+      "ctas": [
+        {
+          "id": 19,
+          "startUs": 0.032,
+          "endUs": 1000.384
+        },
+        {
+          "id": 167,
+          "startUs": 0.032,
+          "endUs": 1000.384
+        },
+        {
+          "id": 315,
+          "startUs": 0.064,
+          "endUs": 1000.384
+        },
+        {
+          "id": 463,
+          "startUs": 0.064,
+          "endUs": 1000.384
+        },
+        {
+          "id": 611,
+          "startUs": 0.064,
+          "endUs": 1000.384
+        },
+        {
+          "id": 765,
+          "startUs": 0.096,
+          "endUs": 1000.384
+        },
+        {
+          "id": 913,
+          "startUs": 0.096,
+          "endUs": 1000.384
+        },
+        {
+          "id": 1061,
+          "startUs": 0.096,
+          "endUs": 1000.384
+        },
+        {
+          "id": 1209,
+          "startUs": 0.128,
+          "endUs": 1000.384
+        },
+        {
+          "id": 1351,
+          "startUs": 0.128,
+          "endUs": 1000.384
+        }
+      ]
+    },
+    "0x80": {
+      "occApi": 1,
+      "maxLive": 1,
+      "overlapPairs": 0,
+      "spanUs": 10009.2,
+      "spanUsExact": 10009.216,
+      "sm": 19,
+      "ctas": [
+        {
+          "id": 19,
+          "startUs": 0.0,
+          "endUs": 1000.064
+        },
+        {
+          "id": 179,
+          "startUs": 1000.736,
+          "endUs": 2001.024
+        },
+        {
+          "id": 332,
+          "startUs": 2001.632,
+          "endUs": 3001.984
+        },
+        {
+          "id": 481,
+          "startUs": 3002.592,
+          "endUs": 4002.944
+        },
+        {
+          "id": 628,
+          "startUs": 4003.552,
+          "endUs": 5003.904
+        },
+        {
+          "id": 742,
+          "startUs": 5004.48,
+          "endUs": 6004.864
+        },
+        {
+          "id": 903,
+          "startUs": 6005.472,
+          "endUs": 7005.824
+        },
+        {
+          "id": 1051,
+          "startUs": 7006.4,
+          "endUs": 8006.784
+        },
+        {
+          "id": 1198,
+          "startUs": 8007.392,
+          "endUs": 9007.744
+        },
+        {
+          "id": 1348,
+          "startUs": 9008.352,
+          "endUs": 10008.704
+        }
+      ]
+    }
+  }
+}

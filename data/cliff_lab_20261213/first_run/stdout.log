@@ -1,0 +1,54 @@
+# out dir: $OUT_DIR
+[DIE] anchor smid=144  minRTT 800..1952 ns, largest gap 320 ns at 1152 -> die0 (anchor) 13 SMs, die1 135 SMs
+# die ok=1
+[CLIFF] NO_TCGEN05          bps=12 W=50 span=    50.2 us  ctas/SM max=12 min=12  die0=12.00 die1=12.00  live=12
+[CLIFF] NO_TCGEN05          bps=14 W=50 span=    50.2 us  ctas/SM max=14 min=14  die0=14.00 die1=14.00  live=14
+[CLIFF] NO_TCGEN05          bps=16 W=50 span=    50.3 us  ctas/SM max=16 min=16  die0=16.00 die1=16.00  live=16
+[CLIFF] NO_TCGEN05          bps=20 W=50 span=    50.3 us  ctas/SM max=20 min=20  die0=20.00 die1=20.00  live=20
+[CLIFF] NO_TCGEN05          bps=24 W=50 span=    50.4 us  ctas/SM max=24 min=24  die0=24.00 die1=24.00  live=24
+[CLIFF] NO_TCGEN05          bps=28 W=50 span=    50.4 us  ctas/SM max=28 min=28  die0=28.00 die1=28.00  live=28
+[CLIFF] NO_TCGEN05          bps=32 W=50 span=    50.5 us  ctas/SM max=32 min=32  die0=32.00 die1=32.00  live=32
+[CLIFF] DORMANT_RELINQUISH  bps=12 W=50 span=    55.4 us  ctas/SM max=15 min= 9  die0=14.31 die1=11.78  live=15
+[CLIFF] DORMANT_RELINQUISH  bps=14 W=50 span=    56.5 us  ctas/SM max=18 min=11  die0=17.31 die1=13.68  live=18
+[CLIFF] DORMANT_RELINQUISH  bps=16 W=50 span=    57.4 us  ctas/SM max=20 min=13  die0=19.31 die1=15.68  live=20
+[CLIFF] DORMANT_RELINQUISH  bps=20 W=50 span=    75.5 us  ctas/SM max=25 min=16  die0=24.31 die1=19.59  live=25
+[CLIFF] DORMANT_RELINQUISH  bps=24 W=50 span=    77.3 us  ctas/SM max=30 min=20  die0=27.62 die1=23.65  live=30
+[CLIFF] DORMANT_RELINQUISH  bps=28 W=50 span=    80.6 us  ctas/SM max=32 min=25  die0=30.69 die1=27.74  live=32
+[CLIFF] DORMANT_RELINQUISH  bps=32 W=50 span=   101.7 us  ctas/SM max=33 min=27  die0=32.00 die1=32.00  live=32
+[CLIFF] EARLY_32            bps=12 W=50 span=    57.5 us  ctas/SM max=15 min=10  die0=14.15 die1=11.79  live=15
+[CLIFF] EARLY_32            bps=14 W=50 span=   100.6 us  ctas/SM max=17 min=12  die0=16.31 die1=13.78  live=17
+[CLIFF] EARLY_32            bps=16 W=50 span=   100.7 us  ctas/SM max=17 min=15  die0=17.00 die1=15.90  live=17
+[CLIFF] EARLY_32            bps=20 W=50 span=   102.8 us  ctas/SM max=21 min=19  die0=21.00 die1=19.90  live=17
+[CLIFF] EARLY_32            bps=24 W=50 span=   105.3 us  ctas/SM max=26 min=23  die0=25.08 die1=23.90  live=17
+[CLIFF] EARLY_32            bps=28 W=50 span=   108.0 us  ctas/SM max=31 min=26  die0=30.31 die1=27.78  live=17
+[CLIFF] EARLY_32            bps=32 W=50 span=   150.9 us  ctas/SM max=33 min=31  die0=33.00 die1=31.90  live=17
+# die_cliff rc=0
+[VECADD] toy_32thr      thr=  32 grid=  524288 n=2^24 gate=0 occ=32     0.2729 ms    737.7 GB/s  bad=0
+[VECADD] toy_32thr      thr=  32 grid=  524288 n=2^24 gate=1 occ= 1     4.0746 ms     49.4 GB/s  bad=0
+[VECADD] toy_32thr      thr=  32 grid=  524288 n=2^24 gate=2 occ= 1     1.5558 ms    129.4 GB/s  bad=0
+[VECADD] gs_256x8       thr= 256 grid=    1184 n=2^26 gate=0 occ= 8     0.1274 ms   6322.4 GB/s  bad=0
+[VECADD] gs_256x8       thr= 256 grid=    1184 n=2^26 gate=1 occ= 1     0.2873 ms   2802.9 GB/s  bad=0
+[VECADD] gs_256x8       thr= 256 grid=    1184 n=2^26 gate=2 occ= 1     0.1288 ms   6251.5 GB/s  bad=0
+[VECADD] gs_1024x2      thr=1024 grid=     296 n=2^26 gate=0 occ= 2     0.1267 ms   6354.1 GB/s  bad=0
+[VECADD] gs_1024x2      thr=1024 grid=     296 n=2^26 gate=1 occ= 1     0.1283 ms   6274.9 GB/s  bad=0
+[VECADD] gs_1024x2      thr=1024 grid=     296 n=2^26 gate=2 occ= 1     0.1276 ms   6308.7 GB/s  bad=0
+[VECADD] gs_1024x1      thr=1024 grid=     148 n=2^26 gate=0 occ= 2     0.1267 ms   6354.4 GB/s  bad=0
+[VECADD] gs_1024x1      thr=1024 grid=     148 n=2^26 gate=1 occ= 1     0.1268 ms   6350.0 GB/s  bad=0
+[VECADD] gs_1024x1      thr=1024 grid=     148 n=2^26 gate=2 occ= 1     0.1266 ms   6363.2 GB/s  bad=0
+[VECADD] flat_256       thr= 256 grid=   65536 n=2^26 gate=0 occ= 8     0.1134 ms   7103.4 GB/s  bad=0
+[VECADD] flat_256       thr= 256 grid=   65536 n=2^26 gate=1 occ= 1     0.6371 ms   1264.0 GB/s  bad=0
+[VECADD] flat_256       thr= 256 grid=   65536 n=2^26 gate=2 occ= 1     0.3066 ms   2626.6 GB/s  bad=0
+[VECADD] gs_256x8       thr= 256 grid=    1184 n=2^28 gate=0 occ= 8     0.5073 ms   6349.3 GB/s  bad=0
+[VECADD] gs_256x8       thr= 256 grid=    1184 n=2^28 gate=1 occ= 1     1.1571 ms   2783.8 GB/s  bad=0
+[VECADD] gs_256x8       thr= 256 grid=    1184 n=2^28 gate=2 occ= 1     0.5097 ms   6319.3 GB/s  bad=0
+[VECADD] gs_1024x2      thr=1024 grid=     296 n=2^28 gate=0 occ= 2     0.5056 ms   6370.9 GB/s  bad=0
+[VECADD] gs_1024x2      thr=1024 grid=     296 n=2^28 gate=1 occ= 1     0.5026 ms   6409.5 GB/s  bad=0
+[VECADD] gs_1024x2      thr=1024 grid=     296 n=2^28 gate=2 occ= 1     0.5063 ms   6362.6 GB/s  bad=0
+[VECADD] gs_1024x1      thr=1024 grid=     148 n=2^28 gate=0 occ= 2     0.4983 ms   6463.8 GB/s  bad=0
+[VECADD] gs_1024x1      thr=1024 grid=     148 n=2^28 gate=1 occ= 1     0.4989 ms   6456.5 GB/s  bad=0
+[VECADD] gs_1024x1      thr=1024 grid=     148 n=2^28 gate=2 occ= 1     0.4988 ms   6458.4 GB/s  bad=0
+[VECADD] flat_256       thr= 256 grid=  262144 n=2^28 gate=0 occ= 8     0.4504 ms   7151.8 GB/s  bad=0
+[VECADD] flat_256       thr= 256 grid=  262144 n=2^28 gate=1 occ= 1     2.5980 ms   1239.9 GB/s  bad=0
+[VECADD] flat_256       thr= 256 grid=  262144 n=2^28 gate=2 occ= 1     1.2186 ms   2643.4 GB/s  bad=0
+# vecadd rc=0
+# DONE

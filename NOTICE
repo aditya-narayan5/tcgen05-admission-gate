@@ -1,0 +1,8 @@
+tcgen05 admission gate: companion code and data
+Copyright 2026-2027 Aditya Narayan
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It contains no NVIDIA code. Names such as EIATTR_VRC_CTA_INIT_COUNT, .nv.merc.nv.info and
+UVIRTCOUNT.DEALLOC.SMPOOL are quoted as printed by NVIDIA's cuobjdump, and QMD field names as they appear
+in NVIDIA's open-gpu-doc headers.

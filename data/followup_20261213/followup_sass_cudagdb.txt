@@ -1,0 +1,1372 @@
+cuda-gdb-python3.12-tui: Could not find platform independent libraries <prefix>
+Could not find platform dependent libraries <exec_prefix>
+Python path configuration:
+  PYTHONHOME = (not set)
+  PYTHONPATH = '/pkg/:/root/'
+  program name = '/bin/bin/python'
+  isolated = 0
+  environment = 1
+  user site = 1
+  safe_path = 0
+  import site = 1
+  is in build tree = 0
+  stdlib dir = '/install/lib/python3.12'
+  sys._base_executable = '/bin/bin/python'
+  sys.base_prefix = '/install'
+  sys.base_exec_prefix = '/install'
+  sys.platlibdir = 'lib'
+  sys.executable = '/bin/bin/python'
+  sys.prefix = '/install'
+  sys.exec_prefix = '/install'
+  sys.path = [
+    '/pkg',
+    '/root',
+    '/install/lib/python312.zip',
+    '/install/lib/python3.12',
+    '/install/lib/python3.12/lib-dynload',
+  ]
+Python Exception <class 'ModuleNotFoundError'>: No module named 'encodings'
+Python not initialized
+warning: Error disabling address space randomization: Invalid argument
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x2b802ffdd000 (LWP 226)]
+[New Thread 0x2b8034f7b000 (LWP 227)]
+[Detaching after fork from child process 228]
+[New Thread 0x2b8036761000 (LWP 236)]
+[New Thread 0x2b8246400000 (LWP 237)]
+[Switching focus to CUDA kernel 0, grid 1, block (0,0,0), thread (0,0,0), device 0, sm 142, warp 0, lane 0]
+
+CUDA thread hit application kernel entry function breakpoint, 0x00002b82455fe500 in k_plain<<<(1,1,1),(32,1,1)>>> ()
+  Kernel Parent Dev Grid Status                                 SMs Mask GridDim BlockDim Invocation 
+*      0      -   0    1 Active 0x00400000000000000000000000000000000000 (1,1,1) (32,1,1) k_plain()  
+=> 0x2b82455fe500 <k_plain>:	LDC R1, c[0x0][0x37c] 
+   0x2b82455fe510 <k_plain+16>:	S2R R8,SR_VIRTUALSMID
+   0x2b82455fe520 <k_plain+32>:	CS2R R4,SR_GLOBALTIMERLO
+   0x2b82455fe530 <k_plain+48>:	CS2R R2,SR_GLOBALTIMERLO
+   0x2b82455fe540 <k_plain+64>:	CS2R R6,SR_GLOBALTIMERLO
+   0x2b82455fe550 <k_plain+80>:	LDCU.64 UR4,c[0x0][0x388]
+   0x2b82455fe560 <k_plain+96>:	IADD3 R0,P0,PT,-R2,R6,RZ
+   0x2b82455fe570 <k_plain+112>:	IMAD.X R6,R7,0x1,~R3,P0
+   0x2b82455fe580 <k_plain+128>:	ISETP.GE.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fe590 <k_plain+144>:	ISETP.GE.U32.AND.EX P0,PT,R6,UR5,PT,P0
+   0x2b82455fe5a0 <k_plain+160>:	@P0 BRA 0x2b82455fe630
+   0x2b82455fe5b0 <k_plain+176>:	NANOSLEEP 0x100
+   0x2b82455fe5c0 <k_plain+192>:	NOP
+   0x2b82455fe5d0 <k_plain+208>:	CS2R R6,SR_GLOBALTIMERLO
+   0x2b82455fe5e0 <k_plain+224>:	IADD3 R0,P0,PT,-R2,R6,RZ
+   0x2b82455fe5f0 <k_plain+240>:	IMAD.X R6,R7,0x1,~R3,P0
+   0x2b82455fe600 <k_plain+256>:	ISETP.GE.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fe610 <k_plain+272>:	ISETP.GE.U32.AND.EX P0,PT,R6,UR5,PT,P0
+   0x2b82455fe620 <k_plain+288>:	@!P0 BRA 0x2b82455fe5b0
+   0x2b82455fe630 <k_plain+304>:	NOP
+   0x2b82455fe640 <k_plain+320>:	CS2R R6,SR_GLOBALTIMERLO
+   0x2b82455fe650 <k_plain+336>:	S2R R0,SR_TID.X
+   0x2b82455fe660 <k_plain+352>:	LDCU.64 UR6,c[0x0][0x380]
+   0x2b82455fe670 <k_plain+368>:	ISETP.NE.U32.AND P0,PT,RZ,UR6,PT
+   0x2b82455fe680 <k_plain+384>:	ISETP.NE.AND.EX P0,PT,RZ,UR7,PT,P0
+   0x2b82455fe690 <k_plain+400>:	ISETP.NE.OR P0,PT,R0,RZ,!P0
+   0x2b82455fe6a0 <k_plain+416>:	@P0 EXIT
+   0x2b82455fe6b0 <k_plain+432>:	S2R R9,SR_CTAID.X
+   0x2b82455fe6c0 <k_plain+448>:	LDC.64 R2,c[0x0][0x380]
+   0x2b82455fe6d0 <k_plain+464>:	LDCU.64 UR4,c[0x0][0x358]
+   0x2b82455fe6e0 <k_plain+480>:	IMAD.WIDE.U32 R2,R9,0x30,R2
+   0x2b82455fe6f0 <k_plain+496>:	IMAD.MOV.U32 R9,RZ,RZ,-0x1
+   0x2b82455fe700 <k_plain+512>:	STG.E.64 desc[UR4][R2.64],R4
+   0x2b82455fe710 <k_plain+528>:	STG.E.64 desc[UR4][R2.64+0x20],R6
+   0x2b82455fe720 <k_plain+544>:	STG.E.64 desc[UR4][R2.64+0x28],R8
+   0x2b82455fe730 <k_plain+560>:	STG.E.64 desc[UR4][R2.64+0x8],RZ
+   0x2b82455fe740 <k_plain+576>:	STG.E.64 desc[UR4][R2.64+0x10],RZ
+   0x2b82455fe750 <k_plain+592>:	STG.E.64 desc[UR4][R2.64+0x18],RZ
+   0x2b82455fe760 <k_plain+608>:	EXIT
+   0x2b82455fe770 <k_plain+624>:	BRA 0x2b82455fe770
+   0x2b82455fe780 <k_plain+640>:	NOP
+   0x2b82455fe790 <k_plain+656>:	NOP
+   0x2b82455fe7a0 <k_plain+672>:	NOP
+   0x2b82455fe7b0 <k_plain+688>:	NOP
+   0x2b82455fe7c0 <k_plain+704>:	NOP
+   0x2b82455fe7d0 <k_plain+720>:	NOP
+   0x2b82455fe7e0 <k_plain+736>:	NOP
+   0x2b82455fe7f0 <k_plain+752>:	NOP
+   0x2b82455fe800:	Cannot disassemble instruction at pc 0x2b82455fe800
+   0x2b82455fe810:	
+   0x2b82455fe811:	
+   0x2b82455fe812:	
+   0x2b82455fe813:	
+   0x2b82455fe814:	
+   0x2b82455fe815:	
+   0x2b82455fe816:	
+   0x2b82455fe817:	
+   0x2b82455fe818:	
+   0x2b82455fe819:	
+   0x2b82455fe81a:	
+   0x2b82455fe81b:	
+   0x2b82455fe81c:	
+   0x2b82455fe81d:	
+   0x2b82455fe81e:	
+   0x2b82455fe81f:	
+   0x2b82455fe820:	
+   0x2b82455fe821:	
+   0x2b82455fe822:	
+   0x2b82455fe823:	
+   0x2b82455fe824:	
+   0x2b82455fe825:	
+   0x2b82455fe826:	
+   0x2b82455fe827:	
+   0x2b82455fe828:	
+   0x2b82455fe829:	
+   0x2b82455fe82a:	
+   0x2b82455fe82b:	
+   0x2b82455fe82c:	
+   0x2b82455fe82d:	
+   0x2b82455fe82e:	
+   0x2b82455fe82f:	
+   0x2b82455fe830:	
+   0x2b82455fe831:	
+   0x2b82455fe832:	
+   0x2b82455fe833:	
+   0x2b82455fe834:	
+   0x2b82455fe835:	
+   0x2b82455fe836:	
+   0x2b82455fe837:	
+   0x2b82455fe838:	
+   0x2b82455fe839:	
+   0x2b82455fe83a:	
+   0x2b82455fe83b:	
+   0x2b82455fe83c:	
+   0x2b82455fe83d:	
+   0x2b82455fe83e:	
+   0x2b82455fe83f:	
+   0x2b82455fe840:	
+   0x2b82455fe841:	
+   0x2b82455fe842:	
+   0x2b82455fe843:	
+   0x2b82455fe844:	
+   0x2b82455fe845:	
+   0x2b82455fe846:	
+   0x2b82455fe847:	
+   0x2b82455fe848:	
+   0x2b82455fe849:	
+   0x2b82455fe84a:	
+   0x2b82455fe84b:	
+   0x2b82455fe84c:	
+   0x2b82455fe84d:	
+   0x2b82455fe84e:	
+   0x2b82455fe84f:	
+   0x2b82455fe850:	
+   0x2b82455fe851:	
+   0x2b82455fe852:	
+   0x2b82455fe853:	
+   0x2b82455fe854:	
+   0x2b82455fe855:	
+   0x2b82455fe856:	
+   0x2b82455fe857:	
+   0x2b82455fe858:	
+   0x2b82455fe859:	
+   0x2b82455fe85a:	
+   0x2b82455fe85b:	
+   0x2b82455fe85c:	
+   0x2b82455fe85d:	
+   0x2b82455fe85e:	
+   0x2b82455fe85f:	
+   0x2b82455fe860:	
+   0x2b82455fe861:	
+   0x2b82455fe862:	
+   0x2b82455fe863:	
+   0x2b82455fe864:	
+   0x2b82455fe865:	
+   0x2b82455fe866:	
+   0x2b82455fe867:	
+   0x2b82455fe868:	
+   0x2b82455fe869:	
+   0x2b82455fe86a:	
+   0x2b82455fe86b:	
+   0x2b82455fe86c:	
+   0x2b82455fe86d:	
+   0x2b82455fe86e:	
+   0x2b82455fe86f:	
+   0x2b82455fe870:	
+   0x2b82455fe871:	
+   0x2b82455fe872:	
+   0x2b82455fe873:	
+   0x2b82455fe874:	
+   0x2b82455fe875:	
+   0x2b82455fe876:	
+   0x2b82455fe877:	
+   0x2b82455fe878:	
+   0x2b82455fe879:	
+   0x2b82455fe87a:	
+   0x2b82455fe87b:	
+   0x2b82455fe87c:	
+   0x2b82455fe87d:	
+   0x2b82455fe87e:	
+[SASS-CHILD] launched F_plain_orig (k_plain)
+[Switching focus to CUDA kernel 1, grid 2, block (0,0,0), thread (0,0,0), device 0, sm 142, warp 1, lane 0]
+
+CUDA thread hit application kernel entry function breakpoint, 0x00002b82455fe500 in k_plain<<<(1,1,1),(32,1,1)>>> ()
+  Kernel Parent Dev Grid Status                                 SMs Mask GridDim BlockDim Invocation 
+*      1      -   0    2 Active 0x00400000000000000000000000000000000000 (1,1,1) (32,1,1) k_plain()  
+=> 0x2b82455fe500 <k_plain>:	LDC R1, c[0x0][0x37c] 
+   0x2b82455fe510 <k_plain+16>:	S2R R8,SR_VIRTUALSMID
+   0x2b82455fe520 <k_plain+32>:	CS2R R4,SR_GLOBALTIMERLO
+   0x2b82455fe530 <k_plain+48>:	CS2R R2,SR_GLOBALTIMERLO
+   0x2b82455fe540 <k_plain+64>:	CS2R R6,SR_GLOBALTIMERLO
+   0x2b82455fe550 <k_plain+80>:	LDCU.64 UR4,c[0x0][0x388]
+   0x2b82455fe560 <k_plain+96>:	IADD3 R0,P0,PT,-R2,R6,RZ
+   0x2b82455fe570 <k_plain+112>:	IMAD.X R6,R7,0x1,~R3,P0
+   0x2b82455fe580 <k_plain+128>:	ISETP.GE.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fe590 <k_plain+144>:	ISETP.GE.U32.AND.EX P0,PT,R6,UR5,PT,P0
+   0x2b82455fe5a0 <k_plain+160>:	@P0 BRA 0x2b82455fe630
+   0x2b82455fe5b0 <k_plain+176>:	NANOSLEEP 0x100
+   0x2b82455fe5c0 <k_plain+192>:	NOP
+   0x2b82455fe5d0 <k_plain+208>:	CS2R R6,SR_GLOBALTIMERLO
+   0x2b82455fe5e0 <k_plain+224>:	IADD3 R0,P0,PT,-R2,R6,RZ
+   0x2b82455fe5f0 <k_plain+240>:	IMAD.X R6,R7,0x1,~R3,P0
+   0x2b82455fe600 <k_plain+256>:	ISETP.GE.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fe610 <k_plain+272>:	ISETP.GE.U32.AND.EX P0,PT,R6,UR5,PT,P0
+   0x2b82455fe620 <k_plain+288>:	@!P0 BRA 0x2b82455fe5b0
+   0x2b82455fe630 <k_plain+304>:	NOP
+   0x2b82455fe640 <k_plain+320>:	CS2R R6,SR_GLOBALTIMERLO
+   0x2b82455fe650 <k_plain+336>:	S2R R0,SR_TID.X
+   0x2b82455fe660 <k_plain+352>:	LDCU.64 UR6,c[0x0][0x380]
+   0x2b82455fe670 <k_plain+368>:	ISETP.NE.U32.AND P0,PT,RZ,UR6,PT
+   0x2b82455fe680 <k_plain+384>:	ISETP.NE.AND.EX P0,PT,RZ,UR7,PT,P0
+   0x2b82455fe690 <k_plain+400>:	ISETP.NE.OR P0,PT,R0,RZ,!P0
+   0x2b82455fe6a0 <k_plain+416>:	@P0 EXIT
+   0x2b82455fe6b0 <k_plain+432>:	S2R R9,SR_CTAID.X
+   0x2b82455fe6c0 <k_plain+448>:	LDC.64 R2,c[0x0][0x380]
+   0x2b82455fe6d0 <k_plain+464>:	LDCU.64 UR4,c[0x0][0x358]
+   0x2b82455fe6e0 <k_plain+480>:	IMAD.WIDE.U32 R2,R9,0x30,R2
+   0x2b82455fe6f0 <k_plain+496>:	IMAD.MOV.U32 R9,RZ,RZ,-0x1
+   0x2b82455fe700 <k_plain+512>:	STG.E.64 desc[UR4][R2.64],R4
+   0x2b82455fe710 <k_plain+528>:	STG.E.64 desc[UR4][R2.64+0x20],R6
+   0x2b82455fe720 <k_plain+544>:	STG.E.64 desc[UR4][R2.64+0x28],R8
+   0x2b82455fe730 <k_plain+560>:	STG.E.64 desc[UR4][R2.64+0x8],RZ
+   0x2b82455fe740 <k_plain+576>:	STG.E.64 desc[UR4][R2.64+0x10],RZ
+   0x2b82455fe750 <k_plain+592>:	STG.E.64 desc[UR4][R2.64+0x18],RZ
+   0x2b82455fe760 <k_plain+608>:	EXIT
+   0x2b82455fe770 <k_plain+624>:	BRA 0x2b82455fe770
+   0x2b82455fe780 <k_plain+640>:	NOP
+   0x2b82455fe790 <k_plain+656>:	NOP
+   0x2b82455fe7a0 <k_plain+672>:	NOP
+   0x2b82455fe7b0 <k_plain+688>:	NOP
+   0x2b82455fe7c0 <k_plain+704>:	NOP
+   0x2b82455fe7d0 <k_plain+720>:	NOP
+   0x2b82455fe7e0 <k_plain+736>:	NOP
+   0x2b82455fe7f0 <k_plain+752>:	NOP
+   0x2b82455fe800:	Cannot disassemble instruction at pc 0x2b82455fe800
+   0x2b82455fe810:	
+   0x2b82455fe811:	
+   0x2b82455fe812:	
+   0x2b82455fe813:	
+   0x2b82455fe814:	
+   0x2b82455fe815:	
+   0x2b82455fe816:	
+   0x2b82455fe817:	
+   0x2b82455fe818:	
+   0x2b82455fe819:	
+   0x2b82455fe81a:	
+   0x2b82455fe81b:	
+   0x2b82455fe81c:	
+   0x2b82455fe81d:	
+   0x2b82455fe81e:	
+   0x2b82455fe81f:	
+   0x2b82455fe820:	
+   0x2b82455fe821:	
+   0x2b82455fe822:	
+   0x2b82455fe823:	
+   0x2b82455fe824:	
+   0x2b82455fe825:	
+   0x2b82455fe826:	
+   0x2b82455fe827:	
+   0x2b82455fe828:	
+   0x2b82455fe829:	
+   0x2b82455fe82a:	
+   0x2b82455fe82b:	
+   0x2b82455fe82c:	
+   0x2b82455fe82d:	
+   0x2b82455fe82e:	
+   0x2b82455fe82f:	
+   0x2b82455fe830:	
+   0x2b82455fe831:	
+   0x2b82455fe832:	
+   0x2b82455fe833:	
+   0x2b82455fe834:	
+   0x2b82455fe835:	
+   0x2b82455fe836:	
+   0x2b82455fe837:	
+   0x2b82455fe838:	
+   0x2b82455fe839:	
+   0x2b82455fe83a:	
+   0x2b82455fe83b:	
+   0x2b82455fe83c:	
+   0x2b82455fe83d:	
+   0x2b82455fe83e:	
+   0x2b82455fe83f:	
+   0x2b82455fe840:	
+   0x2b82455fe841:	
+   0x2b82455fe842:	
+   0x2b82455fe843:	
+   0x2b82455fe844:	
+   0x2b82455fe845:	
+   0x2b82455fe846:	
+   0x2b82455fe847:	
+   0x2b82455fe848:	
+   0x2b82455fe849:	
+   0x2b82455fe84a:	
+   0x2b82455fe84b:	
+   0x2b82455fe84c:	
+   0x2b82455fe84d:	
+   0x2b82455fe84e:	
+   0x2b82455fe84f:	
+   0x2b82455fe850:	
+   0x2b82455fe851:	
+   0x2b82455fe852:	
+   0x2b82455fe853:	
+   0x2b82455fe854:	
+   0x2b82455fe855:	
+   0x2b82455fe856:	
+   0x2b82455fe857:	
+   0x2b82455fe858:	
+   0x2b82455fe859:	
+   0x2b82455fe85a:	
+   0x2b82455fe85b:	
+   0x2b82455fe85c:	
+   0x2b82455fe85d:	
+   0x2b82455fe85e:	
+   0x2b82455fe85f:	
+   0x2b82455fe860:	
+   0x2b82455fe861:	
+   0x2b82455fe862:	
+   0x2b82455fe863:	
+   0x2b82455fe864:	
+   0x2b82455fe865:	
+   0x2b82455fe866:	
+   0x2b82455fe867:	
+   0x2b82455fe868:	
+   0x2b82455fe869:	
+   0x2b82455fe86a:	
+   0x2b82455fe86b:	
+   0x2b82455fe86c:	
+   0x2b82455fe86d:	
+   0x2b82455fe86e:	
+   0x2b82455fe86f:	
+   0x2b82455fe870:	
+   0x2b82455fe871:	
+   0x2b82455fe872:	
+   0x2b82455fe873:	
+   0x2b82455fe874:	
+   0x2b82455fe875:	
+   0x2b82455fe876:	
+   0x2b82455fe877:	
+   0x2b82455fe878:	
+   0x2b82455fe879:	
+   0x2b82455fe87a:	
+   0x2b82455fe87b:	
+   0x2b82455fe87c:	
+   0x2b82455fe87d:	
+   0x2b82455fe87e:	
+[SASS-CHILD] launched F_plain_merc0x80 (k_plain)
+[Switching focus to CUDA kernel 2, grid 3, block (0,0,0), thread (0,0,0), device 0, sm 142, warp 2, lane 0]
+
+CUDA thread hit application kernel entry function breakpoint, 0x00002b82455fe700 in k_dormant<<<(1,1,1),(32,1,1)>>> ()
+  Kernel Parent Dev Grid Status                                 SMs Mask GridDim BlockDim Invocation  
+*      2      -   0    3 Active 0x00400000000000000000000000000000000000 (1,1,1) (32,1,1) k_dormant() 
+=> 0x2b82455fe700 <k_dormant>:	LDC R1, c[0x0][0x37c] 
+   0x2b82455fe710 <k_dormant+16>:	S2R R4,SR_VIRTUALSMID
+   0x2b82455fe720 <k_dormant+32>:	CS2R R2,SR_GLOBALTIMERLO
+   0x2b82455fe730 <k_dormant+48>:	LDCU UR4,c[0x0][0x390]
+   0x2b82455fe740 <k_dormant+64>:	CS2R R8,SRZ
+   0x2b82455fe750 <k_dormant+80>:	CS2R R10,SRZ
+   0x2b82455fe760 <k_dormant+96>:	CS2R R6,SRZ
+   0x2b82455fe770 <k_dormant+112>:	IMAD.MOV.U32 R5,RZ,RZ,-0x1
+   0x2b82455fe780 <k_dormant+128>:	UISETP.NE.AND UP0,UPT,UR4,URZ,UPT
+   0x2b82455fe790 <k_dormant+144>:	BRA.U !UP0,0x2b82455fecf0
+   0x2b82455fe7a0 <k_dormant+160>:	S2UR UR6,SR_CgaCtaId
+   0x2b82455fe7b0 <k_dormant+176>:	UMOV UR4,0x40
+   0x2b82455fe7c0 <k_dormant+192>:	NOP
+   0x2b82455fe7d0 <k_dormant+208>:	ULEA UR5,UR6,UR4,0x18
+   0x2b82455fe7e0 <k_dormant+224>:	UMOV UR4,0x400
+   0x2b82455fe7f0 <k_dormant+240>:	ULEA UR4,UR6,UR4,0x18
+   0x2b82455fe800 <k_dormant+256>:	LDS.U8 R0[UR5+0x1c]
+   0x2b82455fe810 <k_dormant+272>:	ISETP.NE.AND P0,PT,R0,RZ,PT
+   0x2b82455fe820 <k_dormant+288>:	@P0 BRA 0x2b82455fe970
+   0x2b82455fe830 <k_dormant+304>:	ELECT P0,URZ,PT
+   0x2b82455fe840 <k_dormant+320>:	@!P0 BRA 0x2b82455fe9b0
+   0x2b82455fe850 <k_dormant+336>:	UMOV UR6,0x1
+   0x2b82455fe860 <k_dormant+352>:	IMAD.MOV.U32 R5,RZ,RZ,0x1
+   0x2b82455fe870 <k_dormant+368>:	DEPBAR.LE SB1,0x36
+   0x2b82455fe880 <k_dormant+384>:	UTCATOMSWS.FIND_AND_SET.ALIGN UP0,UR6,UR6
+   0x2b82455fe890 <k_dormant+400>:	IMAD.U32 R0,RZ,RZ,UR6
+   0x2b82455fe8a0 <k_dormant+416>:	BRA.U UP0,0x2b82455fe910
+   0x2b82455fe8b0 <k_dormant+432>:	NANOSLEEP 0x64
+   0x2b82455fe8c0 <k_dormant+448>:	UMOV UR6,0x1
+   0x2b82455fe8d0 <k_dormant+464>:	DEPBAR.LE SB0,0x36
+   0x2b82455fe8e0 <k_dormant+480>:	UTCATOMSWS.FIND_AND_SET.ALIGN UP0,UR6,UR6
+   0x2b82455fe8f0 <k_dormant+496>:	IMAD.U32 R0,RZ,RZ,UR6
+   0x2b82455fe900 <k_dormant+512>:	BRA.U !UP0,0x2b82455fe8b0
+   0x2b82455fe910 <k_dormant+528>:	SHF.L.U32 R5,R5,R0,RZ
+   0x2b82455fe920 <k_dormant+544>:	IMAD.SHL.U32 R0,R0,0x20,RZ
+   0x2b82455fe930 <k_dormant+560>:	ATOMS.OR RZ[UR5+0x14],R5
+   0x2b82455fe940 <k_dormant+576>:	ATOMS.OR RZ[UR5+0x18],R5
+   0x2b82455fe950 <k_dormant+592>:	STS [UR4],R0
+   0x2b82455fe960 <k_dormant+608>:	BRA 0x2b82455fe9b0
+   0x2b82455fe970 <k_dormant+624>:	IMAD.MOV.U32 R0,RZ,RZ,-0x1
+   0x2b82455fe980 <k_dormant+640>:	MOV R6,0x2b0
+   0x2b82455fe990 <k_dormant+656>:	STS [UR4],R0
+   0x2b82455fe9a0 <k_dormant+672>:	CALL.REL.NOINC 0x2b82455fef50
+   0x2b82455fe9b0 <k_dormant+688>:	WARPSYNC.ALL
+   0x2b82455fe9c0 <k_dormant+704>:	S2UR UR5,SR_CgaCtaId
+   0x2b82455fe9d0 <k_dormant+720>:	NOP
+   0x2b82455fe9e0 <k_dormant+736>:	BAR.SYNC.DEFER_BLOCKING 0x0
+   0x2b82455fe9f0 <k_dormant+752>:	UMOV UR4,0x400
+   0x2b82455fea00 <k_dormant+768>:	ULEA UR4,UR5,UR4,0x18
+   0x2b82455fea10 <k_dormant+784>:	NOP
+   0x2b82455fea20 <k_dormant+800>:	LDS R5[UR4]
+   0x2b82455fea30 <k_dormant+816>:	CS2R R6,SR_GLOBALTIMERLO
+   0x2b82455fea40 <k_dormant+832>:	ELECT P0,URZ,PT
+   0x2b82455fea50 <k_dormant+848>:	IMAD.MOV.U32 R0,RZ,RZ,0x1
+   0x2b82455fea60 <k_dormant+864>:	UMOV UR4,0x40
+   0x2b82455fea70 <k_dormant+880>:	UVIRTCOUNT.DEALLOC.SMPOOL 0x80
+   0x2b82455fea80 <k_dormant+896>:	ULEA UR6,UR5,UR4,0x18
+   0x2b82455fea90 <k_dormant+912>:	@P0 STS.U8 [UR6+0x1c],R0
+   0x2b82455feaa0 <k_dormant+928>:	CS2R R8,SR_GLOBALTIMERLO
+   0x2b82455feab0 <k_dormant+944>:	NOP
+   0x2b82455feac0 <k_dormant+960>:	LDS R10[UR6+0x14]
+   0x2b82455fead0 <k_dormant+976>:	LOP3.LUT R0,R5,0xffff,RZ,0xc0,!PT
+   0x2b82455feae0 <k_dormant+992>:	IMAD.MOV.U32 R11,RZ,RZ,0x1
+   0x2b82455feaf0 <k_dormant+1008>:	SHF.R.U32.HI R0,RZ,0x5,R0
+   0x2b82455feb00 <k_dormant+1024>:	SHF.L.U32 R11,R11,R0,RZ
+   0x2b82455feb10 <k_dormant+1040>:	LOP3.LUT R10,R10,R11,RZ,0xc0,!PT
+   0x2b82455feb20 <k_dormant+1056>:	ISETP.NE.AND P0,PT,R10,R11,PT
+   0x2b82455feb30 <k_dormant+1072>:	@P0 BRA 0x2b82455fecb0
+   0x2b82455feb40 <k_dormant+1088>:	LDS R0[UR6+0x18]
+   0x2b82455feb50 <k_dormant+1104>:	LOP3.LUT R0,R0,R11,RZ,0xc0,!PT
+   0x2b82455feb60 <k_dormant+1120>:	ISETP.NE.AND P0,PT,R0,R11,PT
+   0x2b82455feb70 <k_dormant+1136>:	@P0 BRA 0x2b82455fec80
+   0x2b82455feb80 <k_dormant+1152>:	R2UR UR5,R11
+   0x2b82455feb90 <k_dormant+1168>:	S2R R0,SR_LANEID
+   0x2b82455feba0 <k_dormant+1184>:	LOP3.LUT R11,RZ,R11,RZ,0x33,!PT
+   0x2b82455febb0 <k_dormant+1200>:	VOTEU.ANY UR4,UPT,PT
+   0x2b82455febc0 <k_dormant+1216>:	UFLO.U32 UR4,UR4
+   0x2b82455febd0 <k_dormant+1232>:	REDUX UR8,R11
+   0x2b82455febe0 <k_dormant+1248>:	ULOP3.LUT UR5,URZ,UR5,URZ,0x33,!UPT
+   0x2b82455febf0 <k_dormant+1264>:	IMAD.U32 R12,RZ,RZ,UR5
+   0x2b82455fec00 <k_dormant+1280>:	REDUX UR7,R12
+   0x2b82455fec10 <k_dormant+1296>:	UTCATOMSWS.AND URZ,UR5
+   0x2b82455fec20 <k_dormant+1312>:	IMAD.U32 R10,RZ,RZ,UR8
+   0x2b82455fec30 <k_dormant+1328>:	ISETP.EQ.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fec40 <k_dormant+1344>:	IMAD.U32 R0,RZ,RZ,UR7
+   0x2b82455fec50 <k_dormant+1360>:	@P0 ATOMS.AND RZ[UR6+0x14],R0
+   0x2b82455fec60 <k_dormant+1376>:	@P0 ATOMS.AND RZ[UR6+0x18],R10
+   0x2b82455fec70 <k_dormant+1392>:	BRA 0x2b82455fecd0
+   0x2b82455fec80 <k_dormant+1408>:	MOV R10,0x5a0
+   0x2b82455fec90 <k_dormant+1424>:	CALL.REL.NOINC 0x2b82455fef20
+   0x2b82455feca0 <k_dormant+1440>:	BRA 0x2b82455fecd0
+   0x2b82455fecb0 <k_dormant+1456>:	MOV R10,0x5d0
+   0x2b82455fecc0 <k_dormant+1472>:	CALL.REL.NOINC 0x2b82455fef80
+   0x2b82455fecd0 <k_dormant+1488>:	NOP
+   0x2b82455fece0 <k_dormant+1504>:	CS2R R10,SR_GLOBALTIMERLO
+   0x2b82455fecf0 <k_dormant+1520>:	CS2R R12,SR_GLOBALTIMERLO
+   0x2b82455fed00 <k_dormant+1536>:	CS2R R14,SR_GLOBALTIMERLO
+   0x2b82455fed10 <k_dormant+1552>:	LDCU.64 UR4,c[0x0][0x388]
+   0x2b82455fed20 <k_dormant+1568>:	IADD3 R0,P0,PT,-R12,R14,RZ
+   0x2b82455fed30 <k_dormant+1584>:	IMAD.X R14,R15,0x1,~R13,P0
+   0x2b82455fed40 <k_dormant+1600>:	ISETP.GE.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fed50 <k_dormant+1616>:	ISETP.GE.U32.AND.EX P0,PT,R14,UR5,PT,P0
+   0x2b82455fed60 <k_dormant+1632>:	@P0 BRA 0x2b82455fedf0
+   0x2b82455fed70 <k_dormant+1648>:	NANOSLEEP 0x100
+   0x2b82455fed80 <k_dormant+1664>:	NOP
+   0x2b82455fed90 <k_dormant+1680>:	CS2R R14,SR_GLOBALTIMERLO
+   0x2b82455feda0 <k_dormant+1696>:	IADD3 R0,P0,PT,-R12,R14,RZ
+   0x2b82455fedb0 <k_dormant+1712>:	IMAD.X R14,R15,0x1,~R13,P0
+   0x2b82455fedc0 <k_dormant+1728>:	ISETP.GE.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fedd0 <k_dormant+1744>:	ISETP.GE.U32.AND.EX P0,PT,R14,UR5,PT,P0
+   0x2b82455fede0 <k_dormant+1760>:	@!P0 BRA 0x2b82455fed70
+   0x2b82455fedf0 <k_dormant+1776>:	NOP
+   0x2b82455fee00 <k_dormant+1792>:	CS2R R14,SR_GLOBALTIMERLO
+   0x2b82455fee10 <k_dormant+1808>:	S2R R0,SR_TID.X
+   0x2b82455fee20 <k_dormant+1824>:	LDCU.64 UR6,c[0x0][0x380]
+   0x2b82455fee30 <k_dormant+1840>:	ISETP.NE.U32.AND P0,PT,RZ,UR6,PT
+   0x2b82455fee40 <k_dormant+1856>:	ISETP.NE.AND.EX P0,PT,RZ,UR7,PT,P0
+   0x2b82455fee50 <k_dormant+1872>:	ISETP.NE.OR P0,PT,R0,RZ,!P0
+   0x2b82455fee60 <k_dormant+1888>:	@P0 EXIT
+   0x2b82455fee70 <k_dormant+1904>:	S2R R17,SR_CTAID.X
+   0x2b82455fee80 <k_dormant+1920>:	LDC.64 R12,c[0x0][0x380]
+   0x2b82455fee90 <k_dormant+1936>:	LDCU.64 UR4,c[0x0][0x358]
+   0x2b82455feea0 <k_dormant+1952>:	IMAD.WIDE.U32 R12,R17,0x30,R12
+   0x2b82455feeb0 <k_dormant+1968>:	STG.E.64 desc[UR4][R12.64],R2
+   0x2b82455feec0 <k_dormant+1984>:	STG.E.64 desc[UR4][R12.64+0x8],R6
+   0x2b82455feed0 <k_dormant+2000>:	STG.E.64 desc[UR4][R12.64+0x10],R10
+   0x2b82455feee0 <k_dormant+2016>:	STG.E.64 desc[UR4][R12.64+0x18],R8
+   0x2b82455feef0 <k_dormant+2032>:	STG.E.64 desc[UR4][R12.64+0x20],R14
+   0x2b82455fef00 <k_dormant+2048>:	STG.E.64 desc[UR4][R12.64+0x28],R4
+   0x2b82455fef10 <k_dormant+2064>:	EXIT
+   0x2b82455fef20 <$__internal_0_$__cuda_sm10x_tcgen05_guardrail_trap_col_being_dealloced_not_returned_by_alloc>:	BPT.TRAP 0x1
+   0x2b82455fef30 <$__internal_0_$__cuda_sm10x_tcgen05_guardrail_trap_col_being_dealloced_not_returned_by_alloc+16>:	IMAD.MOV.U32 R11,RZ,RZ,0x0
+   0x2b82455fef40 <$__internal_0_$__cuda_sm10x_tcgen05_guardrail_trap_col_being_dealloced_not_returned_by_alloc+32>:	RET.REL.NODEC R10,0x2b82455fe700
+   0x2b82455fef50 <$__internal_1_$__cuda_sm10x_tcgen05_guardrail_trap_phase_invalid_during_alloc>:	BPT.TRAP 0x1
+   0x2b82455fef60 <$__internal_1_$__cuda_sm10x_tcgen05_guardrail_trap_phase_invalid_during_alloc+16>:	IMAD.MOV.U32 R7,RZ,RZ,0x0
+   0x2b82455fef70 <$__internal_1_$__cuda_sm10x_tcgen05_guardrail_trap_phase_invalid_during_alloc+32>:	RET.REL.NODEC R6,0x2b82455fe700
+   0x2b82455fef80 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced>:	BPT.TRAP 0x1
+   0x2b82455fef90 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+16>:	IMAD.MOV.U32 R11,RZ,RZ,0x0
+   0x2b82455fefa0 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+32>:	RET.REL.NODEC R10,0x2b82455fe700
+   0x2b82455fefb0 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+48>:	BRA 0x2b82455fefb0
+   0x2b82455fefc0 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+64>:	NOP
+   0x2b82455fefd0 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+80>:	NOP
+   0x2b82455fefe0 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+96>:	NOP
+   0x2b82455feff0 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+112>:	NOP
+   0x2b82455ff000 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+128>:	NOP
+   0x2b82455ff010 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+144>:	NOP
+   0x2b82455ff020 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+160>:	NOP
+   0x2b82455ff030 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+176>:	NOP
+   0x2b82455ff040 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+192>:	NOP
+   0x2b82455ff050 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+208>:	NOP
+   0x2b82455ff060 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+224>:	NOP
+   0x2b82455ff070 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+240>:	NOP
+   0x2b82455ff080:	Cannot disassemble instruction at pc 0x2b82455ff080
+   0x2b82455ff090:	
+   0x2b82455ff091:	
+   0x2b82455ff092:	
+   0x2b82455ff093:	
+   0x2b82455ff094:	
+   0x2b82455ff095:	
+   0x2b82455ff096:	
+[SASS-CHILD] launched F_dormant_orig (k_dormant)
+[Switching focus to CUDA kernel 3, grid 4, block (0,0,0), thread (0,0,0), device 0, sm 142, warp 3, lane 0]
+
+CUDA thread hit application kernel entry function breakpoint, 0x00002b82455fe700 in k_dormant<<<(1,1,1),(32,1,1)>>> ()
+  Kernel Parent Dev Grid Status                                 SMs Mask GridDim BlockDim Invocation  
+*      3      -   0    4 Active 0x00400000000000000000000000000000000000 (1,1,1) (32,1,1) k_dormant() 
+=> 0x2b82455fe700 <k_dormant>:	LDC R1, c[0x0][0x37c] 
+   0x2b82455fe710 <k_dormant+16>:	S2R R4,SR_VIRTUALSMID
+   0x2b82455fe720 <k_dormant+32>:	CS2R R2,SR_GLOBALTIMERLO
+   0x2b82455fe730 <k_dormant+48>:	LDCU UR4,c[0x0][0x390]
+   0x2b82455fe740 <k_dormant+64>:	CS2R R8,SRZ
+   0x2b82455fe750 <k_dormant+80>:	CS2R R10,SRZ
+   0x2b82455fe760 <k_dormant+96>:	CS2R R6,SRZ
+   0x2b82455fe770 <k_dormant+112>:	IMAD.MOV.U32 R5,RZ,RZ,-0x1
+   0x2b82455fe780 <k_dormant+128>:	UISETP.NE.AND UP0,UPT,UR4,URZ,UPT
+   0x2b82455fe790 <k_dormant+144>:	BRA.U !UP0,0x2b82455fecf0
+   0x2b82455fe7a0 <k_dormant+160>:	S2UR UR6,SR_CgaCtaId
+   0x2b82455fe7b0 <k_dormant+176>:	UMOV UR4,0x40
+   0x2b82455fe7c0 <k_dormant+192>:	NOP
+   0x2b82455fe7d0 <k_dormant+208>:	ULEA UR5,UR6,UR4,0x18
+   0x2b82455fe7e0 <k_dormant+224>:	UMOV UR4,0x400
+   0x2b82455fe7f0 <k_dormant+240>:	ULEA UR4,UR6,UR4,0x18
+   0x2b82455fe800 <k_dormant+256>:	LDS.U8 R0[UR5+0x1c]
+   0x2b82455fe810 <k_dormant+272>:	ISETP.NE.AND P0,PT,R0,RZ,PT
+   0x2b82455fe820 <k_dormant+288>:	@P0 BRA 0x2b82455fe970
+   0x2b82455fe830 <k_dormant+304>:	ELECT P0,URZ,PT
+   0x2b82455fe840 <k_dormant+320>:	@!P0 BRA 0x2b82455fe9b0
+   0x2b82455fe850 <k_dormant+336>:	UMOV UR6,0x1
+   0x2b82455fe860 <k_dormant+352>:	IMAD.MOV.U32 R5,RZ,RZ,0x1
+   0x2b82455fe870 <k_dormant+368>:	DEPBAR.LE SB1,0x36
+   0x2b82455fe880 <k_dormant+384>:	UTCATOMSWS.FIND_AND_SET.ALIGN UP0,UR6,UR6
+   0x2b82455fe890 <k_dormant+400>:	IMAD.U32 R0,RZ,RZ,UR6
+   0x2b82455fe8a0 <k_dormant+416>:	BRA.U UP0,0x2b82455fe910
+   0x2b82455fe8b0 <k_dormant+432>:	NANOSLEEP 0x64
+   0x2b82455fe8c0 <k_dormant+448>:	UMOV UR6,0x1
+   0x2b82455fe8d0 <k_dormant+464>:	DEPBAR.LE SB0,0x36
+   0x2b82455fe8e0 <k_dormant+480>:	UTCATOMSWS.FIND_AND_SET.ALIGN UP0,UR6,UR6
+   0x2b82455fe8f0 <k_dormant+496>:	IMAD.U32 R0,RZ,RZ,UR6
+   0x2b82455fe900 <k_dormant+512>:	BRA.U !UP0,0x2b82455fe8b0
+   0x2b82455fe910 <k_dormant+528>:	SHF.L.U32 R5,R5,R0,RZ
+   0x2b82455fe920 <k_dormant+544>:	IMAD.SHL.U32 R0,R0,0x20,RZ
+   0x2b82455fe930 <k_dormant+560>:	ATOMS.OR RZ[UR5+0x14],R5
+   0x2b82455fe940 <k_dormant+576>:	ATOMS.OR RZ[UR5+0x18],R5
+   0x2b82455fe950 <k_dormant+592>:	STS [UR4],R0
+   0x2b82455fe960 <k_dormant+608>:	BRA 0x2b82455fe9b0
+   0x2b82455fe970 <k_dormant+624>:	IMAD.MOV.U32 R0,RZ,RZ,-0x1
+   0x2b82455fe980 <k_dormant+640>:	MOV R6,0x2b0
+   0x2b82455fe990 <k_dormant+656>:	STS [UR4],R0
+   0x2b82455fe9a0 <k_dormant+672>:	CALL.REL.NOINC 0x2b82455fef50
+   0x2b82455fe9b0 <k_dormant+688>:	WARPSYNC.ALL
+   0x2b82455fe9c0 <k_dormant+704>:	S2UR UR5,SR_CgaCtaId
+   0x2b82455fe9d0 <k_dormant+720>:	NOP
+   0x2b82455fe9e0 <k_dormant+736>:	BAR.SYNC.DEFER_BLOCKING 0x0
+   0x2b82455fe9f0 <k_dormant+752>:	UMOV UR4,0x400
+   0x2b82455fea00 <k_dormant+768>:	ULEA UR4,UR5,UR4,0x18
+   0x2b82455fea10 <k_dormant+784>:	NOP
+   0x2b82455fea20 <k_dormant+800>:	LDS R5[UR4]
+   0x2b82455fea30 <k_dormant+816>:	CS2R R6,SR_GLOBALTIMERLO
+   0x2b82455fea40 <k_dormant+832>:	ELECT P0,URZ,PT
+   0x2b82455fea50 <k_dormant+848>:	IMAD.MOV.U32 R0,RZ,RZ,0x1
+   0x2b82455fea60 <k_dormant+864>:	UMOV UR4,0x40
+   0x2b82455fea70 <k_dormant+880>:	UVIRTCOUNT.DEALLOC.SMPOOL 0x80
+   0x2b82455fea80 <k_dormant+896>:	ULEA UR6,UR5,UR4,0x18
+   0x2b82455fea90 <k_dormant+912>:	@P0 STS.U8 [UR6+0x1c],R0
+   0x2b82455feaa0 <k_dormant+928>:	CS2R R8,SR_GLOBALTIMERLO
+   0x2b82455feab0 <k_dormant+944>:	NOP
+   0x2b82455feac0 <k_dormant+960>:	LDS R10[UR6+0x14]
+   0x2b82455fead0 <k_dormant+976>:	LOP3.LUT R0,R5,0xffff,RZ,0xc0,!PT
+   0x2b82455feae0 <k_dormant+992>:	IMAD.MOV.U32 R11,RZ,RZ,0x1
+   0x2b82455feaf0 <k_dormant+1008>:	SHF.R.U32.HI R0,RZ,0x5,R0
+   0x2b82455feb00 <k_dormant+1024>:	SHF.L.U32 R11,R11,R0,RZ
+   0x2b82455feb10 <k_dormant+1040>:	LOP3.LUT R10,R10,R11,RZ,0xc0,!PT
+   0x2b82455feb20 <k_dormant+1056>:	ISETP.NE.AND P0,PT,R10,R11,PT
+   0x2b82455feb30 <k_dormant+1072>:	@P0 BRA 0x2b82455fecb0
+   0x2b82455feb40 <k_dormant+1088>:	LDS R0[UR6+0x18]
+   0x2b82455feb50 <k_dormant+1104>:	LOP3.LUT R0,R0,R11,RZ,0xc0,!PT
+   0x2b82455feb60 <k_dormant+1120>:	ISETP.NE.AND P0,PT,R0,R11,PT
+   0x2b82455feb70 <k_dormant+1136>:	@P0 BRA 0x2b82455fec80
+   0x2b82455feb80 <k_dormant+1152>:	R2UR UR5,R11
+   0x2b82455feb90 <k_dormant+1168>:	S2R R0,SR_LANEID
+   0x2b82455feba0 <k_dormant+1184>:	LOP3.LUT R11,RZ,R11,RZ,0x33,!PT
+   0x2b82455febb0 <k_dormant+1200>:	VOTEU.ANY UR4,UPT,PT
+   0x2b82455febc0 <k_dormant+1216>:	UFLO.U32 UR4,UR4
+   0x2b82455febd0 <k_dormant+1232>:	REDUX UR8,R11
+   0x2b82455febe0 <k_dormant+1248>:	ULOP3.LUT UR5,URZ,UR5,URZ,0x33,!UPT
+   0x2b82455febf0 <k_dormant+1264>:	IMAD.U32 R12,RZ,RZ,UR5
+   0x2b82455fec00 <k_dormant+1280>:	REDUX UR7,R12
+   0x2b82455fec10 <k_dormant+1296>:	UTCATOMSWS.AND URZ,UR5
+   0x2b82455fec20 <k_dormant+1312>:	IMAD.U32 R10,RZ,RZ,UR8
+   0x2b82455fec30 <k_dormant+1328>:	ISETP.EQ.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fec40 <k_dormant+1344>:	IMAD.U32 R0,RZ,RZ,UR7
+   0x2b82455fec50 <k_dormant+1360>:	@P0 ATOMS.AND RZ[UR6+0x14],R0
+   0x2b82455fec60 <k_dormant+1376>:	@P0 ATOMS.AND RZ[UR6+0x18],R10
+   0x2b82455fec70 <k_dormant+1392>:	BRA 0x2b82455fecd0
+   0x2b82455fec80 <k_dormant+1408>:	MOV R10,0x5a0
+   0x2b82455fec90 <k_dormant+1424>:	CALL.REL.NOINC 0x2b82455fef20
+   0x2b82455feca0 <k_dormant+1440>:	BRA 0x2b82455fecd0
+   0x2b82455fecb0 <k_dormant+1456>:	MOV R10,0x5d0
+   0x2b82455fecc0 <k_dormant+1472>:	CALL.REL.NOINC 0x2b82455fef80
+   0x2b82455fecd0 <k_dormant+1488>:	NOP
+   0x2b82455fece0 <k_dormant+1504>:	CS2R R10,SR_GLOBALTIMERLO
+   0x2b82455fecf0 <k_dormant+1520>:	CS2R R12,SR_GLOBALTIMERLO
+   0x2b82455fed00 <k_dormant+1536>:	CS2R R14,SR_GLOBALTIMERLO
+   0x2b82455fed10 <k_dormant+1552>:	LDCU.64 UR4,c[0x0][0x388]
+   0x2b82455fed20 <k_dormant+1568>:	IADD3 R0,P0,PT,-R12,R14,RZ
+   0x2b82455fed30 <k_dormant+1584>:	IMAD.X R14,R15,0x1,~R13,P0
+   0x2b82455fed40 <k_dormant+1600>:	ISETP.GE.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fed50 <k_dormant+1616>:	ISETP.GE.U32.AND.EX P0,PT,R14,UR5,PT,P0
+   0x2b82455fed60 <k_dormant+1632>:	@P0 BRA 0x2b82455fedf0
+   0x2b82455fed70 <k_dormant+1648>:	NANOSLEEP 0x100
+   0x2b82455fed80 <k_dormant+1664>:	NOP
+   0x2b82455fed90 <k_dormant+1680>:	CS2R R14,SR_GLOBALTIMERLO
+   0x2b82455feda0 <k_dormant+1696>:	IADD3 R0,P0,PT,-R12,R14,RZ
+   0x2b82455fedb0 <k_dormant+1712>:	IMAD.X R14,R15,0x1,~R13,P0
+   0x2b82455fedc0 <k_dormant+1728>:	ISETP.GE.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fedd0 <k_dormant+1744>:	ISETP.GE.U32.AND.EX P0,PT,R14,UR5,PT,P0
+   0x2b82455fede0 <k_dormant+1760>:	@!P0 BRA 0x2b82455fed70
+   0x2b82455fedf0 <k_dormant+1776>:	NOP
+   0x2b82455fee00 <k_dormant+1792>:	CS2R R14,SR_GLOBALTIMERLO
+   0x2b82455fee10 <k_dormant+1808>:	S2R R0,SR_TID.X
+   0x2b82455fee20 <k_dormant+1824>:	LDCU.64 UR6,c[0x0][0x380]
+   0x2b82455fee30 <k_dormant+1840>:	ISETP.NE.U32.AND P0,PT,RZ,UR6,PT
+   0x2b82455fee40 <k_dormant+1856>:	ISETP.NE.AND.EX P0,PT,RZ,UR7,PT,P0
+   0x2b82455fee50 <k_dormant+1872>:	ISETP.NE.OR P0,PT,R0,RZ,!P0
+   0x2b82455fee60 <k_dormant+1888>:	@P0 EXIT
+   0x2b82455fee70 <k_dormant+1904>:	S2R R17,SR_CTAID.X
+   0x2b82455fee80 <k_dormant+1920>:	LDC.64 R12,c[0x0][0x380]
+   0x2b82455fee90 <k_dormant+1936>:	LDCU.64 UR4,c[0x0][0x358]
+   0x2b82455feea0 <k_dormant+1952>:	IMAD.WIDE.U32 R12,R17,0x30,R12
+   0x2b82455feeb0 <k_dormant+1968>:	STG.E.64 desc[UR4][R12.64],R2
+   0x2b82455feec0 <k_dormant+1984>:	STG.E.64 desc[UR4][R12.64+0x8],R6
+   0x2b82455feed0 <k_dormant+2000>:	STG.E.64 desc[UR4][R12.64+0x10],R10
+   0x2b82455feee0 <k_dormant+2016>:	STG.E.64 desc[UR4][R12.64+0x18],R8
+   0x2b82455feef0 <k_dormant+2032>:	STG.E.64 desc[UR4][R12.64+0x20],R14
+   0x2b82455fef00 <k_dormant+2048>:	STG.E.64 desc[UR4][R12.64+0x28],R4
+   0x2b82455fef10 <k_dormant+2064>:	EXIT
+   0x2b82455fef20 <$__internal_0_$__cuda_sm10x_tcgen05_guardrail_trap_col_being_dealloced_not_returned_by_alloc>:	BPT.TRAP 0x1
+   0x2b82455fef30 <$__internal_0_$__cuda_sm10x_tcgen05_guardrail_trap_col_being_dealloced_not_returned_by_alloc+16>:	IMAD.MOV.U32 R11,RZ,RZ,0x0
+   0x2b82455fef40 <$__internal_0_$__cuda_sm10x_tcgen05_guardrail_trap_col_being_dealloced_not_returned_by_alloc+32>:	RET.REL.NODEC R10,0x2b82455fe700
+   0x2b82455fef50 <$__internal_1_$__cuda_sm10x_tcgen05_guardrail_trap_phase_invalid_during_alloc>:	BPT.TRAP 0x1
+   0x2b82455fef60 <$__internal_1_$__cuda_sm10x_tcgen05_guardrail_trap_phase_invalid_during_alloc+16>:	IMAD.MOV.U32 R7,RZ,RZ,0x0
+   0x2b82455fef70 <$__internal_1_$__cuda_sm10x_tcgen05_guardrail_trap_phase_invalid_during_alloc+32>:	RET.REL.NODEC R6,0x2b82455fe700
+   0x2b82455fef80 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced>:	BPT.TRAP 0x1
+   0x2b82455fef90 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+16>:	IMAD.MOV.U32 R11,RZ,RZ,0x0
+   0x2b82455fefa0 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+32>:	RET.REL.NODEC R10,0x2b82455fe700
+   0x2b82455fefb0 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+48>:	BRA 0x2b82455fefb0
+   0x2b82455fefc0 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+64>:	NOP
+   0x2b82455fefd0 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+80>:	NOP
+   0x2b82455fefe0 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+96>:	NOP
+   0x2b82455feff0 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+112>:	NOP
+   0x2b82455ff000 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+128>:	NOP
+   0x2b82455ff010 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+144>:	NOP
+   0x2b82455ff020 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+160>:	NOP
+   0x2b82455ff030 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+176>:	NOP
+   0x2b82455ff040 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+192>:	NOP
+   0x2b82455ff050 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+208>:	NOP
+   0x2b82455ff060 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+224>:	NOP
+   0x2b82455ff070 <$__internal_2_$__cuda_sm10x_tcgen05_guardrail_trap_unallocated_columns_being_dealloced+240>:	NOP
+   0x2b82455ff080:	Cannot disassemble instruction at pc 0x2b82455ff080
+   0x2b82455ff090:	
+   0x2b82455ff091:	
+   0x2b82455ff092:	
+   0x2b82455ff093:	
+   0x2b82455ff094:	
+   0x2b82455ff095:	
+   0x2b82455ff096:	
+[SASS-CHILD] launched F_dormant_merc0x00 (k_dormant)
+[Switching focus to CUDA kernel 4, grid 5, block (0,0,0), thread (0,0,0), device 0, sm 142, warp 0, lane 0]
+
+CUDA thread hit application kernel entry function breakpoint, 0x00002b82455fe700 in k_relinquish_only<<<(1,1,1),(32,1,1)>>> ()
+  Kernel Parent Dev Grid Status                                 SMs Mask GridDim BlockDim Invocation          
+*      4      -   0    5 Active 0x00400000000000000000000000000000000000 (1,1,1) (32,1,1) k_relinquish_only() 
+=> 0x2b82455fe700 <k_relinquish_only>:	LDC R1, c[0x0][0x37c] 
+   0x2b82455fe710 <k_relinquish_only+16>:	S2R R10,SR_VIRTUALSMID
+   0x2b82455fe720 <k_relinquish_only+32>:	CS2R R4,SR_GLOBALTIMERLO
+   0x2b82455fe730 <k_relinquish_only+48>:	S2UR UR5,SR_CgaCtaId
+   0x2b82455fe740 <k_relinquish_only+64>:	ELECT P0,URZ,PT
+   0x2b82455fe750 <k_relinquish_only+80>:	IMAD.MOV.U32 R0,RZ,RZ,0x1
+   0x2b82455fe760 <k_relinquish_only+96>:	UMOV UR4,0x40
+   0x2b82455fe770 <k_relinquish_only+112>:	UVIRTCOUNT.DEALLOC.SMPOOL 0x80
+   0x2b82455fe780 <k_relinquish_only+128>:	ULEA UR4,UR5,UR4,0x18
+   0x2b82455fe790 <k_relinquish_only+144>:	@P0 STS.U8 [UR4+0x1c],R0
+   0x2b82455fe7a0 <k_relinquish_only+160>:	CS2R R6,SR_GLOBALTIMERLO
+   0x2b82455fe7b0 <k_relinquish_only+176>:	CS2R R2,SR_GLOBALTIMERLO
+   0x2b82455fe7c0 <k_relinquish_only+192>:	CS2R R8,SR_GLOBALTIMERLO
+   0x2b82455fe7d0 <k_relinquish_only+208>:	LDCU.64 UR4,c[0x0][0x388]
+   0x2b82455fe7e0 <k_relinquish_only+224>:	IADD3 R0,P0,PT,-R2,R8,RZ
+   0x2b82455fe7f0 <k_relinquish_only+240>:	IMAD.X R8,R9,0x1,~R3,P0
+   0x2b82455fe800 <k_relinquish_only+256>:	ISETP.GE.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fe810 <k_relinquish_only+272>:	ISETP.GE.U32.AND.EX P0,PT,R8,UR5,PT,P0
+   0x2b82455fe820 <k_relinquish_only+288>:	@P0 BRA 0x2b82455fe8b0
+   0x2b82455fe830 <k_relinquish_only+304>:	NANOSLEEP 0x100
+   0x2b82455fe840 <k_relinquish_only+320>:	NOP
+   0x2b82455fe850 <k_relinquish_only+336>:	CS2R R8,SR_GLOBALTIMERLO
+   0x2b82455fe860 <k_relinquish_only+352>:	IADD3 R0,P0,PT,-R2,R8,RZ
+   0x2b82455fe870 <k_relinquish_only+368>:	IMAD.X R8,R9,0x1,~R3,P0
+   0x2b82455fe880 <k_relinquish_only+384>:	ISETP.GE.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fe890 <k_relinquish_only+400>:	ISETP.GE.U32.AND.EX P0,PT,R8,UR5,PT,P0
+   0x2b82455fe8a0 <k_relinquish_only+416>:	@!P0 BRA 0x2b82455fe830
+   0x2b82455fe8b0 <k_relinquish_only+432>:	NOP
+   0x2b82455fe8c0 <k_relinquish_only+448>:	CS2R R8,SR_GLOBALTIMERLO
+   0x2b82455fe8d0 <k_relinquish_only+464>:	S2R R0,SR_TID.X
+   0x2b82455fe8e0 <k_relinquish_only+480>:	LDCU.64 UR6,c[0x0][0x380]
+   0x2b82455fe8f0 <k_relinquish_only+496>:	ISETP.NE.U32.AND P0,PT,RZ,UR6,PT
+   0x2b82455fe900 <k_relinquish_only+512>:	ISETP.NE.AND.EX P0,PT,RZ,UR7,PT,P0
+   0x2b82455fe910 <k_relinquish_only+528>:	ISETP.NE.OR P0,PT,R0,RZ,!P0
+   0x2b82455fe920 <k_relinquish_only+544>:	@P0 EXIT
+   0x2b82455fe930 <k_relinquish_only+560>:	S2R R11,SR_CTAID.X
+   0x2b82455fe940 <k_relinquish_only+576>:	LDC.64 R2,c[0x0][0x380]
+   0x2b82455fe950 <k_relinquish_only+592>:	LDCU.64 UR4,c[0x0][0x358]
+   0x2b82455fe960 <k_relinquish_only+608>:	IMAD.WIDE.U32 R2,R11,0x30,R2
+   0x2b82455fe970 <k_relinquish_only+624>:	IMAD.MOV.U32 R11,RZ,RZ,-0x1
+   0x2b82455fe980 <k_relinquish_only+640>:	STG.E.64 desc[UR4][R2.64],R4
+   0x2b82455fe990 <k_relinquish_only+656>:	STG.E.64 desc[UR4][R2.64+0x18],R6
+   0x2b82455fe9a0 <k_relinquish_only+672>:	STG.E.64 desc[UR4][R2.64+0x20],R8
+   0x2b82455fe9b0 <k_relinquish_only+688>:	STG.E.64 desc[UR4][R2.64+0x28],R10
+   0x2b82455fe9c0 <k_relinquish_only+704>:	STG.E.64 desc[UR4][R2.64+0x8],RZ
+   0x2b82455fe9d0 <k_relinquish_only+720>:	STG.E.64 desc[UR4][R2.64+0x10],RZ
+   0x2b82455fe9e0 <k_relinquish_only+736>:	EXIT
+   0x2b82455fe9f0 <k_relinquish_only+752>:	BRA 0x2b82455fe9f0
+   0x2b82455fea00 <k_relinquish_only+768>:	NOP
+   0x2b82455fea10 <k_relinquish_only+784>:	NOP
+   0x2b82455fea20 <k_relinquish_only+800>:	NOP
+   0x2b82455fea30 <k_relinquish_only+816>:	NOP
+   0x2b82455fea40 <k_relinquish_only+832>:	NOP
+   0x2b82455fea50 <k_relinquish_only+848>:	NOP
+   0x2b82455fea60 <k_relinquish_only+864>:	NOP
+   0x2b82455fea70 <k_relinquish_only+880>:	NOP
+   0x2b82455fea80:	Cannot disassemble instruction at pc 0x2b82455fea80
+   0x2b82455fea90:	
+   0x2b82455fea91:	
+   0x2b82455fea92:	
+   0x2b82455fea93:	
+   0x2b82455fea94:	
+   0x2b82455fea95:	
+   0x2b82455fea96:	
+   0x2b82455fea97:	
+   0x2b82455fea98:	
+   0x2b82455fea99:	
+   0x2b82455fea9a:	
+   0x2b82455fea9b:	
+   0x2b82455fea9c:	
+   0x2b82455fea9d:	
+   0x2b82455fea9e:	
+   0x2b82455fea9f:	
+   0x2b82455feaa0:	
+   0x2b82455feaa1:	
+   0x2b82455feaa2:	
+   0x2b82455feaa3:	
+   0x2b82455feaa4:	
+   0x2b82455feaa5:	
+   0x2b82455feaa6:	
+   0x2b82455feaa7:	
+   0x2b82455feaa8:	
+   0x2b82455feaa9:	
+   0x2b82455feaaa:	
+   0x2b82455feaab:	
+   0x2b82455feaac:	
+   0x2b82455feaad:	
+   0x2b82455feaae:	
+   0x2b82455feaaf:	
+   0x2b82455feab0:	
+   0x2b82455feab1:	
+   0x2b82455feab2:	
+   0x2b82455feab3:	
+   0x2b82455feab4:	
+   0x2b82455feab5:	
+   0x2b82455feab6:	
+   0x2b82455feab7:	
+   0x2b82455feab8:	
+   0x2b82455feab9:	
+   0x2b82455feaba:	
+   0x2b82455feabb:	
+   0x2b82455feabc:	
+   0x2b82455feabd:	
+   0x2b82455feabe:	
+   0x2b82455feabf:	
+   0x2b82455feac0:	
+   0x2b82455feac1:	
+   0x2b82455feac2:	
+   0x2b82455feac3:	
+   0x2b82455feac4:	
+   0x2b82455feac5:	
+   0x2b82455feac6:	
+   0x2b82455feac7:	
+   0x2b82455feac8:	
+   0x2b82455feac9:	
+   0x2b82455feaca:	
+   0x2b82455feacb:	
+   0x2b82455feacc:	
+   0x2b82455feacd:	
+   0x2b82455feace:	
+   0x2b82455feacf:	
+   0x2b82455fead0:	
+   0x2b82455fead1:	
+   0x2b82455fead2:	
+   0x2b82455fead3:	
+   0x2b82455fead4:	
+   0x2b82455fead5:	
+   0x2b82455fead6:	
+   0x2b82455fead7:	
+   0x2b82455fead8:	
+   0x2b82455fead9:	
+   0x2b82455feada:	
+   0x2b82455feadb:	
+   0x2b82455feadc:	
+   0x2b82455feadd:	
+   0x2b82455feade:	
+   0x2b82455feadf:	
+   0x2b82455feae0:	
+   0x2b82455feae1:	
+   0x2b82455feae2:	
+   0x2b82455feae3:	
+   0x2b82455feae4:	
+   0x2b82455feae5:	
+   0x2b82455feae6:	
+   0x2b82455feae7:	
+   0x2b82455feae8:	
+   0x2b82455feae9:	
+   0x2b82455feaea:	
+   0x2b82455feaeb:	
+   0x2b82455feaec:	
+   0x2b82455feaed:	
+   0x2b82455feaee:	
+   0x2b82455feaef:	
+   0x2b82455feaf0:	
+   0x2b82455feaf1:	
+   0x2b82455feaf2:	
+   0x2b82455feaf3:	
+   0x2b82455feaf4:	
+   0x2b82455feaf5:	
+   0x2b82455feaf6:	
+[SASS-CHILD] launched F_relonly_orig (k_relinquish_only)
+[Switching focus to CUDA kernel 5, grid 6, block (0,0,0), thread (0,0,0), device 0, sm 142, warp 1, lane 0]
+
+CUDA thread hit application kernel entry function breakpoint, 0x00002b82455fe700 in k_relinquish_only<<<(1,1,1),(32,1,1)>>> ()
+  Kernel Parent Dev Grid Status                                 SMs Mask GridDim BlockDim Invocation          
+*      5      -   0    6 Active 0x00400000000000000000000000000000000000 (1,1,1) (32,1,1) k_relinquish_only() 
+=> 0x2b82455fe700 <k_relinquish_only>:	LDC R1, c[0x0][0x37c] 
+   0x2b82455fe710 <k_relinquish_only+16>:	S2R R10,SR_VIRTUALSMID
+   0x2b82455fe720 <k_relinquish_only+32>:	CS2R R4,SR_GLOBALTIMERLO
+   0x2b82455fe730 <k_relinquish_only+48>:	S2UR UR5,SR_CgaCtaId
+   0x2b82455fe740 <k_relinquish_only+64>:	ELECT P0,URZ,PT
+   0x2b82455fe750 <k_relinquish_only+80>:	IMAD.MOV.U32 R0,RZ,RZ,0x1
+   0x2b82455fe760 <k_relinquish_only+96>:	UMOV UR4,0x40
+   0x2b82455fe770 <k_relinquish_only+112>:	UVIRTCOUNT.DEALLOC.SMPOOL 0x80
+   0x2b82455fe780 <k_relinquish_only+128>:	ULEA UR4,UR5,UR4,0x18
+   0x2b82455fe790 <k_relinquish_only+144>:	@P0 STS.U8 [UR4+0x1c],R0
+   0x2b82455fe7a0 <k_relinquish_only+160>:	CS2R R6,SR_GLOBALTIMERLO
+   0x2b82455fe7b0 <k_relinquish_only+176>:	CS2R R2,SR_GLOBALTIMERLO
+   0x2b82455fe7c0 <k_relinquish_only+192>:	CS2R R8,SR_GLOBALTIMERLO
+   0x2b82455fe7d0 <k_relinquish_only+208>:	LDCU.64 UR4,c[0x0][0x388]
+   0x2b82455fe7e0 <k_relinquish_only+224>:	IADD3 R0,P0,PT,-R2,R8,RZ
+   0x2b82455fe7f0 <k_relinquish_only+240>:	IMAD.X R8,R9,0x1,~R3,P0
+   0x2b82455fe800 <k_relinquish_only+256>:	ISETP.GE.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fe810 <k_relinquish_only+272>:	ISETP.GE.U32.AND.EX P0,PT,R8,UR5,PT,P0
+   0x2b82455fe820 <k_relinquish_only+288>:	@P0 BRA 0x2b82455fe8b0
+   0x2b82455fe830 <k_relinquish_only+304>:	NANOSLEEP 0x100
+   0x2b82455fe840 <k_relinquish_only+320>:	NOP
+   0x2b82455fe850 <k_relinquish_only+336>:	CS2R R8,SR_GLOBALTIMERLO
+   0x2b82455fe860 <k_relinquish_only+352>:	IADD3 R0,P0,PT,-R2,R8,RZ
+   0x2b82455fe870 <k_relinquish_only+368>:	IMAD.X R8,R9,0x1,~R3,P0
+   0x2b82455fe880 <k_relinquish_only+384>:	ISETP.GE.U32.AND P0,PT,R0,UR4,PT
+   0x2b82455fe890 <k_relinquish_only+400>:	ISETP.GE.U32.AND.EX P0,PT,R8,UR5,PT,P0
+   0x2b82455fe8a0 <k_relinquish_only+416>:	@!P0 BRA 0x2b82455fe830
+   0x2b82455fe8b0 <k_relinquish_only+432>:	NOP
+   0x2b82455fe8c0 <k_relinquish_only+448>:	CS2R R8,SR_GLOBALTIMERLO
+   0x2b82455fe8d0 <k_relinquish_only+464>:	S2R R0,SR_TID.X
+   0x2b82455fe8e0 <k_relinquish_only+480>:	LDCU.64 UR6,c[0x0][0x380]
+   0x2b82455fe8f0 <k_relinquish_only+496>:	ISETP.NE.U32.AND P0,PT,RZ,UR6,PT
+   0x2b82455fe900 <k_relinquish_only+512>:	ISETP.NE.AND.EX P0,PT,RZ,UR7,PT,P0
+   0x2b82455fe910 <k_relinquish_only+528>:	ISETP.NE.OR P0,PT,R0,RZ,!P0
+   0x2b82455fe920 <k_relinquish_only+544>:	@P0 EXIT
+   0x2b82455fe930 <k_relinquish_only+560>:	S2R R11,SR_CTAID.X
+   0x2b82455fe940 <k_relinquish_only+576>:	LDC.64 R2,c[0x0][0x380]
+   0x2b82455fe950 <k_relinquish_only+592>:	LDCU.64 UR4,c[0x0][0x358]
+   0x2b82455fe960 <k_relinquish_only+608>:	IMAD.WIDE.U32 R2,R11,0x30,R2
+   0x2b82455fe970 <k_relinquish_only+624>:	IMAD.MOV.U32 R11,RZ,RZ,-0x1
+   0x2b82455fe980 <k_relinquish_only+640>:	STG.E.64 desc[UR4][R2.64],R4
+   0x2b82455fe990 <k_relinquish_only+656>:	STG.E.64 desc[UR4][R2.64+0x18],R6
+   0x2b82455fe9a0 <k_relinquish_only+672>:	STG.E.64 desc[UR4][R2.64+0x20],R8
+   0x2b82455fe9b0 <k_relinquish_only+688>:	STG.E.64 desc[UR4][R2.64+0x28],R10
+   0x2b82455fe9c0 <k_relinquish_only+704>:	STG.E.64 desc[UR4][R2.64+0x8],RZ
+   0x2b82455fe9d0 <k_relinquish_only+720>:	STG.E.64 desc[UR4][R2.64+0x10],RZ
+   0x2b82455fe9e0 <k_relinquish_only+736>:	EXIT
+   0x2b82455fe9f0 <k_relinquish_only+752>:	BRA 0x2b82455fe9f0
+   0x2b82455fea00 <k_relinquish_only+768>:	NOP
+   0x2b82455fea10 <k_relinquish_only+784>:	NOP
+   0x2b82455fea20 <k_relinquish_only+800>:	NOP
+   0x2b82455fea30 <k_relinquish_only+816>:	NOP
+   0x2b82455fea40 <k_relinquish_only+832>:	NOP
+   0x2b82455fea50 <k_relinquish_only+848>:	NOP
+   0x2b82455fea60 <k_relinquish_only+864>:	NOP
+   0x2b82455fea70 <k_relinquish_only+880>:	NOP
+   0x2b82455fea80:	Cannot disassemble instruction at pc 0x2b82455fea80
+   0x2b82455fea90:	
+   0x2b82455fea91:	
+   0x2b82455fea92:	
+   0x2b82455fea93:	
+   0x2b82455fea94:	
+   0x2b82455fea95:	
+   0x2b82455fea96:	
+   0x2b82455fea97:	
+   0x2b82455fea98:	
+   0x2b82455fea99:	
+   0x2b82455fea9a:	
+   0x2b82455fea9b:	
+   0x2b82455fea9c:	
+   0x2b82455fea9d:	
+   0x2b82455fea9e:	
+   0x2b82455fea9f:	
+   0x2b82455feaa0:	
+   0x2b82455feaa1:	
+   0x2b82455feaa2:	
+   0x2b82455feaa3:	
+   0x2b82455feaa4:	
+   0x2b82455feaa5:	
+   0x2b82455feaa6:	
+   0x2b82455feaa7:	
+   0x2b82455feaa8:	
+   0x2b82455feaa9:	
+   0x2b82455feaaa:	
+   0x2b82455feaab:	
+   0x2b82455feaac:	
+   0x2b82455feaad:	
+   0x2b82455feaae:	
+   0x2b82455feaaf:	
+   0x2b82455feab0:	
+   0x2b82455feab1:	
+   0x2b82455feab2:	
+   0x2b82455feab3:	
+   0x2b82455feab4:	
+   0x2b82455feab5:	
+   0x2b82455feab6:	
+   0x2b82455feab7:	
+   0x2b82455feab8:	
+   0x2b82455feab9:	
+   0x2b82455feaba:	
+   0x2b82455feabb:	
+   0x2b82455feabc:	
+   0x2b82455feabd:	
+   0x2b82455feabe:	
+   0x2b82455feabf:	
+   0x2b82455feac0:	
+   0x2b82455feac1:	
+   0x2b82455feac2:	
+   0x2b82455feac3:	
+   0x2b82455feac4:	
+   0x2b82455feac5:	
+   0x2b82455feac6:	
+   0x2b82455feac7:	
+   0x2b82455feac8:	
+   0x2b82455feac9:	
+   0x2b82455feaca:	
+   0x2b82455feacb:	
+   0x2b82455feacc:	
+   0x2b82455feacd:	
+   0x2b82455feace:	
+   0x2b82455feacf:	
+   0x2b82455fead0:	
+   0x2b82455fead1:	
+   0x2b82455fead2:	
+   0x2b82455fead3:	
+   0x2b82455fead4:	
+   0x2b82455fead5:	
+   0x2b82455fead6:	
+   0x2b82455fead7:	
+   0x2b82455fead8:	
+   0x2b82455fead9:	
+   0x2b82455feada:	
+   0x2b82455feadb:	
+   0x2b82455feadc:	
+   0x2b82455feadd:	
+   0x2b82455feade:	
+   0x2b82455feadf:	
+   0x2b82455feae0:	
+   0x2b82455feae1:	
+   0x2b82455feae2:	
+   0x2b82455feae3:	
+   0x2b82455feae4:	
+   0x2b82455feae5:	
+   0x2b82455feae6:	
+   0x2b82455feae7:	
+   0x2b82455feae8:	
+   0x2b82455feae9:	
+   0x2b82455feaea:	
+   0x2b82455feaeb:	
+   0x2b82455feaec:	
+   0x2b82455feaed:	
+   0x2b82455feaee:	
+   0x2b82455feaef:	
+   0x2b82455feaf0:	
+   0x2b82455feaf1:	
+   0x2b82455feaf2:	
+   0x2b82455feaf3:	
+   0x2b82455feaf4:	
+   0x2b82455feaf5:	
+   0x2b82455feaf6:	
+[SASS-CHILD] launched F_relonly_0x80 (k_relinquish_only)
+[Switching focus to CUDA kernel 6, grid 7, block (0,0,0), thread (0,0,0), device 0, sm 142, warp 2, lane 0]
+
+CUDA thread hit application kernel entry function breakpoint, 0x00002b82455fe500 in vec_add<<<(1,1,1),(32,1,1)>>> ()
+  Kernel Parent Dev Grid Status                                 SMs Mask GridDim BlockDim Invocation 
+*      6      -   0    7 Active 0x00400000000000000000000000000000000000 (1,1,1) (32,1,1) vec_add()  
+=> 0x2b82455fe500 <vec_add>:	LDC R1, c[0x0][0x37c] 
+   0x2b82455fe510 <vec_add+16>:	S2R R13,SR_CTAID.X
+   0x2b82455fe520 <vec_add+32>:	LDCU.64 UR4,c[0x0][0x358]
+   0x2b82455fe530 <vec_add+48>:	S2R R15,SR_TID.X
+   0x2b82455fe540 <vec_add+64>:	IMAD.SHL.U32 R0,R13,0x20,RZ
+   0x2b82455fe550 <vec_add+80>:	LOP3.LUT R11,R0,R15,RZ,0xfc,!PT
+   0x2b82455fe560 <vec_add+96>:	CS2R R8,SR_GLOBALTIMERLO
+   0x2b82455fe570 <vec_add+112>:	LDC.64 R2,c[0x0][0x380]
+   0x2b82455fe580 <vec_add+128>:	LDC.64 R4,c[0x0][0x388]
+   0x2b82455fe590 <vec_add+144>:	LDC.64 R6,c[0x0][0x390]
+   0x2b82455fe5a0 <vec_add+160>:	IMAD.WIDE.U32 R2,R11,0x4,R2
+   0x2b82455fe5b0 <vec_add+176>:	LDG.E R2,desc[UR4][R2.64]
+   0x2b82455fe5c0 <vec_add+192>:	IMAD.WIDE.U32 R4,R11,0x4,R4
+   0x2b82455fe5d0 <vec_add+208>:	LDG.E R5,desc[UR4][R4.64]
+   0x2b82455fe5e0 <vec_add+224>:	IMAD.WIDE.U32 R6,R11,0x4,R6
+   0x2b82455fe5f0 <vec_add+240>:	FADD R11,R2,R5
+   0x2b82455fe600 <vec_add+256>:	STG.E desc[UR4][R6.64],R11
+   0x2b82455fe610 <vec_add+272>:	CS2R R2,SR_GLOBALTIMERLO
+   0x2b82455fe620 <vec_add+288>:	LDCU.64 UR6,c[0x0][0x3a0]
+   0x2b82455fe630 <vec_add+304>:	IADD3 R0,P0,PT,-R8,R2,RZ
+   0x2b82455fe640 <vec_add+320>:	IMAD.X R2,R3,0x1,~R9,P0
+   0x2b82455fe650 <vec_add+336>:	ISETP.GE.U32.AND P0,PT,R0,UR6,PT
+   0x2b82455fe660 <vec_add+352>:	ISETP.GE.U32.AND.EX P0,PT,R2,UR7,PT,P0
+   0x2b82455fe670 <vec_add+368>:	@P0 BRA 0x2b82455fe700
+   0x2b82455fe680 <vec_add+384>:	NANOSLEEP 0x100
+   0x2b82455fe690 <vec_add+400>:	NOP
+   0x2b82455fe6a0 <vec_add+416>:	CS2R R2,SR_GLOBALTIMERLO
+   0x2b82455fe6b0 <vec_add+432>:	IADD3 R0,P0,PT,-R8,R2,RZ
+   0x2b82455fe6c0 <vec_add+448>:	IMAD.X R2,R3,0x1,~R9,P0
+   0x2b82455fe6d0 <vec_add+464>:	ISETP.GE.U32.AND P0,PT,R0,UR6,PT
+   0x2b82455fe6e0 <vec_add+480>:	ISETP.GE.U32.AND.EX P0,PT,R2,UR7,PT,P0
+   0x2b82455fe6f0 <vec_add+496>:	@!P0 BRA 0x2b82455fe680
+   0x2b82455fe700 <vec_add+512>:	ISETP.NE.AND P0,PT,R15,RZ,PT
+   0x2b82455fe710 <vec_add+528>:	@P0 EXIT
+   0x2b82455fe720 <vec_add+544>:	CS2R R4,SR_GLOBALTIMERLO
+   0x2b82455fe730 <vec_add+560>:	S2R R7,SR_VIRTUALSMID
+   0x2b82455fe740 <vec_add+576>:	LDC.64 R2,c[0x0][0x398]
+   0x2b82455fe750 <vec_add+592>:	IMAD.WIDE.U32 R2,R13,0x18,R2
+   0x2b82455fe760 <vec_add+608>:	STG.E.64 desc[UR4][R2.64],R8
+   0x2b82455fe770 <vec_add+624>:	STG.E.64 desc[UR4][R2.64+0x8],R4
+   0x2b82455fe780 <vec_add+640>:	STG.E desc[UR4][R2.64+0x10],R7
+   0x2b82455fe790 <vec_add+656>:	EXIT
+   0x2b82455fe7a0 <vec_add+672>:	BRA 0x2b82455fe7a0
+   0x2b82455fe7b0 <vec_add+688>:	NOP
+   0x2b82455fe7c0 <vec_add+704>:	NOP
+   0x2b82455fe7d0 <vec_add+720>:	NOP
+   0x2b82455fe7e0 <vec_add+736>:	NOP
+   0x2b82455fe7f0 <vec_add+752>:	NOP
+   0x2b82455fe800 <vec_add+768>:	NOP
+   0x2b82455fe810 <vec_add+784>:	NOP
+   0x2b82455fe820 <vec_add+800>:	NOP
+   0x2b82455fe830 <vec_add+816>:	NOP
+   0x2b82455fe840 <vec_add+832>:	NOP
+   0x2b82455fe850 <vec_add+848>:	NOP
+   0x2b82455fe860 <vec_add+864>:	NOP
+   0x2b82455fe870 <vec_add+880>:	NOP
+   0x2b82455fe880:	Cannot disassemble instruction at pc 0x2b82455fe880
+   0x2b82455fe890:	
+   0x2b82455fe891:	
+   0x2b82455fe892:	
+   0x2b82455fe893:	
+   0x2b82455fe894:	
+   0x2b82455fe895:	
+   0x2b82455fe896:	
+   0x2b82455fe897:	
+   0x2b82455fe898:	
+   0x2b82455fe899:	
+   0x2b82455fe89a:	
+   0x2b82455fe89b:	
+   0x2b82455fe89c:	
+   0x2b82455fe89d:	
+   0x2b82455fe89e:	
+   0x2b82455fe89f:	
+   0x2b82455fe8a0:	
+   0x2b82455fe8a1:	
+   0x2b82455fe8a2:	
+   0x2b82455fe8a3:	
+   0x2b82455fe8a4:	
+   0x2b82455fe8a5:	
+   0x2b82455fe8a6:	
+   0x2b82455fe8a7:	
+   0x2b82455fe8a8:	
+   0x2b82455fe8a9:	
+   0x2b82455fe8aa:	
+   0x2b82455fe8ab:	
+   0x2b82455fe8ac:	
+   0x2b82455fe8ad:	
+   0x2b82455fe8ae:	
+   0x2b82455fe8af:	
+   0x2b82455fe8b0:	
+   0x2b82455fe8b1:	
+   0x2b82455fe8b2:	
+   0x2b82455fe8b3:	
+   0x2b82455fe8b4:	
+   0x2b82455fe8b5:	
+   0x2b82455fe8b6:	
+   0x2b82455fe8b7:	
+   0x2b82455fe8b8:	
+   0x2b82455fe8b9:	
+   0x2b82455fe8ba:	
+   0x2b82455fe8bb:	
+   0x2b82455fe8bc:	
+   0x2b82455fe8bd:	
+   0x2b82455fe8be:	
+   0x2b82455fe8bf:	
+   0x2b82455fe8c0:	
+   0x2b82455fe8c1:	
+   0x2b82455fe8c2:	
+   0x2b82455fe8c3:	
+   0x2b82455fe8c4:	
+   0x2b82455fe8c5:	
+   0x2b82455fe8c6:	
+   0x2b82455fe8c7:	
+   0x2b82455fe8c8:	
+   0x2b82455fe8c9:	
+   0x2b82455fe8ca:	
+   0x2b82455fe8cb:	
+   0x2b82455fe8cc:	
+   0x2b82455fe8cd:	
+   0x2b82455fe8ce:	
+   0x2b82455fe8cf:	
+   0x2b82455fe8d0:	
+   0x2b82455fe8d1:	
+   0x2b82455fe8d2:	
+   0x2b82455fe8d3:	
+   0x2b82455fe8d4:	
+   0x2b82455fe8d5:	
+   0x2b82455fe8d6:	
+   0x2b82455fe8d7:	
+   0x2b82455fe8d8:	
+   0x2b82455fe8d9:	
+   0x2b82455fe8da:	
+   0x2b82455fe8db:	
+   0x2b82455fe8dc:	
+   0x2b82455fe8dd:	
+   0x2b82455fe8de:	
+   0x2b82455fe8df:	
+   0x2b82455fe8e0:	
+   0x2b82455fe8e1:	
+   0x2b82455fe8e2:	
+   0x2b82455fe8e3:	
+   0x2b82455fe8e4:	
+   0x2b82455fe8e5:	
+   0x2b82455fe8e6:	
+   0x2b82455fe8e7:	
+   0x2b82455fe8e8:	
+   0x2b82455fe8e9:	
+   0x2b82455fe8ea:	
+   0x2b82455fe8eb:	
+   0x2b82455fe8ec:	
+   0x2b82455fe8ed:	
+   0x2b82455fe8ee:	
+   0x2b82455fe8ef:	
+   0x2b82455fe8f0:	
+   0x2b82455fe8f1:	
+   0x2b82455fe8f2:	
+   0x2b82455fe8f3:	
+   0x2b82455fe8f4:	
+   0x2b82455fe8f5:	
+   0x2b82455fe8f6:	
+[SASS-CHILD] launched F_vecadd_orig (vec_add)
+[Switching focus to CUDA kernel 7, grid 8, block (0,0,0), thread (0,0,0), device 0, sm 142, warp 3, lane 0]
+
+CUDA thread hit application kernel entry function breakpoint, 0x00002b82455fe500 in vec_add<<<(1,1,1),(32,1,1)>>> ()
+  Kernel Parent Dev Grid Status                                 SMs Mask GridDim BlockDim Invocation 
+*      7      -   0    8 Active 0x00400000000000000000000000000000000000 (1,1,1) (32,1,1) vec_add()  
+=> 0x2b82455fe500 <vec_add>:	LDC R1, c[0x0][0x37c] 
+   0x2b82455fe510 <vec_add+16>:	S2R R13,SR_CTAID.X
+   0x2b82455fe520 <vec_add+32>:	LDCU.64 UR4,c[0x0][0x358]
+   0x2b82455fe530 <vec_add+48>:	S2R R15,SR_TID.X
+   0x2b82455fe540 <vec_add+64>:	IMAD.SHL.U32 R0,R13,0x20,RZ
+   0x2b82455fe550 <vec_add+80>:	LOP3.LUT R11,R0,R15,RZ,0xfc,!PT
+   0x2b82455fe560 <vec_add+96>:	CS2R R8,SR_GLOBALTIMERLO
+   0x2b82455fe570 <vec_add+112>:	LDC.64 R2,c[0x0][0x380]
+   0x2b82455fe580 <vec_add+128>:	LDC.64 R4,c[0x0][0x388]
+   0x2b82455fe590 <vec_add+144>:	LDC.64 R6,c[0x0][0x390]
+   0x2b82455fe5a0 <vec_add+160>:	IMAD.WIDE.U32 R2,R11,0x4,R2
+   0x2b82455fe5b0 <vec_add+176>:	LDG.E R2,desc[UR4][R2.64]
+   0x2b82455fe5c0 <vec_add+192>:	IMAD.WIDE.U32 R4,R11,0x4,R4
+   0x2b82455fe5d0 <vec_add+208>:	LDG.E R5,desc[UR4][R4.64]
+   0x2b82455fe5e0 <vec_add+224>:	IMAD.WIDE.U32 R6,R11,0x4,R6
+   0x2b82455fe5f0 <vec_add+240>:	FADD R11,R2,R5
+   0x2b82455fe600 <vec_add+256>:	STG.E desc[UR4][R6.64],R11
+   0x2b82455fe610 <vec_add+272>:	CS2R R2,SR_GLOBALTIMERLO
+   0x2b82455fe620 <vec_add+288>:	LDCU.64 UR6,c[0x0][0x3a0]
+   0x2b82455fe630 <vec_add+304>:	IADD3 R0,P0,PT,-R8,R2,RZ
+   0x2b82455fe640 <vec_add+320>:	IMAD.X R2,R3,0x1,~R9,P0
+   0x2b82455fe650 <vec_add+336>:	ISETP.GE.U32.AND P0,PT,R0,UR6,PT
+   0x2b82455fe660 <vec_add+352>:	ISETP.GE.U32.AND.EX P0,PT,R2,UR7,PT,P0
+   0x2b82455fe670 <vec_add+368>:	@P0 BRA 0x2b82455fe700
+   0x2b82455fe680 <vec_add+384>:	NANOSLEEP 0x100
+   0x2b82455fe690 <vec_add+400>:	NOP
+   0x2b82455fe6a0 <vec_add+416>:	CS2R R2,SR_GLOBALTIMERLO
+   0x2b82455fe6b0 <vec_add+432>:	IADD3 R0,P0,PT,-R8,R2,RZ
+   0x2b82455fe6c0 <vec_add+448>:	IMAD.X R2,R3,0x1,~R9,P0
+   0x2b82455fe6d0 <vec_add+464>:	ISETP.GE.U32.AND P0,PT,R0,UR6,PT
+   0x2b82455fe6e0 <vec_add+480>:	ISETP.GE.U32.AND.EX P0,PT,R2,UR7,PT,P0
+   0x2b82455fe6f0 <vec_add+496>:	@!P0 BRA 0x2b82455fe680
+   0x2b82455fe700 <vec_add+512>:	ISETP.NE.AND P0,PT,R15,RZ,PT
+   0x2b82455fe710 <vec_add+528>:	@P0 EXIT
+   0x2b82455fe720 <vec_add+544>:	CS2R R4,SR_GLOBALTIMERLO
+   0x2b82455fe730 <vec_add+560>:	S2R R7,SR_VIRTUALSMID
+   0x2b82455fe740 <vec_add+576>:	LDC.64 R2,c[0x0][0x398]
+   0x2b82455fe750 <vec_add+592>:	IMAD.WIDE.U32 R2,R13,0x18,R2
+   0x2b82455fe760 <vec_add+608>:	STG.E.64 desc[UR4][R2.64],R8
+   0x2b82455fe770 <vec_add+624>:	STG.E.64 desc[UR4][R2.64+0x8],R4
+   0x2b82455fe780 <vec_add+640>:	STG.E desc[UR4][R2.64+0x10],R7
+   0x2b82455fe790 <vec_add+656>:	EXIT
+   0x2b82455fe7a0 <vec_add+672>:	BRA 0x2b82455fe7a0
+   0x2b82455fe7b0 <vec_add+688>:	NOP
+   0x2b82455fe7c0 <vec_add+704>:	NOP
+   0x2b82455fe7d0 <vec_add+720>:	NOP
+   0x2b82455fe7e0 <vec_add+736>:	NOP
+   0x2b82455fe7f0 <vec_add+752>:	NOP
+   0x2b82455fe800 <vec_add+768>:	NOP
+   0x2b82455fe810 <vec_add+784>:	NOP
+   0x2b82455fe820 <vec_add+800>:	NOP
+   0x2b82455fe830 <vec_add+816>:	NOP
+   0x2b82455fe840 <vec_add+832>:	NOP
+   0x2b82455fe850 <vec_add+848>:	NOP
+   0x2b82455fe860 <vec_add+864>:	NOP
+   0x2b82455fe870 <vec_add+880>:	NOP
+   0x2b82455fe880:	Cannot disassemble instruction at pc 0x2b82455fe880
+   0x2b82455fe890:	
+   0x2b82455fe891:	
+   0x2b82455fe892:	
+   0x2b82455fe893:	
+   0x2b82455fe894:	
+   0x2b82455fe895:	
+   0x2b82455fe896:	
+   0x2b82455fe897:	
+   0x2b82455fe898:	
+   0x2b82455fe899:	
+   0x2b82455fe89a:	
+   0x2b82455fe89b:	
+   0x2b82455fe89c:	
+   0x2b82455fe89d:	
+   0x2b82455fe89e:	
+   0x2b82455fe89f:	
+   0x2b82455fe8a0:	
+   0x2b82455fe8a1:	
+   0x2b82455fe8a2:	
+   0x2b82455fe8a3:	
+   0x2b82455fe8a4:	
+   0x2b82455fe8a5:	
+   0x2b82455fe8a6:	
+   0x2b82455fe8a7:	
+   0x2b82455fe8a8:	
+   0x2b82455fe8a9:	
+   0x2b82455fe8aa:	
+   0x2b82455fe8ab:	
+   0x2b82455fe8ac:	
+   0x2b82455fe8ad:	
+   0x2b82455fe8ae:	
+   0x2b82455fe8af:	
+   0x2b82455fe8b0:	
+   0x2b82455fe8b1:	
+   0x2b82455fe8b2:	
+   0x2b82455fe8b3:	
+   0x2b82455fe8b4:	
+   0x2b82455fe8b5:	
+   0x2b82455fe8b6:	
+   0x2b82455fe8b7:	
+   0x2b82455fe8b8:	
+   0x2b82455fe8b9:	
+   0x2b82455fe8ba:	
+   0x2b82455fe8bb:	
+   0x2b82455fe8bc:	
+   0x2b82455fe8bd:	
+   0x2b82455fe8be:	
+   0x2b82455fe8bf:	
+   0x2b82455fe8c0:	
+   0x2b82455fe8c1:	
+   0x2b82455fe8c2:	
+   0x2b82455fe8c3:	
+   0x2b82455fe8c4:	
+   0x2b82455fe8c5:	
+   0x2b82455fe8c6:	
+   0x2b82455fe8c7:	
+   0x2b82455fe8c8:	
+   0x2b82455fe8c9:	
+   0x2b82455fe8ca:	
+   0x2b82455fe8cb:	
+   0x2b82455fe8cc:	
+   0x2b82455fe8cd:	
+   0x2b82455fe8ce:	
+   0x2b82455fe8cf:	
+   0x2b82455fe8d0:	
+   0x2b82455fe8d1:	
+   0x2b82455fe8d2:	
+   0x2b82455fe8d3:	
+   0x2b82455fe8d4:	
+   0x2b82455fe8d5:	
+   0x2b82455fe8d6:	
+   0x2b82455fe8d7:	
+   0x2b82455fe8d8:	
+   0x2b82455fe8d9:	
+   0x2b82455fe8da:	
+   0x2b82455fe8db:	
+   0x2b82455fe8dc:	
+   0x2b82455fe8dd:	
+   0x2b82455fe8de:	
+   0x2b82455fe8df:	
+   0x2b82455fe8e0:	
+   0x2b82455fe8e1:	
+   0x2b82455fe8e2:	
+   0x2b82455fe8e3:	
+   0x2b82455fe8e4:	
+   0x2b82455fe8e5:	
+   0x2b82455fe8e6:	
+   0x2b82455fe8e7:	
+   0x2b82455fe8e8:	
+   0x2b82455fe8e9:	
+   0x2b82455fe8ea:	
+   0x2b82455fe8eb:	
+   0x2b82455fe8ec:	
+   0x2b82455fe8ed:	
+   0x2b82455fe8ee:	
+   0x2b82455fe8ef:	
+   0x2b82455fe8f0:	
+   0x2b82455fe8f1:	
+   0x2b82455fe8f2:	
+   0x2b82455fe8f3:	
+   0x2b82455fe8f4:	
+   0x2b82455fe8f5:	
+   0x2b82455fe8f6:	
+[SASS-CHILD] launched F_vecadd_merc0x80 (vec_add)
+[Thread 0x2b8034f7b000 (LWP 227) exited]
+[Thread 0x2b802ffdd000 (LWP 226) exited]
+[Thread 0x2b8246400000 (LWP 237) exited]
+[Thread 0x2b802fdd9000 (LWP 222) exited]
+[Thread 0x2b8036761000 (LWP 236) exited]
+[New process 222]
+[Inferior 1 (process 222) exited normally]

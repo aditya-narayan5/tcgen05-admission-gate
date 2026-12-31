@@ -1,0 +1,113 @@
+# out dir: $OUT_DIR
+[DIE] anchorA smid=0 slot=1  anchorB smid=4 slot=0  ->  die0 70 SMs, die1 78 SMs, ambiguous 0
+# die ok=1
+[SDEPTH] EARLY_32  C=16 bps=18 s=1 W=50 rep=0 span=   101.4 us  ctas/SM max=18 min=18  die0=18.00 die1=18.00  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=18 s=1 W=50 rep=1 span=   101.3 us  ctas/SM max=18 min=18  die0=18.00 die1=18.00  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=18 s=1 W=50 rep=2 span=   101.4 us  ctas/SM max=18 min=18  die0=18.00 die1=18.00  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=18 s=1 W=20 rep=0 span=    41.4 us  ctas/SM max=18 min=18  die0=18.00 die1=18.00  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=18 s=1 W=20 rep=1 span=    41.4 us  ctas/SM max=18 min=18  die0=18.00 die1=18.00  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=18 s=1 W=20 rep=2 span=    41.3 us  ctas/SM max=18 min=18  die0=18.00 die1=18.00  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=19 s=2 W=50 rep=0 span=   102.2 us  ctas/SM max=20 min=18  die0=19.03 die1=18.97  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=19 s=2 W=50 rep=1 span=   102.1 us  ctas/SM max=20 min=18  die0=19.01 die1=18.99  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=19 s=2 W=50 rep=2 span=   102.2 us  ctas/SM max=19 min=19  die0=19.00 die1=19.00  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=19 s=2 W=20 rep=0 span=    42.1 us  ctas/SM max=20 min=18  die0=19.04 die1=18.96  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=19 s=2 W=20 rep=1 span=    42.1 us  ctas/SM max=19 min=19  die0=19.00 die1=19.00  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=19 s=2 W=20 rep=2 span=    42.1 us  ctas/SM max=20 min=18  die0=19.03 die1=18.97  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=20 s=3 W=50 rep=0 span=   102.8 us  ctas/SM max=21 min=19  die0=20.39 die1=19.65  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=20 s=3 W=50 rep=1 span=   102.8 us  ctas/SM max=21 min=19  die0=21.00 die1=19.10  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=20 s=3 W=50 rep=2 span=   102.8 us  ctas/SM max=21 min=19  die0=20.81 die1=19.27  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=20 s=3 W=20 rep=0 span=    42.8 us  ctas/SM max=21 min=19  die0=20.86 die1=19.23  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=20 s=3 W=20 rep=1 span=    42.8 us  ctas/SM max=21 min=19  die0=21.00 die1=19.10  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=20 s=3 W=20 rep=2 span=    42.8 us  ctas/SM max=21 min=19  die0=20.96 die1=19.14  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=35 s=2 W=50 rep=0 span=   152.4 us  ctas/SM max=36 min=34  die0=35.01 die1=34.99  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=35 s=2 W=50 rep=1 span=   152.4 us  ctas/SM max=35 min=35  die0=35.00 die1=35.00  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=35 s=2 W=50 rep=2 span=   152.4 us  ctas/SM max=36 min=34  die0=35.01 die1=34.99  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=35 s=2 W=20 rep=0 span=    62.4 us  ctas/SM max=36 min=34  die0=35.11 die1=34.90  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=35 s=2 W=20 rep=1 span=    62.5 us  ctas/SM max=35 min=35  die0=35.00 die1=35.00  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=35 s=2 W=20 rep=2 span=    62.4 us  ctas/SM max=36 min=34  die0=35.07 die1=34.94  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=36 s=3 W=50 rep=0 span=   153.1 us  ctas/SM max=37 min=35  die0=36.99 die1=35.12  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=36 s=3 W=50 rep=1 span=   153.1 us  ctas/SM max=37 min=35  die0=36.97 die1=35.13  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=36 s=3 W=50 rep=2 span=   153.1 us  ctas/SM max=37 min=35  die0=36.99 die1=35.12  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=36 s=3 W=20 rep=0 span=    63.1 us  ctas/SM max=37 min=35  die0=36.73 die1=35.35  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=36 s=3 W=20 rep=1 span=    63.2 us  ctas/SM max=37 min=35  die0=36.90 die1=35.19  live=17 bad=0
+[SDEPTH] EARLY_32  C=16 bps=36 s=3 W=20 rep=2 span=    63.0 us  ctas/SM max=37 min=35  die0=36.97 die1=35.13  live=17 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=10 s=1 W=50 rep=0 span=   101.3 us  ctas/SM max=10 min=10  die0=10.00 die1=10.00  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=10 s=1 W=50 rep=1 span=   101.3 us  ctas/SM max=10 min=10  die0=10.00 die1=10.00  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=10 s=1 W=50 rep=2 span=   101.3 us  ctas/SM max=10 min=10  die0=10.00 die1=10.00  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=10 s=1 W=20 rep=0 span=    41.3 us  ctas/SM max=10 min=10  die0=10.00 die1=10.00  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=10 s=1 W=20 rep=1 span=    41.3 us  ctas/SM max=10 min=10  die0=10.00 die1=10.00  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=10 s=1 W=20 rep=2 span=    41.3 us  ctas/SM max=10 min=10  die0=10.00 die1=10.00  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=11 s=2 W=50 rep=0 span=   102.0 us  ctas/SM max=12 min=10  die0=11.01 die1=10.99  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=11 s=2 W=50 rep=1 span=   102.1 us  ctas/SM max=11 min=11  die0=11.00 die1=11.00  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=11 s=2 W=50 rep=2 span=   102.1 us  ctas/SM max=12 min=10  die0=11.03 die1=10.97  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=11 s=2 W=20 rep=0 span=    42.1 us  ctas/SM max=11 min=11  die0=11.00 die1=11.00  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=11 s=2 W=20 rep=1 span=    42.0 us  ctas/SM max=11 min=11  die0=11.00 die1=11.00  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=11 s=2 W=20 rep=2 span=    42.0 us  ctas/SM max=12 min=10  die0=11.03 die1=10.97  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=12 s=3 W=50 rep=0 span=   102.7 us  ctas/SM max=13 min=11  die0=12.96 die1=11.14  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=12 s=3 W=50 rep=1 span=   102.8 us  ctas/SM max=13 min=11  die0=12.97 die1=11.13  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=12 s=3 W=50 rep=2 span=   102.8 us  ctas/SM max=13 min=11  die0=13.00 die1=11.10  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=12 s=3 W=20 rep=0 span=    42.7 us  ctas/SM max=13 min=11  die0=13.00 die1=11.10  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=12 s=3 W=20 rep=1 span=    42.7 us  ctas/SM max=13 min=11  die0=12.99 die1=11.12  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=12 s=3 W=20 rep=2 span=    42.7 us  ctas/SM max=13 min=11  die0=13.00 die1=11.10  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=19 s=2 W=50 rep=0 span=   152.3 us  ctas/SM max=20 min=18  die0=19.01 die1=18.99  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=19 s=2 W=50 rep=1 span=   152.4 us  ctas/SM max=20 min=18  die0=19.01 die1=18.99  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=19 s=2 W=50 rep=2 span=   152.4 us  ctas/SM max=20 min=18  die0=19.01 die1=18.99  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=19 s=2 W=20 rep=0 span=    62.3 us  ctas/SM max=20 min=18  die0=19.01 die1=18.99  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=19 s=2 W=20 rep=1 span=    62.3 us  ctas/SM max=19 min=19  die0=19.00 die1=19.00  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=19 s=2 W=20 rep=2 span=    62.4 us  ctas/SM max=20 min=18  die0=19.03 die1=18.97  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=27 s=2 W=50 rep=0 span=   202.7 us  ctas/SM max=28 min=26  die0=27.03 die1=26.97  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=27 s=2 W=50 rep=1 span=   202.7 us  ctas/SM max=28 min=26  die0=27.03 die1=26.97  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=27 s=2 W=50 rep=2 span=   202.7 us  ctas/SM max=28 min=26  die0=27.01 die1=26.99  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=27 s=2 W=20 rep=0 span=    82.6 us  ctas/SM max=27 min=27  die0=27.00 die1=27.00  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=27 s=2 W=20 rep=1 span=    82.5 us  ctas/SM max=28 min=26  die0=27.09 die1=26.92  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=27 s=2 W=20 rep=2 span=    82.6 us  ctas/SM max=28 min=26  die0=27.29 die1=26.74  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=28 s=3 W=50 rep=0 span=   203.4 us  ctas/SM max=29 min=27  die0=29.00 die1=27.10  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=28 s=3 W=50 rep=1 span=   203.3 us  ctas/SM max=29 min=27  die0=29.00 die1=27.10  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=28 s=3 W=50 rep=2 span=   203.4 us  ctas/SM max=29 min=27  die0=29.00 die1=27.10  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=28 s=3 W=20 rep=0 span=    83.2 us  ctas/SM max=29 min=27  die0=29.00 die1=27.10  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=28 s=3 W=20 rep=1 span=    83.2 us  ctas/SM max=29 min=27  die0=28.99 die1=27.12  live= 9 bad=0
+[SDEPTH] EARLY_64  C= 8 bps=28 s=3 W=20 rep=2 span=    83.3 us  ctas/SM max=29 min=27  die0=29.00 die1=27.10  live= 9 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 6 s=1 W=50 rep=0 span=   101.3 us  ctas/SM max= 6 min= 6  die0=6.00 die1=6.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 6 s=1 W=50 rep=1 span=   101.4 us  ctas/SM max= 6 min= 6  die0=6.00 die1=6.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 6 s=1 W=50 rep=2 span=   101.3 us  ctas/SM max= 6 min= 6  die0=6.00 die1=6.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 6 s=1 W=20 rep=0 span=    41.3 us  ctas/SM max= 6 min= 6  die0=6.00 die1=6.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 6 s=1 W=20 rep=1 span=    41.3 us  ctas/SM max= 6 min= 6  die0=6.00 die1=6.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 6 s=1 W=20 rep=2 span=    41.3 us  ctas/SM max= 6 min= 6  die0=6.00 die1=6.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 7 s=2 W=50 rep=0 span=   102.0 us  ctas/SM max= 7 min= 7  die0=7.00 die1=7.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 7 s=2 W=50 rep=1 span=   102.1 us  ctas/SM max= 8 min= 6  die0=7.04 die1=6.96  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 7 s=2 W=50 rep=2 span=   102.1 us  ctas/SM max= 8 min= 6  die0=7.03 die1=6.97  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 7 s=2 W=20 rep=0 span=    42.0 us  ctas/SM max= 7 min= 7  die0=7.00 die1=7.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 7 s=2 W=20 rep=1 span=    42.0 us  ctas/SM max= 7 min= 7  die0=7.00 die1=7.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 7 s=2 W=20 rep=2 span=    42.1 us  ctas/SM max= 8 min= 6  die0=7.03 die1=6.97  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 8 s=3 W=50 rep=0 span=   150.9 us  ctas/SM max= 9 min= 7  die0=8.83 die1=7.26  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 8 s=3 W=50 rep=1 span=   150.8 us  ctas/SM max= 9 min= 7  die0=9.00 die1=7.10  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 8 s=3 W=50 rep=2 span=   150.8 us  ctas/SM max= 9 min= 7  die0=8.91 die1=7.18  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 8 s=3 W=20 rep=0 span=    60.8 us  ctas/SM max= 9 min= 7  die0=8.89 die1=7.21  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 8 s=3 W=20 rep=1 span=    60.8 us  ctas/SM max= 9 min= 7  die0=8.91 die1=7.18  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps= 8 s=3 W=20 rep=2 span=    60.7 us  ctas/SM max= 9 min= 7  die0=9.00 die1=7.10  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=11 s=2 W=50 rep=0 span=   152.4 us  ctas/SM max=11 min=11  die0=11.00 die1=11.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=11 s=2 W=50 rep=1 span=   152.4 us  ctas/SM max=11 min=11  die0=11.00 die1=11.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=11 s=2 W=50 rep=2 span=   152.3 us  ctas/SM max=12 min=10  die0=11.03 die1=10.97  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=11 s=2 W=20 rep=0 span=    62.3 us  ctas/SM max=12 min=10  die0=11.03 die1=10.97  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=11 s=2 W=20 rep=1 span=    62.3 us  ctas/SM max=12 min=10  die0=11.01 die1=10.99  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=11 s=2 W=20 rep=2 span=    62.4 us  ctas/SM max=12 min=10  die0=11.09 die1=10.92  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=30 s=1 W=50 rep=0 span=   403.2 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=30 s=1 W=50 rep=1 span=   403.2 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=30 s=1 W=50 rep=2 span=   403.2 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=30 s=1 W=20 rep=0 span=   162.8 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=30 s=1 W=20 rep=1 span=   162.7 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=30 s=1 W=20 rep=2 span=   162.8 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=31 s=2 W=50 rep=0 span=   404.0 us  ctas/SM max=32 min=30  die0=31.04 die1=30.96  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=31 s=2 W=50 rep=1 span=   403.9 us  ctas/SM max=32 min=30  die0=31.01 die1=30.99  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=31 s=2 W=50 rep=2 span=   403.9 us  ctas/SM max=32 min=30  die0=31.04 die1=30.96  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=31 s=2 W=20 rep=0 span=   163.6 us  ctas/SM max=32 min=30  die0=31.07 die1=30.94  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=31 s=2 W=20 rep=1 span=   163.5 us  ctas/SM max=32 min=30  die0=31.20 die1=30.82  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=31 s=2 W=20 rep=2 span=   163.5 us  ctas/SM max=32 min=30  die0=31.11 die1=30.90  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=32 s=3 W=50 rep=0 span=   452.7 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=32 s=3 W=50 rep=1 span=   452.7 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=32 s=3 W=50 rep=2 span=   452.7 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=32 s=3 W=20 rep=0 span=   182.2 us  ctas/SM max=33 min=31  die0=32.99 die1=31.12  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=32 s=3 W=20 rep=1 span=   182.1 us  ctas/SM max=33 min=31  die0=32.96 die1=31.14  live= 5 bad=0
+[SDEPTH] EARLY_128 C= 4 bps=32 s=3 W=20 rep=2 span=   182.1 us  ctas/SM max=33 min=31  die0=32.67 die1=31.40  live= 5 bad=0
+# die_sdepth rc=0
+# DONE

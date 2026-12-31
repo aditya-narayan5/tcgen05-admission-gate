@@ -1,0 +1,44 @@
+# device: NVIDIA B200 (sm_100), 148 SMs
+# run dir: <run-dir>
+# probe: grid=768 (5.19 CTAs/SM over 148 SMs), hold=1000 us, reps=3 -> <run-dir>
+# wrote <run-dir>
+# X0_PLAIN_PLAIN: positive control: do two kernels co-reside on an SM at all?
+[X0_PLAIN_PLAIN] rep=0  A: sms=148/148 multi=0  order=ok cover=ok
+    B NO_TCGEN05_PLAIN   n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7822.4 us
+[X0_PLAIN_PLAIN] rep=1  A: sms=148/148 multi=0  order=ok cover=ok
+    B NO_TCGEN05_PLAIN   n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7849.1 us
+[X0_PLAIN_PLAIN] rep=2  A: sms=148/148 multi=0  order=ok cover=ok
+    B NO_TCGEN05_PLAIN   n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7354.5 us
+# X1_CHARGED_PLAIN: does a permit holder block an uncharged kernel?
+[X1_CHARGED_PLAIN] rep=0  A: sms=148/148 multi=0  order=ok cover=ok
+    B NO_TCGEN05_PLAIN   n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7262.1 us
+[X1_CHARGED_PLAIN] rep=1  A: sms=148/148 multi=0  order=ok cover=ok
+    B NO_TCGEN05_PLAIN   n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7841.7 us
+[X1_CHARGED_PLAIN] rep=2  A: sms=148/148 multi=0  order=ok cover=ok
+    B NO_TCGEN05_PLAIN   n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7352.0 us
+# X2_CHARGED_CHARGED: is the gate SM-wide across different charged kernels?
+[X2_CHARGED_CHARGED] rep=0  A: sms=148/148 multi=0  order=ok cover=ok
+    B DORMANT_N64        n=  148  coresident_with_A=    0 (  0.0%)  sms_overlap=  0/148  median(t_pre - A_end)=     +1.0 us
+[X2_CHARGED_CHARGED] rep=1  A: sms=148/148 multi=0  order=ok cover=ok
+    B DORMANT_N64        n=  148  coresident_with_A=    0 (  0.0%)  sms_overlap=  0/148  median(t_pre - A_end)=     +1.0 us
+[X2_CHARGED_CHARGED] rep=2  A: sms=148/148 multi=0  order=ok cover=ok
+    B DORMANT_N64        n=  148  coresident_with_A=    0 (  0.0%)  sms_overlap=  0/148  median(t_pre - A_end)=     +1.0 us
+# X3_OVERCREDIT: does an uncharged relinquish (VRC init 0) credit the SM pool?
+[X3_OVERCREDIT] rep=0  A: sms=148/148 multi=0  order=ok cover=ok
+    B RELINQUISH_ONLY    n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7491.0 us
+    C DORMANT_N64        n=  148  coresident_with_A=    0 (  0.0%)  sms_overlap=  0/148  median(t_pre - A_end)=     +1.0 us
+[X3_OVERCREDIT] rep=1  A: sms=148/148 multi=0  order=ok cover=ok
+    B RELINQUISH_ONLY    n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7840.6 us
+    C DORMANT_N64        n=  148  coresident_with_A=    0 (  0.0%)  sms_overlap=  0/148  median(t_pre - A_end)=     +1.0 us
+[X3_OVERCREDIT] rep=2  A: sms=148/148 multi=0  order=ok cover=ok
+    B RELINQUISH_ONLY    n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7929.3 us
+    C DORMANT_N64        n=  148  coresident_with_A=    0 (  0.0%)  sms_overlap=  0/148  median(t_pre - A_end)=     +1.0 us
+# X4_RELEASED_CHARGED: does a relinquished permit admit a different charged kernel?
+[X4_RELEASED_CHARGED] rep=0  A: sms=148/148 multi=0  order=ok cover=ok
+    B DORMANT_N64        n=  148  coresident_with_A=  148 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7854.8 us
+[X4_RELEASED_CHARGED] rep=1  A: sms=148/148 multi=0  order=ok cover=ok
+    B DORMANT_N64        n=  148  coresident_with_A=  148 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7825.0 us
+[X4_RELEASED_CHARGED] rep=2  A: sms=148/148 multi=0  order=ok cover=ok
+    B DORMANT_N64        n=  148  coresident_with_A=  148 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7832.2 us
+# post-check DORMANT alone: max_live_per_sm=1 overlap_pairs=0  ok (still gated)
+# wrote <run-dir>

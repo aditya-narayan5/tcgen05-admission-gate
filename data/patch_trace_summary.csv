@@ -1,0 +1,13 @@
+id,kernel,old_vrc,new_vrc,status,occ_api,max_live_per_sm,overlap_pairs,span_us
+P0_orig_plain,k_plain,0x00,0x00,OK,32,10,6660,1000.512
+P0_orig_plain,k_plain,0x00,0x00,OK,32,10,6660,1000.544
+P0_orig_plain,k_plain,0x00,0x00,OK,32,10,6660,1000.384
+P0_orig_dormant,k_dormant,0x80,0x80,OK,1,1,0,10009.216
+P0_orig_dormant,k_dormant,0x80,0x80,OK,1,1,0,10008.800
+P0_orig_dormant,k_dormant,0x80,0x80,OK,1,1,0,10008.864
+P1b_plain_merc0x80,k_plain,0x00,0x80,OK,1,1,0,10004.736
+P1b_plain_merc0x80,k_plain,0x00,0x80,OK,1,1,0,10004.928
+P1b_plain_merc0x80,k_plain,0x00,0x80,OK,1,1,0,10004.960
+P2_dormant_0x00,k_dormant,0x80,0x00,OK,32,10,6660,1000.384
+P2_dormant_0x00,k_dormant,0x80,0x00,OK,32,10,6660,1000.640
+P2_dormant_0x00,k_dormant,0x80,0x00,OK,32,10,6660,1000.448

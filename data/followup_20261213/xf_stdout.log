@@ -1,0 +1,119 @@
+# device: NVIDIA B200 (sm_100), 148 SMs
+# run dir: $OUT_DIR
+# probe: grid=768 (5.19 CTAs/SM over 148 SMs), hold=1000 us, reps=3 -> $OUT_DIR/probe_grid768W1000
+[A] EARLY_RELINQUISH     ncols= 32 rep=0  occ_limit= 1  overlap_pairs=   1662  max_live_per_sm= 6  span=1003.4 us
+[A] EARLY_RELINQUISH     ncols= 32 rep=1  occ_limit= 1  overlap_pairs=   1662  max_live_per_sm= 6  span=1003.6 us
+[A] EARLY_RELINQUISH     ncols= 32 rep=2  occ_limit= 1  overlap_pairs=   1662  max_live_per_sm= 6  span=1003.5 us
+[A] LATE_RELINQUISH      ncols= 32 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.3 us
+[A] LATE_RELINQUISH      ncols= 32 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.5 us
+[A] LATE_RELINQUISH      ncols= 32 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.5 us
+[A] EARLY_RELINQUISH     ncols=128 rep=0  occ_limit= 1  overlap_pairs=   1570  max_live_per_sm= 5  span=2001.7 us
+[A] EARLY_RELINQUISH     ncols=128 rep=1  occ_limit= 1  overlap_pairs=   1589  max_live_per_sm= 5  span=2001.5 us
+[A] EARLY_RELINQUISH     ncols=128 rep=2  occ_limit= 1  overlap_pairs=   1589  max_live_per_sm= 5  span=2001.4 us
+[A] LATE_RELINQUISH      ncols=128 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.4 us
+[A] LATE_RELINQUISH      ncols=128 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.4 us
+[A] LATE_RELINQUISH      ncols=128 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.4 us
+[B] NO_TCGEN05_PLAIN     ncols=  0 rep=0  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  span=1000.2 us
+[B] NO_TCGEN05_PLAIN     ncols=  0 rep=1  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  span=1000.3 us
+[B] NO_TCGEN05_PLAIN     ncols=  0 rep=2  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  span=1000.1 us
+[B] NO_TCGEN05_DORMANT   ncols=  0 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.1 us
+[B] NO_TCGEN05_DORMANT   ncols=  0 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.3 us
+[B] NO_TCGEN05_DORMANT   ncols=  0 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.3 us
+[B] PERMIT_ONLY          ncols= 32 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.6 us
+[B] PERMIT_ONLY          ncols= 32 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.4 us
+[B] PERMIT_ONLY          ncols= 32 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.5 us
+[B] RELINQUISH_ONLY      ncols=  0 rep=0  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  span=1000.2 us
+[B] RELINQUISH_ONLY      ncols=  0 rep=1  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  span=1000.4 us
+[B] RELINQUISH_ONLY      ncols=  0 rep=2  occ_limit=32  overlap_pairs=   1620  max_live_per_sm= 6  span=1000.3 us
+[C] SPLIT_SLEEP          ncols= 32 rep=0  occ_limit= 1  overlap_pairs=    620  max_live_per_sm= 2  span=7005.8 us
+[C] SPLIT_SLEEP          ncols= 32 rep=1  occ_limit= 1  overlap_pairs=    620  max_live_per_sm= 2  span=7005.7 us
+[C] SPLIT_SLEEP          ncols= 32 rep=2  occ_limit= 1  overlap_pairs=    620  max_live_per_sm= 2  span=7005.7 us
+[E] DORMANT_RELINQUISH   ncols=  0 rep=0  occ_limit= 1  overlap_pairs=   1734  max_live_per_sm= 7  span=1002.5 us
+[E] DORMANT_RELINQUISH   ncols=  0 rep=1  occ_limit= 1  overlap_pairs=   1734  max_live_per_sm= 7  span=1002.6 us
+[E] DORMANT_RELINQUISH   ncols=  0 rep=2  occ_limit= 1  overlap_pairs=   1734  max_live_per_sm= 7  span=1002.5 us
+[F] DORMANT_N32          ncols= 32 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.2 us
+[F] DORMANT_N32          ncols= 32 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.2 us
+[F] DORMANT_N32          ncols= 32 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.0 us
+[F] DORMANT_N64          ncols= 64 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6004.9 us
+[F] DORMANT_N64          ncols= 64 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.0 us
+[F] DORMANT_N64          ncols= 64 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.0 us
+[F] DORMANT_N128         ncols=128 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.0 us
+[F] DORMANT_N128         ncols=128 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.1 us
+[F] DORMANT_N128         ncols=128 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.3 us
+[F] DORMANT_N256         ncols=256 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.1 us
+[F] DORMANT_N256         ncols=256 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.2 us
+[F] DORMANT_N256         ncols=256 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.2 us
+[F] DORMANT_N512         ncols=512 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6004.9 us
+[F] DORMANT_N512         ncols=512 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.2 us
+[F] DORMANT_N512         ncols=512 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6004.8 us
+[F] DORMANT_REL_N32      ncols= 32 rep=0  occ_limit= 1  overlap_pairs=   1734  max_live_per_sm= 7  span=1002.6 us
+[F] DORMANT_REL_N32      ncols= 32 rep=1  occ_limit= 1  overlap_pairs=   1734  max_live_per_sm= 7  span=1002.5 us
+[F] DORMANT_REL_N32      ncols= 32 rep=2  occ_limit= 1  overlap_pairs=   1734  max_live_per_sm= 7  span=1002.5 us
+[F] DORMANT_REL_N512     ncols=512 rep=0  occ_limit= 1  overlap_pairs=   1734  max_live_per_sm= 7  span=1002.6 us
+[F] DORMANT_REL_N512     ncols=512 rep=1  occ_limit= 1  overlap_pairs=   1734  max_live_per_sm= 7  span=1002.7 us
+[F] DORMANT_REL_N512     ncols=512 rep=2  occ_limit= 1  overlap_pairs=   1734  max_live_per_sm= 7  span=1002.6 us
+[F] EARLY_RELINQUISH     ncols= 64 rep=0  occ_limit= 1  overlap_pairs=   1662  max_live_per_sm= 6  span=1003.5 us
+[F] EARLY_RELINQUISH     ncols= 64 rep=1  occ_limit= 1  overlap_pairs=   1662  max_live_per_sm= 6  span=1003.2 us
+[F] EARLY_RELINQUISH     ncols= 64 rep=2  occ_limit= 1  overlap_pairs=   1662  max_live_per_sm= 6  span=1003.2 us
+[F] EARLY_RELINQUISH     ncols=256 rep=0  occ_limit= 1  overlap_pairs=   1040  max_live_per_sm= 3  span=3001.8 us
+[F] EARLY_RELINQUISH     ncols=256 rep=1  occ_limit= 1  overlap_pairs=   1023  max_live_per_sm= 3  span=3001.8 us
+[F] EARLY_RELINQUISH     ncols=256 rep=2  occ_limit= 1  overlap_pairs=   1042  max_live_per_sm= 3  span=3001.9 us
+[F] EARLY_RELINQUISH     ncols=512 rep=0  occ_limit= 1  overlap_pairs=    620  max_live_per_sm= 2  span=6002.5 us
+[F] EARLY_RELINQUISH     ncols=512 rep=1  occ_limit= 1  overlap_pairs=    620  max_live_per_sm= 2  span=6002.9 us
+[F] EARLY_RELINQUISH     ncols=512 rep=2  occ_limit= 1  overlap_pairs=    620  max_live_per_sm= 2  span=6002.8 us
+[F] LATE_RELINQUISH      ncols=512 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.3 us
+[F] LATE_RELINQUISH      ncols=512 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.2 us
+[F] LATE_RELINQUISH      ncols=512 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.1 us
+[F] SMEM_PLAIN           ncols=  0 rep=0  occ_limit= 5  overlap_pairs=   1491  max_live_per_sm= 5  span=2000.9 us
+[F] SMEM_PLAIN           ncols=  0 rep=1  occ_limit= 5  overlap_pairs=   1490  max_live_per_sm= 5  span=2000.8 us
+[F] SMEM_PLAIN           ncols=  0 rep=2  occ_limit= 5  overlap_pairs=   1491  max_live_per_sm= 5  span=2001.0 us
+[F] SMEM_DORMANT         ncols= 32 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.1 us
+[F] SMEM_DORMANT         ncols= 32 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.3 us
+[F] SMEM_DORMANT         ncols= 32 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=6005.3 us
+[F] SMEM_DORMANT_REL     ncols= 32 rep=0  occ_limit= 1  overlap_pairs=   1576  max_live_per_sm= 5  span=2001.1 us
+[F] SMEM_DORMANT_REL     ncols= 32 rep=1  occ_limit= 1  overlap_pairs=   1536  max_live_per_sm= 5  span=2001.4 us
+[F] SMEM_DORMANT_REL     ncols= 32 rep=2  occ_limit= 1  overlap_pairs=   1592  max_live_per_sm= 5  span=2001.1 us
+# wrote $OUT_DIR/probe_grid768W1000
+# X0_PLAIN_PLAIN: positive control: do two kernels co-reside on an SM at all?
+[X0_PLAIN_PLAIN] rep=0  A: sms=148/148 multi=0  order=ok cover=ok
+    B NO_TCGEN05_PLAIN   n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -6944.3 us
+[X0_PLAIN_PLAIN] rep=1  A: sms=148/148 multi=0  order=ok cover=ok
+    B NO_TCGEN05_PLAIN   n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7867.4 us
+[X0_PLAIN_PLAIN] rep=2  A: sms=148/148 multi=0  order=ok cover=ok
+    B NO_TCGEN05_PLAIN   n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7795.5 us
+# X1_CHARGED_PLAIN: does a permit holder block an uncharged kernel?
+[X1_CHARGED_PLAIN] rep=0  A: sms=148/148 multi=0  order=ok cover=ok
+    B NO_TCGEN05_PLAIN   n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7887.1 us
+[X1_CHARGED_PLAIN] rep=1  A: sms=148/148 multi=0  order=ok cover=ok
+    B NO_TCGEN05_PLAIN   n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7858.7 us
+[X1_CHARGED_PLAIN] rep=2  A: sms=148/148 multi=0  order=ok cover=ok
+    B NO_TCGEN05_PLAIN   n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7860.7 us
+# X2_CHARGED_CHARGED: is the gate SM-wide across different charged kernels?
+[X2_CHARGED_CHARGED] rep=0  A: sms=148/148 multi=0  order=ok cover=ok
+    B DORMANT_N64        n=  148  coresident_with_A=    0 (  0.0%)  sms_overlap=  0/148  median(t_pre - A_end)=     +1.0 us
+[X2_CHARGED_CHARGED] rep=1  A: sms=148/148 multi=0  order=ok cover=ok
+    B DORMANT_N64        n=  148  coresident_with_A=    0 (  0.0%)  sms_overlap=  0/148  median(t_pre - A_end)=     +1.0 us
+[X2_CHARGED_CHARGED] rep=2  A: sms=148/148 multi=0  order=ok cover=ok
+    B DORMANT_N64        n=  148  coresident_with_A=    0 (  0.0%)  sms_overlap=  0/148  median(t_pre - A_end)=     +1.0 us
+# X3_OVERCREDIT: does an uncharged relinquish (VRC init 0) credit the SM pool?
+[X3_OVERCREDIT] rep=0  A: sms=148/148 multi=0  order=ok cover=ok
+    B RELINQUISH_ONLY    n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7443.2 us
+    C DORMANT_N64        n=  148  coresident_with_A=    0 (  0.0%)  sms_overlap=  0/148  median(t_pre - A_end)=     +1.0 us
+    X3: SMs where C co-resided with A: 0/148  mean B relinquishes on those SMs=0.00, on others=4.00
+[X3_OVERCREDIT] rep=1  A: sms=148/148 multi=0  order=ok cover=ok
+    B RELINQUISH_ONLY    n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7852.5 us
+    C DORMANT_N64        n=  148  coresident_with_A=    0 (  0.0%)  sms_overlap=  0/148  median(t_pre - A_end)=     +1.0 us
+    X3: SMs where C co-resided with A: 0/148  mean B relinquishes on those SMs=0.00, on others=4.00
+[X3_OVERCREDIT] rep=2  A: sms=148/148 multi=0  order=ok cover=ok
+    B RELINQUISH_ONLY    n=  592  coresident_with_A=  592 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7842.3 us
+    C DORMANT_N64        n=  148  coresident_with_A=    0 (  0.0%)  sms_overlap=  0/148  median(t_pre - A_end)=     +1.0 us
+    X3: SMs where C co-resided with A: 0/148  mean B relinquishes on those SMs=0.00, on others=4.00
+# X4_RELEASED_CHARGED: does a relinquished permit admit a different charged kernel?
+[X4_RELEASED_CHARGED] rep=0  A: sms=148/148 multi=0  order=ok cover=ok
+    B DORMANT_N64        n=  148  coresident_with_A=  148 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7824.1 us
+[X4_RELEASED_CHARGED] rep=1  A: sms=148/148 multi=0  order=ok cover=ok
+    B DORMANT_N64        n=  148  coresident_with_A=  148 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7851.8 us
+[X4_RELEASED_CHARGED] rep=2  A: sms=148/148 multi=0  order=ok cover=ok
+    B DORMANT_N64        n=  148  coresident_with_A=  148 (100.0%)  sms_overlap=148/148  median(t_pre - A_end)=  -7854.8 us
+# post-check DORMANT alone: max_live_per_sm=1 overlap_pairs=0  ok (still gated)
+# wrote $OUT_DIR/concurrent

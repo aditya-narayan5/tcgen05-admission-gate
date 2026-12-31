@@ -1,0 +1,105 @@
+kernel,attribute,value,ref_value,status
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_AT_ENTRY_FRAGMENTS,At Entry Fragments : AT_ENTRY_FRAGMENT_TMEM_CTA1_V2,At Entry Fragments : AT_ENTRY_FRAGMENT_TMEM_CTA1_V2,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_CBANK_PARAM_SIZE,0x14,0x14,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_COOP_GROUP_INSTR_OFFSETS,0x1b0,0x1b0,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_COOP_GROUP_MASK_REGIDS,0xffffffff,0xffffffff,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_CUDA_API_VERSION,0x83,0x83,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_EXIT_INSTR_OFFSETS,0x220 0x2e0,0x220 0x2e0,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_KPARAM_INFO,"[""Index : 0x0 Ordinal : 0x2 Offset : 0x10 Size : 0x4 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x1 Offset : 0x8 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x0 Offset : 0x0 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x5 cbank : 0x1f Parameter Space : CBANK""]","[""Index : 0x0 Ordinal : 0x2 Offset : 0x10 Size : 0x4 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x1 Offset : 0x8 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x0 Offset : 0x0 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x5 cbank : 0x1f Parameter Space : CBANK""]",same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_MAXREG_COUNT,0xff,0xff,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_MAX_THREADS,0x20 0x1 0x1,0x20 0x1 0x1,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_MERCURY_ISA_VERSION,1.1,1.1,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_PARAM_CBANK,0xb9 0x140380,0xb9 0x140380,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_RESERVED_SMEM_USED,<present:EIFMT_NVAL>,<present:EIFMT_NVAL>,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_SPARSE_MMA_MASK,0x0,0x0,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_SW_WAR,0x8,0x8,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_TCGEN05_1CTA_USED,<present:EIFMT_NVAL>,<present:EIFMT_NVAL>,same
+_Z10tmem_probeIL4Mode4ELi0EEvP3Recyi,EIATTR_VRC_CTA_INIT_COUNT,0x0,0x0,same
+_Z17tmem_isolate_callP3Recyi,EIATTR_AT_ENTRY_FRAGMENTS,,At Entry Fragments : AT_ENTRY_FRAGMENT_TMEM_CTA1_V2,removed
+_Z17tmem_isolate_callP3Recyi,EIATTR_CBANK_PARAM_SIZE,0x14,0x14,same
+_Z17tmem_isolate_callP3Recyi,EIATTR_COOP_GROUP_INSTR_OFFSETS,0x180,0x1b0,changed
+_Z17tmem_isolate_callP3Recyi,EIATTR_COOP_GROUP_MASK_REGIDS,0xffffffff,0xffffffff,same
+_Z17tmem_isolate_callP3Recyi,EIATTR_CRS_STACK_SIZE,0x0,,added
+_Z17tmem_isolate_callP3Recyi,EIATTR_CUDA_API_VERSION,0x83,0x83,same
+_Z17tmem_isolate_callP3Recyi,EIATTR_EXIT_INSTR_OFFSETS,0x1f0 0x2b0,0x220 0x2e0,changed
+_Z17tmem_isolate_callP3Recyi,EIATTR_KPARAM_INFO,"[""Index : 0x0 Ordinal : 0x2 Offset : 0x10 Size : 0x4 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x1 Offset : 0x8 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x0 Offset : 0x0 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x5 cbank : 0x1f Parameter Space : CBANK""]","[""Index : 0x0 Ordinal : 0x2 Offset : 0x10 Size : 0x4 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x1 Offset : 0x8 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x0 Offset : 0x0 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x5 cbank : 0x1f Parameter Space : CBANK""]",same
+_Z17tmem_isolate_callP3Recyi,EIATTR_MAXREG_COUNT,0xff,0xff,same
+_Z17tmem_isolate_callP3Recyi,EIATTR_MAX_THREADS,0x20 0x1 0x1,0x20 0x1 0x1,same
+_Z17tmem_isolate_callP3Recyi,EIATTR_MERCURY_ISA_VERSION,1.1,1.1,same
+_Z17tmem_isolate_callP3Recyi,EIATTR_PARAM_CBANK,0xa8 0x140380,0xb9 0x140380,changed
+_Z17tmem_isolate_callP3Recyi,EIATTR_RESERVED_SMEM_USED,,<present:EIFMT_NVAL>,removed
+_Z17tmem_isolate_callP3Recyi,EIATTR_SPARSE_MMA_MASK,0x0,0x0,same
+_Z17tmem_isolate_callP3Recyi,EIATTR_SW_WAR,0x8,0x8,same
+_Z17tmem_isolate_callP3Recyi,EIATTR_TCGEN05_1CTA_USED,,<present:EIFMT_NVAL>,removed
+_Z17tmem_isolate_callP3Recyi,EIATTR_VRC_CTA_INIT_COUNT,0x0,0x0,same
+_Z18tmem_probe_dormantP3Recyi,EIATTR_AT_ENTRY_FRAGMENTS,At Entry Fragments : AT_ENTRY_FRAGMENT_TMEM_CTA1_V2,At Entry Fragments : AT_ENTRY_FRAGMENT_TMEM_CTA1_V2,same
+_Z18tmem_probe_dormantP3Recyi,EIATTR_CBANK_PARAM_SIZE,0x14,0x14,same
+_Z18tmem_probe_dormantP3Recyi,EIATTR_COOP_GROUP_INSTR_OFFSETS,0xc0 0x2b0 0x3b0 0x5d0 0x6f0,0x1b0,changed
+_Z18tmem_probe_dormantP3Recyi,EIATTR_COOP_GROUP_MASK_REGIDS,0xffffffff 0xffffffff 0xffffffff 0xffffffff 0xffffffff,0xffffffff,changed
+_Z18tmem_probe_dormantP3Recyi,EIATTR_CRS_STACK_SIZE,0x0,,added
+_Z18tmem_probe_dormantP3Recyi,EIATTR_CUDA_API_VERSION,0x83,0x83,same
+_Z18tmem_probe_dormantP3Recyi,EIATTR_EXIT_INSTR_OFFSETS,0x760 0x810,0x220 0x2e0,changed
+_Z18tmem_probe_dormantP3Recyi,EIATTR_INT_WARP_WIDE_INSTR_OFFSETS,0x4b0 0x4d0 0x500,,added
+_Z18tmem_probe_dormantP3Recyi,EIATTR_KPARAM_INFO,"[""Index : 0x0 Ordinal : 0x2 Offset : 0x10 Size : 0x4 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x1 Offset : 0x8 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x0 Offset : 0x0 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x5 cbank : 0x1f Parameter Space : CBANK""]","[""Index : 0x0 Ordinal : 0x2 Offset : 0x10 Size : 0x4 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x1 Offset : 0x8 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x0 Offset : 0x0 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x5 cbank : 0x1f Parameter Space : CBANK""]",same
+_Z18tmem_probe_dormantP3Recyi,EIATTR_MAXREG_COUNT,0xff,0xff,same
+_Z18tmem_probe_dormantP3Recyi,EIATTR_MAX_THREADS,0x20 0x1 0x1,0x20 0x1 0x1,same
+_Z18tmem_probe_dormantP3Recyi,EIATTR_MERCURY_ISA_VERSION,1.1,1.1,same
+_Z18tmem_probe_dormantP3Recyi,EIATTR_NUM_BARRIERS,0x1,,added
+_Z18tmem_probe_dormantP3Recyi,EIATTR_PARAM_CBANK,0xc1 0x140380,0xb9 0x140380,changed
+_Z18tmem_probe_dormantP3Recyi,EIATTR_RESERVED_SMEM_USED,<present:EIFMT_NVAL>,<present:EIFMT_NVAL>,same
+_Z18tmem_probe_dormantP3Recyi,EIATTR_SPARSE_MMA_MASK,0x0,0x0,same
+_Z18tmem_probe_dormantP3Recyi,EIATTR_SW_WAR,0x8,0x8,same
+_Z18tmem_probe_dormantP3Recyi,EIATTR_TCGEN05_1CTA_USED,<present:EIFMT_NVAL>,<present:EIFMT_NVAL>,same
+_Z18tmem_probe_dormantP3Recyi,EIATTR_VRC_CTA_INIT_COUNT,0x80,0x0,changed
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_AT_ENTRY_FRAGMENTS,,At Entry Fragments : AT_ENTRY_FRAGMENT_TMEM_CTA1_V2,removed
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_CBANK_PARAM_SIZE,0x14,0x14,same
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_COOP_GROUP_INSTR_OFFSETS,0x160,0x1b0,changed
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_COOP_GROUP_MASK_REGIDS,0xffffffff,0xffffffff,same
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_CUDA_API_VERSION,0x83,0x83,same
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_EXIT_INSTR_OFFSETS,0x1d0 0x290,0x220 0x2e0,changed
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_KPARAM_INFO,"[""Index : 0x0 Ordinal : 0x2 Offset : 0x10 Size : 0x4 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x1 Offset : 0x8 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x0 Offset : 0x0 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x5 cbank : 0x1f Parameter Space : CBANK""]","[""Index : 0x0 Ordinal : 0x2 Offset : 0x10 Size : 0x4 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x1 Offset : 0x8 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x0 Offset : 0x0 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x5 cbank : 0x1f Parameter Space : CBANK""]",same
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_MAXREG_COUNT,0xff,0xff,same
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_MAX_THREADS,0x20 0x1 0x1,0x20 0x1 0x1,same
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_MERCURY_ISA_VERSION,1.1,1.1,same
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_NUM_BARRIERS,0x1,,added
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_PARAM_CBANK,0xa9 0x140380,0xb9 0x140380,changed
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_RESERVED_SMEM_USED,,<present:EIFMT_NVAL>,removed
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_SPARSE_MMA_MASK,0x0,0x0,same
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_SW_WAR,0x8,0x8,same
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_TCGEN05_1CTA_USED,,<present:EIFMT_NVAL>,removed
+_Z20tmem_isolate_barrierP3Recyi,EIATTR_VRC_CTA_INIT_COUNT,0x0,0x0,same
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_AT_ENTRY_FRAGMENTS,At Entry Fragments : AT_ENTRY_FRAGMENT_TMEM_CTA1_V2,At Entry Fragments : AT_ENTRY_FRAGMENT_TMEM_CTA1_V2,same
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_CBANK_PARAM_SIZE,0x14,0x14,same
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_COOP_GROUP_INSTR_OFFSETS,0x80 0x270 0x380,0x1b0,changed
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_COOP_GROUP_MASK_REGIDS,0xffffffff 0xffffffff 0xffffffff,0xffffffff,changed
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_CRS_STACK_SIZE,0x0,,added
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_CUDA_API_VERSION,0x83,0x83,same
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_EXIT_INSTR_OFFSETS,0x3f0 0x4b0,0x220 0x2e0,changed
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_KPARAM_INFO,"[""Index : 0x0 Ordinal : 0x2 Offset : 0x10 Size : 0x4 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x1 Offset : 0x8 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x0 Offset : 0x0 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x5 cbank : 0x1f Parameter Space : CBANK""]","[""Index : 0x0 Ordinal : 0x2 Offset : 0x10 Size : 0x4 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x1 Offset : 0x8 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x0 Offset : 0x0 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x5 cbank : 0x1f Parameter Space : CBANK""]",same
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_MAXREG_COUNT,0xff,0xff,same
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_MAX_THREADS,0x20 0x1 0x1,0x20 0x1 0x1,same
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_MERCURY_ISA_VERSION,1.1,1.1,same
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_PARAM_CBANK,0xa7 0x140380,0xb9 0x140380,changed
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_RESERVED_SMEM_USED,<present:EIFMT_NVAL>,<present:EIFMT_NVAL>,same
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_SPARSE_MMA_MASK,0x0,0x0,same
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_SW_WAR,0x8,0x8,same
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_TCGEN05_1CTA_USED,<present:EIFMT_NVAL>,<present:EIFMT_NVAL>,same
+_Z23tmem_isolate_alloc_onlyP3Recyi,EIATTR_VRC_CTA_INIT_COUNT,0x80,0x0,changed
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_AT_ENTRY_FRAGMENTS,At Entry Fragments : AT_ENTRY_FRAGMENT_TMEM_CTA1_V2,At Entry Fragments : AT_ENTRY_FRAGMENT_TMEM_CTA1_V2,same
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_CBANK_PARAM_SIZE,0x14,0x14,same
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_COOP_GROUP_INSTR_OFFSETS,0x80 0x230 0x340,0x1b0,changed
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_COOP_GROUP_MASK_REGIDS,0xffffffff 0xffffffff 0xffffffff,0xffffffff,changed
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_CRS_STACK_SIZE,0x0,,added
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_CUDA_API_VERSION,0x83,0x83,same
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_EXIT_INSTR_OFFSETS,0x3b0 0x470,0x220 0x2e0,changed
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_INT_WARP_WIDE_INSTR_OFFSETS,0x140 0x160,,added
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_KPARAM_INFO,"[""Index : 0x0 Ordinal : 0x2 Offset : 0x10 Size : 0x4 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x1 Offset : 0x8 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x0 Offset : 0x0 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x5 cbank : 0x1f Parameter Space : CBANK""]","[""Index : 0x0 Ordinal : 0x2 Offset : 0x10 Size : 0x4 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x1 Offset : 0x8 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x0 cbank : 0x1f Parameter Space : CBANK"", ""Index : 0x0 Ordinal : 0x0 Offset : 0x0 Size : 0x8 | Pointee's logAlignment : 0x0 Space : 0x5 cbank : 0x1f Parameter Space : CBANK""]",same
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_MAXREG_COUNT,0xff,0xff,same
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_MAX_THREADS,0x20 0x1 0x1,0x20 0x1 0x1,same
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_MERCURY_ISA_VERSION,1.1,1.1,same
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_PARAM_CBANK,0xa6 0x140380,0xb9 0x140380,changed
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_RESERVED_SMEM_USED,<present:EIFMT_NVAL>,<present:EIFMT_NVAL>,same
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_SPARSE_MMA_MASK,0x0,0x0,same
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_SW_WAR,0x8,0x8,same
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_TCGEN05_1CTA_USED,<present:EIFMT_NVAL>,<present:EIFMT_NVAL>,same
+_Z25tmem_isolate_dealloc_onlyP3Recyi,EIATTR_VRC_CTA_INIT_COUNT,0x80,0x0,changed

@@ -1,0 +1,77 @@
+# out dir: $OUT_DIR  mode: hold
+[DIE] anchorA smid=0 slot=1  anchorB smid=4 slot=0  ->  die0 70 SMs, die1 78 SMs, ambiguous 0
+# die ok=1
+[hold] SPIN_32    C=16 bps=19 s=2 W=  50 rep=0 span=   102.2 us  ctas/SM max=20 min=18  die0=19.01 die1=18.99  live=17 bad=0
+[hold] SPIN_32    C=16 bps=19 s=2 W=  50 rep=1 span=   102.1 us  ctas/SM max=20 min=18  die0=19.03 die1=18.97  live=17 bad=0
+[hold] SPIN_32    C=16 bps=19 s=2 W=  50 rep=2 span=   102.1 us  ctas/SM max=20 min=18  die0=19.03 die1=18.97  live=17 bad=0
+[hold] SPIN_32    C=16 bps=19 s=2 W=1000 rep=0 span=  2002.1 us  ctas/SM max=19 min=19  die0=19.00 die1=19.00  live=17 bad=0
+[hold] SPIN_32    C=16 bps=19 s=2 W=1000 rep=1 span=  2002.1 us  ctas/SM max=20 min=18  die0=19.03 die1=18.97  live=17 bad=0
+[hold] SPIN_32    C=16 bps=19 s=2 W=1000 rep=2 span=  2002.1 us  ctas/SM max=19 min=19  die0=19.00 die1=19.00  live=17 bad=0
+[hold] NSLEEP_32  C=16 bps=19 s=2 W=  50 rep=0 span=   102.9 us  ctas/SM max=20 min=18  die0=19.01 die1=18.99  live=17 bad=0
+[hold] NSLEEP_32  C=16 bps=19 s=2 W=  50 rep=1 span=   102.9 us  ctas/SM max=20 min=18  die0=19.03 die1=18.97  live=17 bad=0
+[hold] NSLEEP_32  C=16 bps=19 s=2 W=  50 rep=2 span=   102.7 us  ctas/SM max=20 min=18  die0=20.00 die1=18.10  live=17 bad=0
+[hold] NSLEEP_32  C=16 bps=19 s=2 W=1000 rep=0 span=  2002.4 us  ctas/SM max=20 min=18  die0=20.00 die1=18.10  live=17 bad=0
+[hold] NSLEEP_32  C=16 bps=19 s=2 W=1000 rep=1 span=  2002.7 us  ctas/SM max=20 min=18  die0=19.01 die1=18.99  live=17 bad=0
+[hold] NSLEEP_32  C=16 bps=19 s=2 W=1000 rep=2 span=  2002.6 us  ctas/SM max=20 min=18  die0=19.04 die1=18.96  live=17 bad=0
+[hold] SPIN_32    C=16 bps=32 s=15 W=  50 rep=0 span=   150.9 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live=17 bad=0
+[hold] SPIN_32    C=16 bps=32 s=15 W=  50 rep=1 span=   150.9 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live=17 bad=0
+[hold] SPIN_32    C=16 bps=32 s=15 W=  50 rep=2 span=   150.9 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live=17 bad=0
+[hold] SPIN_32    C=16 bps=32 s=15 W=1000 rep=0 span=  3000.9 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live=17 bad=0
+[hold] SPIN_32    C=16 bps=32 s=15 W=1000 rep=1 span=  3000.8 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live=17 bad=0
+[hold] SPIN_32    C=16 bps=32 s=15 W=1000 rep=2 span=  3000.8 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live=17 bad=0
+[hold] NSLEEP_32  C=16 bps=32 s=15 W=  50 rep=0 span=   151.9 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live=17 bad=0
+[hold] NSLEEP_32  C=16 bps=32 s=15 W=  50 rep=1 span=   151.8 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live=17 bad=0
+[hold] NSLEEP_32  C=16 bps=32 s=15 W=  50 rep=2 span=   152.1 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live=17 bad=0
+[hold] NSLEEP_32  C=16 bps=32 s=15 W=1000 rep=0 span=  3001.3 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live=17 bad=0
+[hold] NSLEEP_32  C=16 bps=32 s=15 W=1000 rep=1 span=  3001.5 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live=17 bad=0
+[hold] NSLEEP_32  C=16 bps=32 s=15 W=1000 rep=2 span=  3001.5 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live=17 bad=0
+[hold] SPIN_64    C= 8 bps=11 s=2 W=  50 rep=0 span=   102.1 us  ctas/SM max=12 min=10  die0=11.01 die1=10.99  live= 9 bad=0
+[hold] SPIN_64    C= 8 bps=11 s=2 W=  50 rep=1 span=   102.2 us  ctas/SM max=12 min=10  die0=11.03 die1=10.97  live= 9 bad=0
+[hold] SPIN_64    C= 8 bps=11 s=2 W=  50 rep=2 span=   102.0 us  ctas/SM max=12 min=10  die0=11.09 die1=10.92  live= 9 bad=0
+[hold] SPIN_64    C= 8 bps=11 s=2 W=1000 rep=0 span=  2002.0 us  ctas/SM max=11 min=11  die0=11.00 die1=11.00  live= 9 bad=0
+[hold] SPIN_64    C= 8 bps=11 s=2 W=1000 rep=1 span=  2002.0 us  ctas/SM max=12 min=10  die0=11.01 die1=10.99  live= 9 bad=0
+[hold] SPIN_64    C= 8 bps=11 s=2 W=1000 rep=2 span=  2002.0 us  ctas/SM max=12 min=10  die0=11.03 die1=10.97  live= 9 bad=0
+[hold] NSLEEP_64  C= 8 bps=11 s=2 W=  50 rep=0 span=   103.0 us  ctas/SM max=12 min=10  die0=11.01 die1=10.99  live= 9 bad=0
+[hold] NSLEEP_64  C= 8 bps=11 s=2 W=  50 rep=1 span=   103.0 us  ctas/SM max=12 min=10  die0=11.06 die1=10.95  live= 9 bad=0
+[hold] NSLEEP_64  C= 8 bps=11 s=2 W=  50 rep=2 span=   102.8 us  ctas/SM max=12 min=10  die0=11.06 die1=10.95  live= 9 bad=0
+[hold] NSLEEP_64  C= 8 bps=11 s=2 W=1000 rep=0 span=  2002.3 us  ctas/SM max=12 min=10  die0=12.00 die1=10.10  live= 9 bad=0
+[hold] NSLEEP_64  C= 8 bps=11 s=2 W=1000 rep=1 span=  2002.4 us  ctas/SM max=12 min=10  die0=12.00 die1=10.10  live= 9 bad=0
+[hold] NSLEEP_64  C= 8 bps=11 s=2 W=1000 rep=2 span=  2002.7 us  ctas/SM max=12 min=10  die0=11.04 die1=10.96  live= 9 bad=0
+[hold] SPIN_128   C= 4 bps=30 s=1 W=  50 rep=0 span=   403.2 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=30 s=1 W=  50 rep=1 span=   403.2 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=30 s=1 W=  50 rep=2 span=   403.2 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=30 s=1 W=1000 rep=0 span=  8002.8 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=30 s=1 W=1000 rep=1 span=  8002.6 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=30 s=1 W=1000 rep=2 span=  8002.8 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=30 s=1 W=  50 rep=0 span=   406.1 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=30 s=1 W=  50 rep=1 span=   405.9 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=30 s=1 W=  50 rep=2 span=   406.0 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=30 s=1 W=1000 rep=0 span=  8004.6 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=30 s=1 W=1000 rep=1 span=  8004.6 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=30 s=1 W=1000 rep=2 span=  8004.5 us  ctas/SM max=30 min=30  die0=30.00 die1=30.00  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=31 s=2 W=  50 rep=0 span=   404.0 us  ctas/SM max=32 min=30  die0=31.03 die1=30.97  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=31 s=2 W=  50 rep=1 span=   403.9 us  ctas/SM max=31 min=31  die0=31.00 die1=31.00  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=31 s=2 W=  50 rep=2 span=   403.9 us  ctas/SM max=32 min=30  die0=31.04 die1=30.96  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=31 s=2 W=1000 rep=0 span=  8003.6 us  ctas/SM max=32 min=30  die0=31.24 die1=30.78  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=31 s=2 W=1000 rep=1 span=  8003.6 us  ctas/SM max=32 min=30  die0=31.20 die1=30.82  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=31 s=2 W=1000 rep=2 span=  8003.6 us  ctas/SM max=32 min=30  die0=31.26 die1=30.77  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=31 s=2 W=  50 rep=0 span=   407.0 us  ctas/SM max=32 min=30  die0=31.03 die1=30.97  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=31 s=2 W=  50 rep=1 span=   406.8 us  ctas/SM max=32 min=30  die0=32.00 die1=30.10  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=31 s=2 W=  50 rep=2 span=   407.0 us  ctas/SM max=32 min=30  die0=31.03 die1=30.97  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=31 s=2 W=1000 rep=0 span=  8005.4 us  ctas/SM max=32 min=30  die0=31.91 die1=30.18  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=31 s=2 W=1000 rep=1 span=  8005.6 us  ctas/SM max=32 min=30  die0=32.00 die1=30.10  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=31 s=2 W=1000 rep=2 span=  8005.8 us  ctas/SM max=32 min=30  die0=32.00 die1=30.10  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=32 s=3 W=  50 rep=0 span=   452.7 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=32 s=3 W=  50 rep=1 span=   452.7 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=32 s=3 W=  50 rep=2 span=   452.7 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=32 s=3 W=1000 rep=0 span=  9002.0 us  ctas/SM max=33 min=31  die0=32.76 die1=31.32  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=32 s=3 W=1000 rep=1 span=  9002.0 us  ctas/SM max=33 min=31  die0=32.70 die1=31.37  live= 5 bad=0
+[hold] SPIN_128   C= 4 bps=32 s=3 W=1000 rep=2 span=  9002.1 us  ctas/SM max=33 min=31  die0=32.73 die1=31.35  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=32 s=3 W=  50 rep=0 span=   456.1 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=32 s=3 W=  50 rep=1 span=   456.2 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=32 s=3 W=  50 rep=2 span=   456.1 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=32 s=3 W=1000 rep=0 span=  9004.3 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=32 s=3 W=1000 rep=1 span=  9004.2 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live= 5 bad=0
+[hold] NSLEEP_128 C= 4 bps=32 s=3 W=1000 rep=2 span=  9004.1 us  ctas/SM max=33 min=31  die0=33.00 die1=31.10  live= 5 bad=0
+# die_sdepth rc=0
+# DONE

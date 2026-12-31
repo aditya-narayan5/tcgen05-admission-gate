@@ -1,0 +1,150 @@
+# out dir: $OUT_DIR
+# NVIDIA B200, 148 SMs, driver API 13050
+[TRACE] EMPTY thr=  32 gate=0 occ=32 grid=  75776 rep=0 bad=0 span=    38.0 us     74 ns/CTA/SM  interval med   64 eff  58.1 [  32..  96]  spread    0  e2rel    0  rel->next   64  life     0  live 0.03
+[TRACE] EMPTY thr=  32 gate=0 occ=32 grid=  75776 rep=1 bad=0 span=    38.0 us     74 ns/CTA/SM  interval med   64 eff  53.2 [  32..  64]  spread    0  e2rel    0  rel->next   64  life     0  live 0.03
+[TRACE] EMPTY thr=  32 gate=0 occ=32 grid=  75776 rep=2 bad=0 span=    38.2 us     75 ns/CTA/SM  interval med   64 eff  57.8 [  32..  64]  spread    0  e2rel    0  rel->next   64  life     0  live 0.03
+[TRACE] EMPTY thr=  32 gate=2 occ= 1 grid=  75776 rep=0 bad=0 span=   223.1 us    436 ns/CTA/SM  interval med  544 eff 437.3 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life    32  live 0.08
+[TRACE] EMPTY thr=  32 gate=2 occ= 1 grid=  75776 rep=1 bad=0 span=   223.2 us    436 ns/CTA/SM  interval med  544 eff 437.4 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life    32  live 0.07
+[TRACE] EMPTY thr=  32 gate=2 occ= 1 grid=  75776 rep=2 bad=0 span=   223.2 us    436 ns/CTA/SM  interval med  544 eff 437.4 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life    32  live 0.08
+[TRACE] EMPTY thr=  64 gate=0 occ=32 grid=  75776 rep=0 bad=0 span=    37.3 us     73 ns/CTA/SM  interval med   64 eff  65.2 [  32..  96]  spread    0  e2rel    0  rel->next   64  life     0  live 0.05
+[TRACE] EMPTY thr=  64 gate=0 occ=32 grid=  75776 rep=1 bad=0 span=    37.1 us     72 ns/CTA/SM  interval med   64 eff  67.5 [  32..  96]  spread    0  e2rel    0  rel->next   64  life     0  live 0.05
+[TRACE] EMPTY thr=  64 gate=0 occ=32 grid=  75776 rep=2 bad=0 span=    37.1 us     72 ns/CTA/SM  interval med   64 eff  64.0 [  64..  64]  spread    0  e2rel    0  rel->next   64  life     0  live 0.05
+[TRACE] EMPTY thr=  64 gate=2 occ= 1 grid=  75776 rep=0 bad=0 span=   221.0 us    432 ns/CTA/SM  interval med  544 eff 434.4 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life    32  live 0.09
+[TRACE] EMPTY thr=  64 gate=2 occ= 1 grid=  75776 rep=1 bad=0 span=   221.1 us    432 ns/CTA/SM  interval med  544 eff 434.6 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life    32  live 0.09
+[TRACE] EMPTY thr=  64 gate=2 occ= 1 grid=  75776 rep=2 bad=0 span=   221.0 us    432 ns/CTA/SM  interval med  544 eff 434.8 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life    32  live 0.09
+[TRACE] EMPTY thr=  64 gate=3 occ= 1 grid=  75776 rep=0 bad=0 span=   233.4 us    456 ns/CTA/SM  interval med  576 eff 454.7 [ 352.. 608]  spread    0  e2rel   64  rel->next  320  life    64  live 0.14
+[TRACE] EMPTY thr=  64 gate=3 occ= 1 grid=  75776 rep=1 bad=0 span=   233.3 us    456 ns/CTA/SM  interval med  576 eff 454.7 [ 352.. 608]  spread    0  e2rel   64  rel->next  320  life    64  live 0.14
+[TRACE] EMPTY thr=  64 gate=3 occ= 1 grid=  75776 rep=2 bad=0 span=   233.3 us    456 ns/CTA/SM  interval med  576 eff 454.4 [ 352.. 608]  spread    0  e2rel   64  rel->next  320  life    64  live 0.14
+[TRACE] EMPTY thr= 128 gate=0 occ=16 grid=  75776 rep=0 bad=0 span=    38.3 us     75 ns/CTA/SM  interval med   64 eff  72.6 [  64..  96]  spread    0  e2rel    0  rel->next   64  life     0  live 0.08
+[TRACE] EMPTY thr= 128 gate=0 occ=16 grid=  75776 rep=1 bad=0 span=    38.5 us     75 ns/CTA/SM  interval med   64 eff  71.0 [  64..  96]  spread    0  e2rel    0  rel->next   64  life     0  live 0.08
+[TRACE] EMPTY thr= 128 gate=0 occ=16 grid=  75776 rep=2 bad=0 span=    38.5 us     75 ns/CTA/SM  interval med   64 eff  71.9 [  64..  96]  spread    0  e2rel    0  rel->next   64  life     0  live 0.08
+[TRACE] EMPTY thr= 128 gate=2 occ= 1 grid=  75776 rep=0 bad=0 span=   224.4 us    438 ns/CTA/SM  interval med  544 eff 437.7 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life    32  live 0.09
+[TRACE] EMPTY thr= 128 gate=2 occ= 1 grid=  75776 rep=1 bad=0 span=   224.4 us    438 ns/CTA/SM  interval med  544 eff 437.7 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life    32  live 0.09
+[TRACE] EMPTY thr= 128 gate=2 occ= 1 grid=  75776 rep=2 bad=0 span=   224.5 us    438 ns/CTA/SM  interval med  544 eff 437.8 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life    32  live 0.09
+[TRACE] EMPTY thr= 128 gate=3 occ= 1 grid=  75776 rep=0 bad=0 span=   236.3 us    461 ns/CTA/SM  interval med  576 eff 463.9 [ 352.. 608]  spread    0  e2rel   64  rel->next  320  life    64  live 0.14
+[TRACE] EMPTY thr= 128 gate=3 occ= 1 grid=  75776 rep=1 bad=0 span=   236.3 us    462 ns/CTA/SM  interval med  576 eff 464.1 [ 352.. 608]  spread    0  e2rel   64  rel->next  320  life    64  live 0.14
+[TRACE] EMPTY thr= 128 gate=3 occ= 1 grid=  75776 rep=2 bad=0 span=   236.2 us    461 ns/CTA/SM  interval med  576 eff 464.1 [ 352.. 608]  spread    0  e2rel   64  rel->next  320  life    64  live 0.14
+[TRACE] EMPTY thr= 256 gate=0 occ= 8 grid=  75776 rep=0 bad=0 span=    39.0 us     76 ns/CTA/SM  interval med   64 eff  68.9 [  64..  96]  spread    0  e2rel    0  rel->next   64  life     0  live 0.15
+[TRACE] EMPTY thr= 256 gate=0 occ= 8 grid=  75776 rep=1 bad=0 span=    39.0 us     76 ns/CTA/SM  interval med   64 eff  68.8 [  64..  96]  spread    0  e2rel    0  rel->next   64  life     0  live 0.15
+[TRACE] EMPTY thr= 256 gate=0 occ= 8 grid=  75776 rep=2 bad=0 span=    39.1 us     76 ns/CTA/SM  interval med   64 eff  68.1 [  64..  96]  spread    0  e2rel    0  rel->next   64  life     0  live 0.14
+[TRACE] EMPTY thr= 256 gate=2 occ= 1 grid=  75776 rep=0 bad=0 span=   352.2 us    688 ns/CTA/SM  interval med  672 eff 688.4 [ 608.. 736]  spread    0  e2rel   32  rel->next  640  life    32  live 0.07
+[TRACE] EMPTY thr= 256 gate=2 occ= 1 grid=  75776 rep=1 bad=0 span=   352.1 us    688 ns/CTA/SM  interval med  672 eff 688.4 [ 608.. 736]  spread    0  e2rel   32  rel->next  640  life    32  live 0.07
+[TRACE] EMPTY thr= 256 gate=2 occ= 1 grid=  75776 rep=2 bad=0 span=   352.1 us    688 ns/CTA/SM  interval med  672 eff 688.4 [ 608.. 736]  spread    0  e2rel   32  rel->next  640  life    32  live 0.07
+[TRACE] EMPTY thr= 256 gate=3 occ= 1 grid=  75776 rep=0 bad=0 span=   242.8 us    474 ns/CTA/SM  interval med  576 eff 470.4 [ 384.. 608]  spread    0  e2rel   64  rel->next  352  life    64  live 0.14
+[TRACE] EMPTY thr= 256 gate=3 occ= 1 grid=  75776 rep=1 bad=0 span=   242.9 us    474 ns/CTA/SM  interval med  576 eff 470.7 [ 384.. 608]  spread    0  e2rel   64  rel->next  352  life    64  live 0.14
+[TRACE] EMPTY thr= 256 gate=3 occ= 1 grid=  75776 rep=2 bad=0 span=   242.9 us    474 ns/CTA/SM  interval med  576 eff 470.4 [ 384.. 608]  spread    0  e2rel   64  rel->next  352  life    64  live 0.14
+[TRACE] EMPTY thr= 512 gate=0 occ= 4 grid=  75776 rep=0 bad=0 span=    56.9 us    111 ns/CTA/SM  interval med  128 eff 110.1 [  96.. 128]  spread   32  e2rel   32  rel->next   96  life    32  live 0.20
+[TRACE] EMPTY thr= 512 gate=0 occ= 4 grid=  75776 rep=1 bad=0 span=    57.1 us    112 ns/CTA/SM  interval med  128 eff 110.1 [  96.. 128]  spread   32  e2rel   32  rel->next   96  life    32  live 0.21
+[TRACE] EMPTY thr= 512 gate=0 occ= 4 grid=  75776 rep=2 bad=0 span=    57.1 us    111 ns/CTA/SM  interval med  128 eff 110.1 [  96.. 128]  spread   32  e2rel   32  rel->next   96  life    32  live 0.21
+[TRACE] EMPTY thr= 512 gate=2 occ= 1 grid=  75776 rep=0 bad=0 span=   664.5 us   1298 ns/CTA/SM  interval med 1280 eff 1308.0 [1120..1408]  spread   32  e2rel   64  rel->next 1216  life    64  live 0.05
+[TRACE] EMPTY thr= 512 gate=2 occ= 1 grid=  75776 rep=1 bad=0 span=   664.6 us   1298 ns/CTA/SM  interval med 1280 eff 1308.0 [1120..1408]  spread   32  e2rel   64  rel->next 1216  life    64  live 0.05
+[TRACE] EMPTY thr= 512 gate=2 occ= 1 grid=  75776 rep=2 bad=0 span=   664.6 us   1298 ns/CTA/SM  interval med 1280 eff 1308.0 [1120..1408]  spread   32  e2rel   64  rel->next 1216  life    64  live 0.05
+[TRACE] EMPTY thr= 512 gate=3 occ= 1 grid=  75776 rep=0 bad=0 span=   270.4 us    528 ns/CTA/SM  interval med  608 eff 521.7 [ 448.. 640]  spread   32  e2rel   64  rel->next  384  life    64  live 0.15
+[TRACE] EMPTY thr= 512 gate=3 occ= 1 grid=  75776 rep=1 bad=0 span=   270.5 us    528 ns/CTA/SM  interval med  608 eff 521.9 [ 448.. 640]  spread   32  e2rel   64  rel->next  384  life    64  live 0.15
+[TRACE] EMPTY thr= 512 gate=3 occ= 1 grid=  75776 rep=2 bad=0 span=   270.4 us    528 ns/CTA/SM  interval med  608 eff 521.5 [ 448.. 640]  spread   32  e2rel   64  rel->next  384  life    64  live 0.15
+[TRACE] EMPTY thr=1024 gate=0 occ= 2 grid=  75776 rep=0 bad=0 span=   131.0 us    256 ns/CTA/SM  interval med  256 eff 254.2 [ 224.. 352]  spread   32  e2rel   32  rel->next  192  life    32  live 0.14
+[TRACE] EMPTY thr=1024 gate=0 occ= 2 grid=  75776 rep=1 bad=0 span=   131.2 us    256 ns/CTA/SM  interval med  272 eff 252.8 [ 224.. 304]  spread   32  e2rel   32  rel->next  192  life    32  live 0.14
+[TRACE] EMPTY thr=1024 gate=0 occ= 2 grid=  75776 rep=2 bad=0 span=   131.2 us    256 ns/CTA/SM  interval med  256 eff 251.1 [ 224.. 304]  spread   32  e2rel   32  rel->next  192  life    32  live 0.14
+[TRACE] EMPTY thr=1024 gate=2 occ= 1 grid=  75776 rep=0 bad=0 span=  1240.7 us   2423 ns/CTA/SM  interval med 2464 eff 2424.0 [1856..2720]  spread   64  e2rel  192  rel->next 2208  life   192  live 0.12
+[TRACE] EMPTY thr=1024 gate=2 occ= 1 grid=  75776 rep=1 bad=0 span=  1237.0 us   2416 ns/CTA/SM  interval med 2464 eff 2418.1 [1824..2720]  spread   64  e2rel  160  rel->next 2240  life   160  live 0.11
+[TRACE] EMPTY thr=1024 gate=2 occ= 1 grid=  75776 rep=2 bad=0 span=  1244.7 us   2431 ns/CTA/SM  interval med 2464 eff 2432.7 [1760..2720]  spread   64  e2rel  160  rel->next 2208  life   160  live 0.13
+[TRACE] EMPTY thr=1024 gate=3 occ= 1 grid=  75776 rep=0 bad=0 span=   362.7 us    708 ns/CTA/SM  interval med  736 eff 703.4 [ 672.. 736]  spread   64  e2rel   96  rel->next  608  life    96  live 0.17
+[TRACE] EMPTY thr=1024 gate=3 occ= 1 grid=  75776 rep=1 bad=0 span=   363.2 us    709 ns/CTA/SM  interval med  736 eff 703.4 [ 672.. 736]  spread   64  e2rel   96  rel->next  608  life    96  live 0.17
+[TRACE] EMPTY thr=1024 gate=3 occ= 1 grid=  75776 rep=2 bad=0 span=   363.4 us    710 ns/CTA/SM  interval med  736 eff 703.4 [ 672.. 736]  spread   64  e2rel   96  rel->next  608  life   128  live 0.17
+[TRACE] VADD  thr=  32 gate=0 occ=32 grid= 524288 rep=0 bad=0 span=   270.5 us     76 ns/CTA/SM  interval med   64 eff  57.8 [  32..  64]  spread    0  e2rel    0  rel->next   64  life   672  live 8.62
+[TRACE] VADD  thr=  32 gate=0 occ=32 grid= 524288 rep=1 bad=0 span=   270.3 us     76 ns/CTA/SM  interval med   64 eff  58.1 [  32..  64]  spread    0  e2rel    0  rel->next   64  life   640  live 8.59
+[TRACE] VADD  thr=  32 gate=0 occ=32 grid= 524288 rep=2 bad=0 span=   270.6 us     76 ns/CTA/SM  interval med   64 eff  58.1 [  32..  64]  spread    0  e2rel    0  rel->next   64  life   640  live 8.58
+[TRACE] VADD  thr=  32 gate=2 occ= 1 grid= 524288 rep=0 bad=0 span=  1545.3 us    436 ns/CTA/SM  interval med  544 eff 436.9 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life   608  live 1.30
+[TRACE] VADD  thr=  32 gate=2 occ= 1 grid= 524288 rep=1 bad=0 span=  1545.3 us    436 ns/CTA/SM  interval med  544 eff 436.5 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life   608  live 1.30
+[TRACE] VADD  thr=  32 gate=2 occ= 1 grid= 524288 rep=2 bad=0 span=  1545.7 us    436 ns/CTA/SM  interval med  544 eff 436.9 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life   608  live 1.30
+[TRACE] VADD  thr=  64 gate=0 occ=32 grid= 262144 rep=0 bad=0 span=   135.8 us     77 ns/CTA/SM  interval med   32 eff  39.9 [  32..  64]  spread    0  e2rel    0  rel->next   32  life   928  live 12.89
+[TRACE] VADD  thr=  64 gate=0 occ=32 grid= 262144 rep=1 bad=0 span=   135.8 us     77 ns/CTA/SM  interval med   32 eff  39.5 [  32..  64]  spread    0  e2rel    0  rel->next   32  life   928  live 12.88
+[TRACE] VADD  thr=  64 gate=0 occ=32 grid= 262144 rep=2 bad=0 span=   135.8 us     77 ns/CTA/SM  interval med   32 eff  39.5 [  32..  64]  spread    0  e2rel    0  rel->next   32  life   928  live 13.04
+[TRACE] VADD  thr=  64 gate=2 occ= 1 grid= 262144 rep=0 bad=0 span=   769.2 us    434 ns/CTA/SM  interval med  544 eff 434.6 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life   608  live 1.38
+[TRACE] VADD  thr=  64 gate=2 occ= 1 grid= 262144 rep=1 bad=0 span=   769.6 us    434 ns/CTA/SM  interval med  544 eff 434.6 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life   608  live 1.38
+[TRACE] VADD  thr=  64 gate=2 occ= 1 grid= 262144 rep=2 bad=0 span=   769.4 us    434 ns/CTA/SM  interval med  544 eff 434.6 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life   608  live 1.38
+[TRACE] VADD  thr=  64 gate=3 occ= 1 grid= 262144 rep=0 bad=0 span=   814.6 us    460 ns/CTA/SM  interval med  576 eff 462.5 [ 352.. 608]  spread    0  e2rel   64  rel->next  320  life   640  live 1.36
+[TRACE] VADD  thr=  64 gate=3 occ= 1 grid= 262144 rep=1 bad=0 span=   814.9 us    460 ns/CTA/SM  interval med  576 eff 462.5 [ 352.. 608]  spread    0  e2rel   64  rel->next  320  life   640  live 1.36
+[TRACE] VADD  thr=  64 gate=3 occ= 1 grid= 262144 rep=2 bad=0 span=   814.9 us    460 ns/CTA/SM  interval med  576 eff 462.5 [ 352.. 608]  spread    0  e2rel   64  rel->next  320  life   640  live 1.36
+[TRACE] VADD  thr= 128 gate=0 occ=16 grid= 131072 rep=0 bad=0 span=   117.4 us    133 ns/CTA/SM  interval med   96 eff  94.0 [  64..  96]  spread    0  e2rel    0  rel->next   96  life  1760  live 13.87
+[TRACE] VADD  thr= 128 gate=0 occ=16 grid= 131072 rep=1 bad=0 span=   117.1 us    132 ns/CTA/SM  interval med   96 eff  95.9 [  80..  96]  spread    0  e2rel    0  rel->next   96  life  1760  live 13.80
+[TRACE] VADD  thr= 128 gate=0 occ=16 grid= 131072 rep=2 bad=0 span=   118.9 us    134 ns/CTA/SM  interval med   96 eff  95.2 [  64.. 128]  spread    0  e2rel    0  rel->next   96  life  1696  live 13.81
+[TRACE] VADD  thr= 128 gate=2 occ= 1 grid= 131072 rep=0 bad=0 span=   389.7 us    440 ns/CTA/SM  interval med  544 eff 437.7 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life   672  live 1.56
+[TRACE] VADD  thr= 128 gate=2 occ= 1 grid= 131072 rep=1 bad=0 span=   390.2 us    441 ns/CTA/SM  interval med  544 eff 438.2 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life   672  live 1.55
+[TRACE] VADD  thr= 128 gate=2 occ= 1 grid= 131072 rep=2 bad=0 span=   390.1 us    441 ns/CTA/SM  interval med  544 eff 438.2 [ 352.. 576]  spread    0  e2rel   32  rel->next  320  life   672  live 1.55
+[TRACE] VADD  thr= 128 gate=3 occ= 1 grid= 131072 rep=0 bad=0 span=   412.6 us    466 ns/CTA/SM  interval med  576 eff 466.5 [ 384.. 608]  spread    0  e2rel   64  rel->next  320  life   704  live 1.50
+[TRACE] VADD  thr= 128 gate=3 occ= 1 grid= 131072 rep=1 bad=0 span=   412.9 us    466 ns/CTA/SM  interval med  576 eff 466.5 [ 384.. 608]  spread    0  e2rel   64  rel->next  320  life   704  live 1.50
+[TRACE] VADD  thr= 128 gate=3 occ= 1 grid= 131072 rep=2 bad=0 span=   412.8 us    466 ns/CTA/SM  interval med  576 eff 466.5 [ 384.. 608]  spread    0  e2rel   64  rel->next  320  life   704  live 1.50
+[TRACE] VADD  thr= 256 gate=0 occ= 8 grid=  65536 rep=0 bad=0 span=   116.9 us    264 ns/CTA/SM  interval med  224 eff 212.3 [ 192.. 256]  spread    0  e2rel    0  rel->next  192  life  1824  live 7.12
+[TRACE] VADD  thr= 256 gate=0 occ= 8 grid=  65536 rep=1 bad=0 span=   117.8 us    266 ns/CTA/SM  interval med  224 eff 213.1 [ 192.. 256]  spread    0  e2rel    0  rel->next  192  life  1824  live 7.09
+[TRACE] VADD  thr= 256 gate=0 occ= 8 grid=  65536 rep=2 bad=0 span=   117.8 us    266 ns/CTA/SM  interval med  224 eff 213.5 [ 160.. 256]  spread    0  e2rel    0  rel->next  192  life  1824  live 7.10
+[TRACE] VADD  thr= 256 gate=2 occ= 1 grid=  65536 rep=0 bad=0 span=   305.2 us    689 ns/CTA/SM  interval med  672 eff 688.4 [ 608.. 736]  spread   32  e2rel   64  rel->next  640  life   768  live 1.12
+[TRACE] VADD  thr= 256 gate=2 occ= 1 grid=  65536 rep=1 bad=0 span=   305.4 us    690 ns/CTA/SM  interval med  672 eff 688.4 [ 608.. 736]  spread   32  e2rel   64  rel->next  640  life   768  live 1.12
+[TRACE] VADD  thr= 256 gate=2 occ= 1 grid=  65536 rep=2 bad=0 span=   305.2 us    689 ns/CTA/SM  interval med  672 eff 688.4 [ 608.. 736]  spread   32  e2rel   64  rel->next  640  life   768  live 1.12
+[TRACE] VADD  thr= 256 gate=3 occ= 1 grid=  65536 rep=0 bad=0 span=   213.7 us    483 ns/CTA/SM  interval med  576 eff 478.6 [ 384.. 608]  spread   32  e2rel   64  rel->next  352  life   864  live 1.78
+[TRACE] VADD  thr= 256 gate=3 occ= 1 grid=  65536 rep=1 bad=0 span=   214.3 us    484 ns/CTA/SM  interval med  576 eff 479.4 [ 384.. 608]  spread   32  e2rel   64  rel->next  352  life   864  live 1.78
+[TRACE] VADD  thr= 256 gate=3 occ= 1 grid=  65536 rep=2 bad=0 span=   214.2 us    484 ns/CTA/SM  interval med  576 eff 479.5 [ 384.. 608]  spread   32  e2rel   64  rel->next  352  life   864  live 1.78
+[TRACE] VADD  thr= 512 gate=0 occ= 4 grid=  32768 rep=0 bad=0 span=   117.2 us    530 ns/CTA/SM  interval med  480 eff 466.0 [ 384.. 544]  spread   32  e2rel   32  rel->next  448  life  1792  live 3.49
+[TRACE] VADD  thr= 512 gate=0 occ= 4 grid=  32768 rep=1 bad=0 span=   117.3 us    530 ns/CTA/SM  interval med  448 eff 459.7 [ 384.. 576]  spread   32  e2rel   32  rel->next  448  life  1792  live 3.49
+[TRACE] VADD  thr= 512 gate=0 occ= 4 grid=  32768 rep=2 bad=0 span=   117.7 us    531 ns/CTA/SM  interval med  480 eff 459.0 [ 352.. 544]  spread   32  e2rel   32  rel->next  448  life  1792  live 3.48
+[TRACE] VADD  thr= 512 gate=2 occ= 1 grid=  32768 rep=0 bad=0 span=   287.8 us   1300 ns/CTA/SM  interval med 1280 eff 1307.4 [1120..1408]  spread   32  e2rel   64  rel->next 1216  life   896  live 0.71
+[TRACE] VADD  thr= 512 gate=2 occ= 1 grid=  32768 rep=1 bad=0 span=   287.8 us   1300 ns/CTA/SM  interval med 1280 eff 1307.8 [1120..1408]  spread   32  e2rel   64  rel->next 1216  life   896  live 0.71
+[TRACE] VADD  thr= 512 gate=2 occ= 1 grid=  32768 rep=2 bad=0 span=   287.7 us   1300 ns/CTA/SM  interval med 1280 eff 1308.0 [1120..1408]  spread   32  e2rel   64  rel->next 1216  life   896  live 0.71
+[TRACE] VADD  thr= 512 gate=3 occ= 1 grid=  32768 rep=0 bad=0 span=   131.2 us    593 ns/CTA/SM  interval med  640 eff 540.2 [ 448.. 672]  spread   32  e2rel   96  rel->next  544  life  1440  live 2.46
+[TRACE] VADD  thr= 512 gate=3 occ= 1 grid=  32768 rep=1 bad=0 span=   131.8 us    595 ns/CTA/SM  interval med  640 eff 542.8 [ 448.. 672]  spread   32  e2rel   96  rel->next  544  life  1440  live 2.45
+[TRACE] VADD  thr= 512 gate=3 occ= 1 grid=  32768 rep=2 bad=0 span=   131.4 us    593 ns/CTA/SM  interval med  640 eff 543.6 [ 448.. 672]  spread   32  e2rel   96  rel->next  544  life  1440  live 2.45
+[TRACE] VADD  thr=1024 gate=0 occ= 2 grid=  16384 rep=0 bad=0 span=   119.1 us   1076 ns/CTA/SM  interval med 1048 eff 1055.1 [ 928..1312]  spread   32  e2rel   32  rel->next 1024  life  1792  live 1.71
+[TRACE] VADD  thr=1024 gate=0 occ= 2 grid=  16384 rep=1 bad=0 span=   119.0 us   1075 ns/CTA/SM  interval med 1072 eff 1063.0 [ 896..1216]  spread   32  e2rel   32  rel->next 1024  life  1792  live 1.71
+[TRACE] VADD  thr=1024 gate=0 occ= 2 grid=  16384 rep=2 bad=0 span=   118.9 us   1074 ns/CTA/SM  interval med 1056 eff 1059.0 [ 912..1248]  spread   32  e2rel   32  rel->next 1024  life  1792  live 1.71
+[TRACE] VADD  thr=1024 gate=2 occ= 1 grid=  16384 rep=0 bad=0 span=   133.6 us   1207 ns/CTA/SM  interval med 1184 eff 1188.7 [1072..1312]  spread   64  e2rel  160  rel->next 1024  life  1568  live 1.33
+[TRACE] VADD  thr=1024 gate=2 occ= 1 grid=  16384 rep=1 bad=0 span=   133.8 us   1209 ns/CTA/SM  interval med 1216 eff 1187.0 [1056..1328]  spread   64  e2rel  160  rel->next 1024  life  1568  live 1.33
+[TRACE] VADD  thr=1024 gate=2 occ= 1 grid=  16384 rep=2 bad=0 span=   133.7 us   1207 ns/CTA/SM  interval med 1216 eff 1190.5 [1056..1344]  spread   64  e2rel  160  rel->next 1024  life  1568  live 1.33
+[TRACE] VADD  thr=1024 gate=3 occ= 1 grid=  16384 rep=0 bad=0 span=   134.8 us   1218 ns/CTA/SM  interval med 1216 eff 1196.1 [1072..1344]  spread   64  e2rel  160  rel->next 1024  life  1600  live 1.33
+[TRACE] VADD  thr=1024 gate=3 occ= 1 grid=  16384 rep=1 bad=0 span=   134.7 us   1217 ns/CTA/SM  interval med 1208 eff 1194.4 [1088..1312]  spread   64  e2rel  160  rel->next 1024  life  1568  live 1.33
+[TRACE] VADD  thr=1024 gate=3 occ= 1 grid=  16384 rep=2 bad=0 span=   135.1 us   1221 ns/CTA/SM  interval med 1216 eff 1192.8 [1056..1344]  spread   64  e2rel  160  rel->next 1024  life  1600  live 1.33
+[TIMED] thr=  32 grid=  524288 n=2^26 gate=0 occ=32    0.2736 ms  2943.5 GB/s   77.2 ns/CTA/SM bad=0
+[TIMED] thr=  32 grid=  524288 n=2^26 gate=1 occ= 1    4.6074 ms   174.8 GB/s 1300.6 ns/CTA/SM bad=0
+[TIMED] thr=  32 grid=  524288 n=2^26 gate=2 occ= 1    1.5479 ms   520.2 GB/s  437.0 ns/CTA/SM bad=0
+[TIMED] thr=  64 grid=  262144 n=2^26 gate=0 occ=32    0.1382 ms  5828.3 GB/s   78.0 ns/CTA/SM bad=0
+[TIMED] thr=  64 grid=  262144 n=2^26 gate=1 occ= 1    2.3193 ms   347.2 GB/s 1309.4 ns/CTA/SM bad=0
+[TIMED] thr=  64 grid=  262144 n=2^26 gate=2 occ= 1    0.7679 ms  1048.7 GB/s  433.5 ns/CTA/SM bad=0
+[TIMED] thr=  64 grid=  262144 n=2^26 gate=3 occ= 1    0.8110 ms   993.0 GB/s  457.9 ns/CTA/SM bad=0
+[TIMED] thr= 128 grid=  131072 n=2^26 gate=0 occ=16    0.1146 ms  7027.9 GB/s  129.4 ns/CTA/SM bad=0
+[TIMED] thr= 128 grid=  131072 n=2^26 gate=1 occ= 1    1.1959 ms   673.4 GB/s 1350.3 ns/CTA/SM bad=0
+[TIMED] thr= 128 grid=  131072 n=2^26 gate=2 occ= 1    0.3919 ms  2054.8 GB/s  442.5 ns/CTA/SM bad=0
+[TIMED] thr= 128 grid=  131072 n=2^26 gate=3 occ= 1    0.4129 ms  1950.5 GB/s  466.2 ns/CTA/SM bad=0
+[TIMED] thr= 256 grid=   65536 n=2^26 gate=0 occ= 8    0.1134 ms  7101.9 GB/s  256.1 ns/CTA/SM bad=0
+[TIMED] thr= 256 grid=   65536 n=2^26 gate=1 occ= 1    0.6378 ms  1262.7 GB/s 1440.3 ns/CTA/SM bad=0
+[TIMED] thr= 256 grid=   65536 n=2^26 gate=2 occ= 1    0.3074 ms  2619.7 GB/s  694.2 ns/CTA/SM bad=0
+[TIMED] thr= 256 grid=   65536 n=2^26 gate=3 occ= 1    0.2153 ms  3741.2 GB/s  486.1 ns/CTA/SM bad=0
+[TIMED] thr= 512 grid=   32768 n=2^26 gate=0 occ= 4    0.1149 ms  7011.0 GB/s  518.8 ns/CTA/SM bad=0
+[TIMED] thr= 512 grid=   32768 n=2^26 gate=1 occ= 1    0.3754 ms  2145.3 GB/s 1695.5 ns/CTA/SM bad=0
+[TIMED] thr= 512 grid=   32768 n=2^26 gate=2 occ= 1    0.2899 ms  2777.4 GB/s 1309.6 ns/CTA/SM bad=0
+[TIMED] thr= 512 grid=   32768 n=2^26 gate=3 occ= 1    0.1330 ms  6056.0 GB/s  600.6 ns/CTA/SM bad=0
+[TIMED] thr=1024 grid=   16384 n=2^26 gate=0 occ= 2    0.1206 ms  6678.6 GB/s 1089.2 ns/CTA/SM bad=0
+[TIMED] thr=1024 grid=   16384 n=2^26 gate=1 occ= 1    0.2325 ms  3463.7 GB/s 2100.2 ns/CTA/SM bad=0
+[TIMED] thr=1024 grid=   16384 n=2^26 gate=2 occ= 1    0.1403 ms  5741.1 GB/s 1267.1 ns/CTA/SM bad=0
+[TIMED] thr=1024 grid=   16384 n=2^26 gate=3 occ= 1    0.1407 ms  5722.9 GB/s 1271.1 ns/CTA/SM bad=0
+[TIMED] thr=  32 grid= 2097152 n=2^28 gate=0 occ=32    1.0863 ms  2965.2 GB/s   76.7 ns/CTA/SM bad=0
+[TIMED] thr=  32 grid= 2097152 n=2^28 gate=2 occ= 1    6.1803 ms   521.2 GB/s  436.2 ns/CTA/SM bad=0
+[TIMED] thr=  64 grid= 1048576 n=2^28 gate=0 occ=32    0.5447 ms  5913.9 GB/s   76.9 ns/CTA/SM bad=0
+[TIMED] thr=  64 grid= 1048576 n=2^28 gate=2 occ= 1    3.0626 ms  1051.8 GB/s  432.3 ns/CTA/SM bad=0
+[TIMED] thr=  64 grid= 1048576 n=2^28 gate=3 occ= 1    3.2343 ms   996.0 GB/s  456.5 ns/CTA/SM bad=0
+[TIMED] thr= 128 grid=  524288 n=2^28 gate=0 occ=16    0.4535 ms  7102.7 GB/s  128.0 ns/CTA/SM bad=0
+[TIMED] thr= 128 grid=  524288 n=2^28 gate=1 occ= 1    4.9125 ms   655.7 GB/s 1386.7 ns/CTA/SM bad=0
+[TIMED] thr= 128 grid=  524288 n=2^28 gate=2 occ= 1    1.5600 ms  2064.8 GB/s  440.4 ns/CTA/SM bad=0
+[TIMED] thr= 128 grid=  524288 n=2^28 gate=3 occ= 1    1.6437 ms  1959.7 GB/s  464.0 ns/CTA/SM bad=0
+[TIMED] thr= 256 grid=  262144 n=2^28 gate=0 occ= 8    0.4507 ms  7146.5 GB/s  254.5 ns/CTA/SM bad=0
+[TIMED] thr= 256 grid=  262144 n=2^28 gate=1 occ= 1    2.6020 ms  1238.0 GB/s 1469.0 ns/CTA/SM bad=0
+[TIMED] thr= 256 grid=  262144 n=2^28 gate=2 occ= 1    1.2219 ms  2636.3 GB/s  689.8 ns/CTA/SM bad=0
+[TIMED] thr= 256 grid=  262144 n=2^28 gate=3 occ= 1    0.8537 ms  3773.3 GB/s  482.0 ns/CTA/SM bad=0
+[TIMED] thr= 512 grid=  131072 n=2^28 gate=0 occ= 4    0.4514 ms  7136.7 GB/s  509.7 ns/CTA/SM bad=0
+[TIMED] thr= 512 grid=  131072 n=2^28 gate=1 occ= 1    1.4948 ms  2155.0 GB/s 1687.8 ns/CTA/SM bad=0
+[TIMED] thr= 512 grid=  131072 n=2^28 gate=2 occ= 1    1.1536 ms  2792.4 GB/s 1302.6 ns/CTA/SM bad=0
+[TIMED] thr= 512 grid=  131072 n=2^28 gate=3 occ= 1    0.5228 ms  6161.4 GB/s  590.3 ns/CTA/SM bad=0
+[TIMED] thr=1024 grid=   65536 n=2^28 gate=0 occ= 2    0.4732 ms  6806.8 GB/s 1068.7 ns/CTA/SM bad=0
+[TIMED] thr=1024 grid=   65536 n=2^28 gate=1 occ= 1    0.9195 ms  3503.4 GB/s 2076.4 ns/CTA/SM bad=0
+[TIMED] thr=1024 grid=   65536 n=2^28 gate=2 occ= 1    0.5513 ms  5842.8 GB/s 1245.0 ns/CTA/SM bad=0
+[TIMED] thr=1024 grid=   65536 n=2^28 gate=3 occ= 1    0.5529 ms  5826.6 GB/s 1248.5 ns/CTA/SM bad=0
+# admit rc=0
+# DONE

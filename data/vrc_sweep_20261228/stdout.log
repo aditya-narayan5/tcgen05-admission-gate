@@ -1,0 +1,263 @@
+# vrc_sweep rev1  out=$OUT_DIR/vrc_sweep.csv
+# k_plain, both sections, 0x00..0x80, 33 CTAs/SM, hold 500000 ns, 2 reps
+# device=NVIDIA B200  SMs=148  cuDriverGetVersion=13050
+[SWEEP] vrc=0x00 (  0)  cap=32  occ_api=32  max_live=32  min_sm_peak=32  sms=148  span=  1000.8 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x00 (  0)  cap=32  occ_api=32  max_live=32  min_sm_peak=32  sms=148  span=  1001.7 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x01 (  1)  cap=32  occ_api=32  max_live=32  min_sm_peak=32  sms=148  span=  1001.6 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x01 (  1)  cap=32  occ_api=32  max_live=32  min_sm_peak=32  sms=148  span=  1001.0 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x02 (  2)  cap=32  occ_api=32  max_live=32  min_sm_peak=32  sms=148  span=  1001.6 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x02 (  2)  cap=32  occ_api=32  max_live=32  min_sm_peak=32  sms=148  span=  1000.9 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x03 (  3)  cap=32  occ_api=32  max_live=32  min_sm_peak=32  sms=148  span=  1001.5 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x03 (  3)  cap=32  occ_api=32  max_live=32  min_sm_peak=32  sms=148  span=  1000.9 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x04 (  4)  cap=32  occ_api=32  max_live=32  min_sm_peak=32  sms=148  span=  1001.5 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x04 (  4)  cap=32  occ_api=32  max_live=32  min_sm_peak=32  sms=148  span=  1000.9 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x05 (  5)  cap=25  occ_api=25  max_live=25  min_sm_peak=25  sms=148  span=  1001.7 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x05 (  5)  cap=25  occ_api=25  max_live=25  min_sm_peak=25  sms=148  span=  1001.6 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x06 (  6)  cap=21  occ_api=21  max_live=21  min_sm_peak=21  sms=148  span=  1001.8 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x06 (  6)  cap=21  occ_api=21  max_live=21  min_sm_peak=21  sms=148  span=  1001.7 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x07 (  7)  cap=18  occ_api=18  max_live=18  min_sm_peak=18  sms=148  span=  1002.1 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x07 (  7)  cap=18  occ_api=18  max_live=18  min_sm_peak=18  sms=148  span=  1001.8 us  waves exp/meas= 2/ 2  OK
+[SWEEP] vrc=0x08 (  8)  cap=16  occ_api=16  max_live=16  min_sm_peak=16  sms=148  span=  1501.5 us  waves exp/meas= 3/ 3  OK
+[SWEEP] vrc=0x08 (  8)  cap=16  occ_api=16  max_live=16  min_sm_peak=16  sms=148  span=  1501.6 us  waves exp/meas= 3/ 3  OK
+[SWEEP] vrc=0x09 (  9)  cap=14  occ_api=14  max_live=14  min_sm_peak=14  sms=148  span=  1501.9 us  waves exp/meas= 3/ 3  OK
+[SWEEP] vrc=0x09 (  9)  cap=14  occ_api=14  max_live=14  min_sm_peak=14  sms=148  span=  1501.7 us  waves exp/meas= 3/ 3  OK
+[SWEEP] vrc=0x0a ( 10)  cap=12  occ_api=12  max_live=12  min_sm_peak=12  sms=148  span=  1502.4 us  waves exp/meas= 3/ 3  OK
+[SWEEP] vrc=0x0a ( 10)  cap=12  occ_api=12  max_live=12  min_sm_peak=12  sms=148  span=  1502.0 us  waves exp/meas= 3/ 3  OK
+[SWEEP] vrc=0x0b ( 11)  cap=11  occ_api=11  max_live=11  min_sm_peak=11  sms=148  span=  1502.1 us  waves exp/meas= 3/ 3  OK
+[SWEEP] vrc=0x0b ( 11)  cap=11  occ_api=11  max_live=11  min_sm_peak=11  sms=148  span=  1502.5 us  waves exp/meas= 3/ 3  OK
+[SWEEP] vrc=0x0c ( 12)  cap=10  occ_api=10  max_live=10  min_sm_peak=10  sms=148  span=  2002.4 us  waves exp/meas= 4/ 4  OK
+[SWEEP] vrc=0x0c ( 12)  cap=10  occ_api=10  max_live=10  min_sm_peak=10  sms=148  span=  2002.7 us  waves exp/meas= 4/ 4  OK
+[SWEEP] vrc=0x0d ( 13)  cap= 9  occ_api= 9  max_live= 9  min_sm_peak= 9  sms=148  span=  2002.4 us  waves exp/meas= 4/ 4  OK
+[SWEEP] vrc=0x0d ( 13)  cap= 9  occ_api= 9  max_live= 9  min_sm_peak= 9  sms=148  span=  2002.6 us  waves exp/meas= 4/ 4  OK
+[SWEEP] vrc=0x0e ( 14)  cap= 9  occ_api= 9  max_live= 9  min_sm_peak= 9  sms=148  span=  2002.5 us  waves exp/meas= 4/ 4  OK
+[SWEEP] vrc=0x0e ( 14)  cap= 9  occ_api= 9  max_live= 9  min_sm_peak= 9  sms=148  span=  2002.7 us  waves exp/meas= 4/ 4  OK
+[SWEEP] vrc=0x0f ( 15)  cap= 8  occ_api= 8  max_live= 8  min_sm_peak= 8  sms=148  span=  2503.0 us  waves exp/meas= 5/ 5  OK
+[SWEEP] vrc=0x0f ( 15)  cap= 8  occ_api= 8  max_live= 8  min_sm_peak= 8  sms=148  span=  2503.1 us  waves exp/meas= 5/ 5  OK
+[SWEEP] vrc=0x10 ( 16)  cap= 8  occ_api= 8  max_live= 8  min_sm_peak= 8  sms=148  span=  2503.0 us  waves exp/meas= 5/ 5  OK
+[SWEEP] vrc=0x10 ( 16)  cap= 8  occ_api= 8  max_live= 8  min_sm_peak= 8  sms=148  span=  2503.2 us  waves exp/meas= 5/ 5  OK
+[SWEEP] vrc=0x11 ( 17)  cap= 7  occ_api= 7  max_live= 7  min_sm_peak= 7  sms=148  span=  2503.2 us  waves exp/meas= 5/ 5  OK
+[SWEEP] vrc=0x11 ( 17)  cap= 7  occ_api= 7  max_live= 7  min_sm_peak= 7  sms=148  span=  2503.5 us  waves exp/meas= 5/ 5  OK
+[SWEEP] vrc=0x12 ( 18)  cap= 7  occ_api= 7  max_live= 7  min_sm_peak= 7  sms=148  span=  2503.1 us  waves exp/meas= 5/ 5  OK
+[SWEEP] vrc=0x12 ( 18)  cap= 7  occ_api= 7  max_live= 7  min_sm_peak= 7  sms=148  span=  2503.0 us  waves exp/meas= 5/ 5  OK
+[SWEEP] vrc=0x13 ( 19)  cap= 6  occ_api= 6  max_live= 6  min_sm_peak= 6  sms=148  span=  3003.9 us  waves exp/meas= 6/ 6  OK
+[SWEEP] vrc=0x13 ( 19)  cap= 6  occ_api= 6  max_live= 6  min_sm_peak= 6  sms=148  span=  3004.2 us  waves exp/meas= 6/ 6  OK
+[SWEEP] vrc=0x14 ( 20)  cap= 6  occ_api= 6  max_live= 6  min_sm_peak= 6  sms=148  span=  3004.2 us  waves exp/meas= 6/ 6  OK
+[SWEEP] vrc=0x14 ( 20)  cap= 6  occ_api= 6  max_live= 6  min_sm_peak= 6  sms=148  span=  3003.9 us  waves exp/meas= 6/ 6  OK
+[SWEEP] vrc=0x15 ( 21)  cap= 6  occ_api= 6  max_live= 6  min_sm_peak= 6  sms=148  span=  3004.0 us  waves exp/meas= 6/ 6  OK
+[SWEEP] vrc=0x15 ( 21)  cap= 6  occ_api= 6  max_live= 6  min_sm_peak= 6  sms=148  span=  3003.8 us  waves exp/meas= 6/ 6  OK
+[SWEEP] vrc=0x16 ( 22)  cap= 5  occ_api= 5  max_live= 5  min_sm_peak= 5  sms=148  span=  3504.6 us  waves exp/meas= 7/ 7  OK
+[SWEEP] vrc=0x16 ( 22)  cap= 5  occ_api= 5  max_live= 5  min_sm_peak= 5  sms=148  span=  3504.4 us  waves exp/meas= 7/ 7  OK
+[SWEEP] vrc=0x17 ( 23)  cap= 5  occ_api= 5  max_live= 5  min_sm_peak= 5  sms=148  span=  3504.6 us  waves exp/meas= 7/ 7  OK
+[SWEEP] vrc=0x17 ( 23)  cap= 5  occ_api= 5  max_live= 5  min_sm_peak= 5  sms=148  span=  3504.9 us  waves exp/meas= 7/ 7  OK
+[SWEEP] vrc=0x18 ( 24)  cap= 5  occ_api= 5  max_live= 5  min_sm_peak= 5  sms=148  span=  3504.5 us  waves exp/meas= 7/ 7  OK
+[SWEEP] vrc=0x18 ( 24)  cap= 5  occ_api= 5  max_live= 5  min_sm_peak= 5  sms=148  span=  3504.8 us  waves exp/meas= 7/ 7  OK
+[SWEEP] vrc=0x19 ( 25)  cap= 5  occ_api= 5  max_live= 5  min_sm_peak= 5  sms=148  span=  3504.8 us  waves exp/meas= 7/ 7  OK
+[SWEEP] vrc=0x19 ( 25)  cap= 5  occ_api= 5  max_live= 5  min_sm_peak= 5  sms=148  span=  3504.4 us  waves exp/meas= 7/ 7  OK
+[SWEEP] vrc=0x1a ( 26)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4504.3 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x1a ( 26)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4504.2 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x1b ( 27)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4504.4 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x1b ( 27)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4504.2 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x1c ( 28)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4504.3 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x1c ( 28)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4504.2 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x1d ( 29)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4503.9 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x1d ( 29)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4504.0 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x1e ( 30)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4504.0 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x1e ( 30)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4503.9 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x1f ( 31)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4504.3 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x1f ( 31)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4503.9 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x20 ( 32)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4503.9 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x20 ( 32)  cap= 4  occ_api= 4  max_live= 4  min_sm_peak= 4  sms=148  span=  4503.9 us  waves exp/meas= 9/ 9  OK
+[SWEEP] vrc=0x21 ( 33)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.8 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x21 ( 33)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.6 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x22 ( 34)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.5 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x22 ( 34)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.7 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x23 ( 35)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.9 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x23 ( 35)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.6 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x24 ( 36)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.6 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x24 ( 36)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.8 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x25 ( 37)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.7 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x25 ( 37)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.6 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x26 ( 38)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.9 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x26 ( 38)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.5 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x27 ( 39)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.7 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x27 ( 39)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.9 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x28 ( 40)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.5 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x28 ( 40)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.9 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x29 ( 41)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.7 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x29 ( 41)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.6 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x2a ( 42)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.7 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x2a ( 42)  cap= 3  occ_api= 3  max_live= 3  min_sm_peak= 3  sms=148  span=  5507.4 us  waves exp/meas=11/11  OK
+[SWEEP] vrc=0x2b ( 43)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.1 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x2b ( 43)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8505.8 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x2c ( 44)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.1 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x2c ( 44)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.0 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x2d ( 45)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8505.8 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x2d ( 45)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.2 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x2e ( 46)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.0 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x2e ( 46)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.4 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x2f ( 47)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.1 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x2f ( 47)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.4 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x30 ( 48)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.2 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x30 ( 48)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.6 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x31 ( 49)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.0 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x31 ( 49)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.1 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x32 ( 50)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.4 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x32 ( 50)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8505.8 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x33 ( 51)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.2 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x33 ( 51)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.0 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x34 ( 52)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.1 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x34 ( 52)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.2 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x35 ( 53)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.4 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x35 ( 53)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.0 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x36 ( 54)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8505.7 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x36 ( 54)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.2 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x37 ( 55)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.2 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x37 ( 55)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.0 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x38 ( 56)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.4 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x38 ( 56)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8505.8 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x39 ( 57)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.6 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x39 ( 57)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8505.7 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x3a ( 58)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.2 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x3a ( 58)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8505.9 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x3b ( 59)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.4 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x3b ( 59)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.4 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x3c ( 60)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.2 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x3c ( 60)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.1 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x3d ( 61)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.0 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x3d ( 61)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8505.7 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x3e ( 62)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.3 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x3e ( 62)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8505.9 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x3f ( 63)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8505.8 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x3f ( 63)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8506.3 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x40 ( 64)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8505.7 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x40 ( 64)  cap= 2  occ_api= 2  max_live= 2  min_sm_peak= 2  sms=148  span=  8505.9 us  waves exp/meas=17/17  OK
+[SWEEP] vrc=0x41 ( 65)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x41 ( 65)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x42 ( 66)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x42 ( 66)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x43 ( 67)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x43 ( 67)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x44 ( 68)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x44 ( 68)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x45 ( 69)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x45 ( 69)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x46 ( 70)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x46 ( 70)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x47 ( 71)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x47 ( 71)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x48 ( 72)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x48 ( 72)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x49 ( 73)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x49 ( 73)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x4a ( 74)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x4a ( 74)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x4b ( 75)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x4b ( 75)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x4c ( 76)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x4c ( 76)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x4d ( 77)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x4d ( 77)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x4e ( 78)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x4e ( 78)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x4f ( 79)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.1 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x4f ( 79)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x50 ( 80)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x50 ( 80)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x51 ( 81)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x51 ( 81)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x52 ( 82)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x52 ( 82)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x53 ( 83)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x53 ( 83)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x54 ( 84)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.1 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x54 ( 84)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x55 ( 85)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x55 ( 85)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x56 ( 86)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x56 ( 86)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x57 ( 87)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x57 ( 87)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x58 ( 88)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x58 ( 88)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x59 ( 89)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x59 ( 89)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x5a ( 90)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.1 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x5a ( 90)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x5b ( 91)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x5b ( 91)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x5c ( 92)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x5c ( 92)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x5d ( 93)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x5d ( 93)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x5e ( 94)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x5e ( 94)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x5f ( 95)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x5f ( 95)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x60 ( 96)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x60 ( 96)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x61 ( 97)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x61 ( 97)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x62 ( 98)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x62 ( 98)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x63 ( 99)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x63 ( 99)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x64 (100)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x64 (100)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x65 (101)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x65 (101)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x66 (102)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x66 (102)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x67 (103)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x67 (103)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x68 (104)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x68 (104)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x69 (105)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x69 (105)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x6a (106)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x6a (106)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x6b (107)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x6b (107)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.1 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x6c (108)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x6c (108)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x6d (109)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x6d (109)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x6e (110)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x6e (110)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x6f (111)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x6f (111)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x70 (112)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x70 (112)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x71 (113)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x71 (113)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x72 (114)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x72 (114)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x73 (115)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x73 (115)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x74 (116)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x74 (116)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x75 (117)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x75 (117)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x76 (118)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x76 (118)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x77 (119)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x77 (119)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x78 (120)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x78 (120)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x79 (121)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x79 (121)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x7a (122)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x7a (122)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x7b (123)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.7 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x7b (123)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x7c (124)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x7c (124)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x7d (125)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x7d (125)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.8 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x7e (126)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x7e (126)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.6 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x7f (127)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x7f (127)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x80 (128)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16523.9 us  waves exp/meas=33/33  OK
+[SWEEP] vrc=0x80 (128)  cap= 1  occ_api= 1  max_live= 1  min_sm_peak= 1  sms=148  span= 16524.0 us  waves exp/meas=33/33  OK
+
+# done  failed_groups=0

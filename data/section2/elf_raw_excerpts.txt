@@ -1,0 +1,71 @@
+######## real_plain  (cuobjdump -elf, .nv.info.<kernel>)
+	<0x10>
+	Attribute:	EIATTR_VRC_CTA_INIT_COUNT
+	Format:	EIFMT_BVAL
+	Value:	0x0
+	<0x11>
+######## dormant  (cuobjdump -elf, .nv.info.<kernel>)
+	<0x5>
+	Attribute:	EIATTR_AT_ENTRY_FRAGMENTS
+	Format:	EIFMT_SVAL
+	Value:	At Entry Fragments :	 AT_ENTRY_FRAGMENT_TMEM_CTA1_V2
+
+	<0x6>
+	Attribute:	EIATTR_RESERVED_SMEM_USED
+	Format:	EIFMT_NVAL
+	<0x7>
+	Attribute:	EIATTR_SPARSE_MMA_MASK
+--
+	<0x8>
+	Attribute:	EIATTR_TCGEN05_1CTA_USED
+	Format:	EIFMT_NVAL
+	<0x9>
+	Attribute:	EIATTR_MAXREG_COUNT
+--
+	<0x15>
+	Attribute:	EIATTR_VRC_CTA_INIT_COUNT
+	Format:	EIFMT_BVAL
+	Value:	0x80
+	<0x16>
+######## relonly  (cuobjdump -elf, .nv.info.<kernel>)
+	<0x5>
+	Attribute:	EIATTR_AT_ENTRY_FRAGMENTS
+	Format:	EIFMT_SVAL
+	Value:	At Entry Fragments :	 AT_ENTRY_FRAGMENT_TMEM_CTA1_V2
+
+	<0x6>
+	Attribute:	EIATTR_RESERVED_SMEM_USED
+	Format:	EIFMT_NVAL
+	<0x7>
+	Attribute:	EIATTR_SPARSE_MMA_MASK
+--
+	<0x8>
+	Attribute:	EIATTR_TCGEN05_1CTA_USED
+	Format:	EIFMT_NVAL
+	<0x9>
+	Attribute:	EIATTR_MAXREG_COUNT
+--
+	<0x13>
+	Attribute:	EIATTR_VRC_CTA_INIT_COUNT
+	Format:	EIFMT_BVAL
+	Value:	0x0
+	<0x14>
+
+######## raw records (walk_nvinfo.py)
+# .nv.info._Z10tmem_probeIL4Mode2ELi0EEvP3Recyi  file_off=0x6fc size=0x8c
+  file_off=0x0750 sec_off=0x054  fmt=0x02(BVAL) attr=0x4a  bytes: 02 4a 00 00
+# .nv.info._Z18tmem_probe_dormantP3Recyi  file_off=0xad8 size=0xd8
+  file_off=0x0b10 sec_off=0x038  fmt=0x04(SVAL) attr=0x4f  bytes: 04 4f 04 00 06 00 00 00
+  file_off=0x0b18 sec_off=0x040  fmt=0x01(NVAL) attr=0x41  bytes: 01 41 00 00
+  file_off=0x0b20 sec_off=0x048  fmt=0x01(NVAL) attr=0x51  bytes: 01 51 00 00
+  file_off=0x0b70 sec_off=0x098  fmt=0x02(BVAL) attr=0x4a  bytes: 02 4a 80 00
+# .nv.info._Z10tmem_probeIL4Mode4ELi0EEvP3Recyi  file_off=0x874 size=0x9c
+  file_off=0x08ac sec_off=0x038  fmt=0x04(SVAL) attr=0x4f  bytes: 04 4f 04 00 06 00 00 00
+  file_off=0x08b4 sec_off=0x040  fmt=0x01(NVAL) attr=0x41  bytes: 01 41 00 00
+  file_off=0x08bc sec_off=0x048  fmt=0x01(NVAL) attr=0x51  bytes: 01 51 00 00
+  file_off=0x08d8 sec_off=0x064  fmt=0x02(BVAL) attr=0x4a  bytes: 02 4a 00 00
+# .nv.merc.nv.info._Z18tmem_probe_dormantP3Recyi  file_off=0x1f90 size=0xe4
+  file_off=0x1fec sec_off=0x05c  fmt=0x04(SVAL) attr=0x4f  bytes: 04 4f 04 00 06 00 00 00
+  file_off=0x1ff4 sec_off=0x064  fmt=0x01(NVAL) attr=0x41  bytes: 01 41 00 00
+  file_off=0x1ffc sec_off=0x06c  fmt=0x01(NVAL) attr=0x51  bytes: 01 51 00 00
+  file_off=0x204c sec_off=0x0bc  fmt=0x02(BVAL) attr=0x4a  bytes: 02 4a 80 00

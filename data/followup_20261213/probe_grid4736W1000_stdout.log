@@ -1,0 +1,76 @@
+# device: NVIDIA B200 (sm_100), 148 SMs
+# run dir: $OUT_DIR
+# probe: grid=4736 (32.00 CTAs/SM over 148 SMs), hold=1000 us, reps=3 -> $OUT_DIR/probe_grid4736W1000
+[A] EARLY_RELINQUISH     ncols= 32 rep=0  occ_limit= 1  overlap_pairs=  53888  max_live_per_sm=17  span=3001.2 us
+[A] EARLY_RELINQUISH     ncols= 32 rep=1  occ_limit= 1  overlap_pairs=  53962  max_live_per_sm=17  span=3001.2 us
+[A] EARLY_RELINQUISH     ncols= 32 rep=2  occ_limit= 1  overlap_pairs=  54038  max_live_per_sm=17  span=3001.4 us
+[A] LATE_RELINQUISH      ncols= 32 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.2 us
+[A] LATE_RELINQUISH      ncols= 32 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.6 us
+[A] LATE_RELINQUISH      ncols= 32 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.5 us
+[A] EARLY_RELINQUISH     ncols=128 rep=0  occ_limit= 1  overlap_pairs=  15958  max_live_per_sm= 5  span=9004.0 us
+[A] EARLY_RELINQUISH     ncols=128 rep=1  occ_limit= 1  overlap_pairs=  15919  max_live_per_sm= 5  span=9004.0 us
+[A] EARLY_RELINQUISH     ncols=128 rep=2  occ_limit= 1  overlap_pairs=  15914  max_live_per_sm= 5  span=9003.9 us
+[A] LATE_RELINQUISH      ncols=128 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.1 us
+[A] LATE_RELINQUISH      ncols=128 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.5 us
+[A] LATE_RELINQUISH      ncols=128 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.3 us
+[B] NO_TCGEN05_PLAIN     ncols=  0 rep=0  occ_limit=32  overlap_pairs=  73408  max_live_per_sm=32  span=1000.6 us
+[B] NO_TCGEN05_PLAIN     ncols=  0 rep=1  occ_limit=32  overlap_pairs=  73408  max_live_per_sm=32  span=1000.7 us
+[B] NO_TCGEN05_PLAIN     ncols=  0 rep=2  occ_limit=32  overlap_pairs=  73408  max_live_per_sm=32  span=1000.9 us
+[B] NO_TCGEN05_DORMANT   ncols=  0 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.2 us
+[B] NO_TCGEN05_DORMANT   ncols=  0 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.1 us
+[B] NO_TCGEN05_DORMANT   ncols=  0 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.1 us
+[B] PERMIT_ONLY          ncols= 32 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.6 us
+[B] PERMIT_ONLY          ncols= 32 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.6 us
+[B] PERMIT_ONLY          ncols= 32 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.5 us
+[B] RELINQUISH_ONLY      ncols=  0 rep=0  occ_limit=32  overlap_pairs=  73408  max_live_per_sm=32  span=1000.9 us
+[B] RELINQUISH_ONLY      ncols=  0 rep=1  occ_limit=32  overlap_pairs=  73408  max_live_per_sm=32  span=1000.7 us
+[B] RELINQUISH_ONLY      ncols=  0 rep=2  occ_limit=32  overlap_pairs=  73408  max_live_per_sm=32  span=1000.7 us
+[C] SPLIT_SLEEP          ncols= 32 rep=0  occ_limit= 1  overlap_pairs=   4588  max_live_per_sm= 2  span=33031.0 us
+[C] SPLIT_SLEEP          ncols= 32 rep=1  occ_limit= 1  overlap_pairs=   4588  max_live_per_sm= 2  span=33030.7 us
+[C] SPLIT_SLEEP          ncols= 32 rep=2  occ_limit= 1  overlap_pairs=   4588  max_live_per_sm= 2  span=33030.8 us
+[E] DORMANT_RELINQUISH   ncols=  0 rep=0  occ_limit= 1  overlap_pairs=  73408  max_live_per_sm=32  span=1018.7 us
+[E] DORMANT_RELINQUISH   ncols=  0 rep=1  occ_limit= 1  overlap_pairs=  73408  max_live_per_sm=32  span=1018.8 us
+[E] DORMANT_RELINQUISH   ncols=  0 rep=2  occ_limit= 1  overlap_pairs=  73408  max_live_per_sm=32  span=1018.7 us
+[F] DORMANT_N32          ncols= 32 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.3 us
+[F] DORMANT_N32          ncols= 32 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.0 us
+[F] DORMANT_N32          ncols= 32 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.0 us
+[F] DORMANT_N64          ncols= 64 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.3 us
+[F] DORMANT_N64          ncols= 64 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.0 us
+[F] DORMANT_N64          ncols= 64 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.0 us
+[F] DORMANT_N128         ncols=128 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.1 us
+[F] DORMANT_N128         ncols=128 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.2 us
+[F] DORMANT_N128         ncols=128 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.0 us
+[F] DORMANT_N256         ncols=256 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.3 us
+[F] DORMANT_N256         ncols=256 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.3 us
+[F] DORMANT_N256         ncols=256 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.0 us
+[F] DORMANT_N512         ncols=512 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.3 us
+[F] DORMANT_N512         ncols=512 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.1 us
+[F] DORMANT_N512         ncols=512 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.1 us
+[F] DORMANT_REL_N32      ncols= 32 rep=0  occ_limit= 1  overlap_pairs=  73408  max_live_per_sm=32  span=1018.6 us
+[F] DORMANT_REL_N32      ncols= 32 rep=1  occ_limit= 1  overlap_pairs=  73408  max_live_per_sm=32  span=1018.9 us
+[F] DORMANT_REL_N32      ncols= 32 rep=2  occ_limit= 1  overlap_pairs=  73408  max_live_per_sm=32  span=1018.8 us
+[F] DORMANT_REL_N512     ncols=512 rep=0  occ_limit= 1  overlap_pairs=  73408  max_live_per_sm=32  span=1018.6 us
+[F] DORMANT_REL_N512     ncols=512 rep=1  occ_limit= 1  overlap_pairs=  73408  max_live_per_sm=32  span=1018.9 us
+[F] DORMANT_REL_N512     ncols=512 rep=2  occ_limit= 1  overlap_pairs=  73408  max_live_per_sm=32  span=1019.0 us
+[F] EARLY_RELINQUISH     ncols= 64 rep=0  occ_limit= 1  overlap_pairs=  30766  max_live_per_sm= 9  span=5002.6 us
+[F] EARLY_RELINQUISH     ncols= 64 rep=1  occ_limit= 1  overlap_pairs=  30546  max_live_per_sm= 9  span=5002.4 us
+[F] EARLY_RELINQUISH     ncols= 64 rep=2  occ_limit= 1  overlap_pairs=  30550  max_live_per_sm= 9  span=5002.3 us
+[F] EARLY_RELINQUISH     ncols=256 rep=0  occ_limit= 1  overlap_pairs=   7882  max_live_per_sm= 3  span=16008.4 us
+[F] EARLY_RELINQUISH     ncols=256 rep=1  occ_limit= 1  overlap_pairs=   7874  max_live_per_sm= 3  span=16008.5 us
+[F] EARLY_RELINQUISH     ncols=256 rep=2  occ_limit= 1  overlap_pairs=   7810  max_live_per_sm= 3  span=16008.5 us
+[F] EARLY_RELINQUISH     ncols=512 rep=0  occ_limit= 1  overlap_pairs=   4588  max_live_per_sm= 2  span=32014.5 us
+[F] EARLY_RELINQUISH     ncols=512 rep=1  occ_limit= 1  overlap_pairs=   4588  max_live_per_sm= 2  span=32014.5 us
+[F] EARLY_RELINQUISH     ncols=512 rep=2  occ_limit= 1  overlap_pairs=   4588  max_live_per_sm= 2  span=32014.2 us
+[F] LATE_RELINQUISH      ncols=512 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.2 us
+[F] LATE_RELINQUISH      ncols=512 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.4 us
+[F] LATE_RELINQUISH      ncols=512 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.1 us
+[F] SMEM_PLAIN           ncols=  0 rep=0  occ_limit= 5  overlap_pairs=  10398  max_live_per_sm= 5  span=7003.1 us
+[F] SMEM_PLAIN           ncols=  0 rep=1  occ_limit= 5  overlap_pairs=  10665  max_live_per_sm= 5  span=7003.0 us
+[F] SMEM_PLAIN           ncols=  0 rep=2  occ_limit= 5  overlap_pairs=  10678  max_live_per_sm= 5  span=7002.8 us
+[F] SMEM_DORMANT         ncols= 32 rep=0  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.2 us
+[F] SMEM_DORMANT         ncols= 32 rep=1  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.2 us
+[F] SMEM_DORMANT         ncols= 32 rep=2  occ_limit= 1  overlap_pairs=      0  max_live_per_sm= 1  span=32030.0 us
+[F] SMEM_DORMANT_REL     ncols= 32 rep=0  occ_limit= 1  overlap_pairs=  14883  max_live_per_sm= 5  span=7006.9 us
+[F] SMEM_DORMANT_REL     ncols= 32 rep=1  occ_limit= 1  overlap_pairs=  14399  max_live_per_sm= 5  span=7007.2 us
+[F] SMEM_DORMANT_REL     ncols= 32 rep=2  occ_limit= 1  overlap_pairs=  14285  max_live_per_sm= 5  span=7007.4 us
+# wrote $OUT_DIR/probe_grid4736W1000
